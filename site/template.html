@@ -1,4 +1,6 @@
 <title>Agent vs Market</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c0b1d">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -13,6 +15,7 @@
 :root[data-theme=light]{color-scheme:light;--c1:#5b3ae0;--c2:#b07514;--c3:#1d7fc4;--c4:#c85424;--c5:#0f8a7a;--bg:#f5f4fb;--surface:#ffffff;--surface2:#efedfa;--line:#e0ddf2;--ink:#17152e;--muted:#6b6790;--accent:#5b3ae0;--accent2:#7b61ff;--up:#0f9d63;--down:#d93448;--warn:#b26b00}
 @media (prefers-color-scheme: light){:root:not([data-theme=dark]){color-scheme:light;--c1:#5b3ae0;--c2:#b07514;--c3:#1d7fc4;--c4:#c85424;--c5:#0f8a7a;--bg:#f5f4fb;--surface:#ffffff;--surface2:#efedfa;--line:#e0ddf2;--ink:#17152e;--muted:#6b6790;--accent:#5b3ae0;--accent2:#7b61ff;--up:#0f9d63;--down:#d93448;--warn:#b26b00}}
 *{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
 a{color:var(--accent2);text-decoration:none}
 a:hover{text-decoration:underline}
@@ -91,6 +94,7 @@ input[type=search],select{background:var(--surface2);border:1px solid var(--line
 .trade{border-top:1px solid var(--line);padding:12px 0;display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:14px}
 .trade:first-child{border-top:0}
 .trade .meta{font-size:12px;color:var(--muted)}
+.trade .meta span{display:block}
 .trade .meta.num{white-space:normal}
 .trade p{margin:6px 0}
 .src a{font-size:12px;margin-right:10px}
@@ -151,6 +155,21 @@ details.more[open]{display:block;color:var(--muted);margin-top:4px}
 @media(max-width:1100px){.c3{grid-column:span 6}.c4{grid-column:span 6}.c8{grid-column:span 12}}
 @media(max-width:900px){.app{grid-template-columns:minmax(0,1fr)}.rail{display:none}.tabstrip{display:flex;overflow-x:auto;gap:4px;padding:8px 16px;border-bottom:1px solid var(--line);background:var(--surface)}.tabstrip a{padding:7px 12px;border-radius:8px;color:var(--muted);white-space:nowrap;font-weight:500}.tabstrip a{flex:none}.tabstrip a[aria-current=page]{background:color-mix(in srgb,var(--accent) 18%,transparent);color:var(--ink)}.c6,.c4{grid-column:span 12}.page{padding:16px}.topbar{padding:10px 16px}}
 @media(max-width:600px){.tldr{padding:12px 14px;gap:10px}.tldr .ic{width:28px;height:28px}.tldr p{font-size:14px}.ob{grid-template-columns:4.5em minmax(0,1fr) 3.8em}.topbar .opt{display:none}.topbar{gap:4px 20px}.c3{grid-column:span 6}.fig{height:250px}.trade{grid-template-columns:minmax(0,1fr);gap:2px}.hs{display:none}.kpi .v{font-size:20px}td,th{padding:7px 6px}.bar{grid-template-columns:5.5em minmax(0,1fr) 3.8em}}
+/* phone: compact non-sticky summary, sticky tab strip, denser heatmap, swipeable chip rows, sticky first column */
+@media(max-width:900px){.tabstrip{position:sticky;top:0;z-index:6;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));scrollbar-width:none}.tabstrip::-webkit-scrollbar{display:none}.tabstrip a{padding:9px 14px}.topbar{position:static;backdrop-filter:none}}
+@media(max-width:600px){
+.topbar{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:2px 10px;padding:10px max(14px,env(safe-area-inset-right,0px)) 10px max(14px,env(safe-area-inset-left,0px))}
+.topbar .t{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.topbar .v{font-size:14px;line-height:1.3}.topbar .v span{display:block;font-size:12px!important}
+.page{padding:14px max(14px,env(safe-area-inset-right,0px)) 32px max(14px,env(safe-area-inset-left,0px))}
+.grid{gap:10px}.card{padding:14px;border-radius:12px}
+h1{font-size:22px}h2{font-size:16px}
+.kpi .v{font-size:19px}.kpi .d{font-size:12px}
+.tiles{grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:3px}.tile{min-height:46px;padding:6px}.tile b{font-size:12px}.tile span{font-size:11px}
+.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-14px;margin-right:-14px;padding:0 14px}.chips::-webkit-scrollbar{display:none}.chips button{flex:none;min-height:34px}
+.trade .meta span{display:inline}.trade .meta .kd::before{content:'· '}
+.scroll table th:first-child,.scroll table td:first-child{position:sticky;left:0;z-index:1;background:var(--surface)}
+.seg button{min-height:36px}
+}
 </style>
 
 <div class="app">
@@ -293,7 +312,7 @@ function outcome(t) { const n = px(t.portfolio, t.symbol).price_gbp; if (!n) ret
 function tradeHtml(t) {
   const o = outcome(t);
   const src = (t.sources || []).map((u, i) => safeUrl(u) ? `<a href="${safeUrl(u)}" target="_blank" rel="noopener">${IC.link} Source ${i + 1}</a>` : '').join('');
-  return `<div class="trade"><div><span class="pill ${t.side === 'buy' ? 'up' : 'down'}">${t.side === 'buy' ? 'Buy' : 'Sell'}</span> <a href="#asset-${t.portfolio}-${esc(t.symbol)}"><b>${esc(t.symbol)}</b></a><div class="meta">${esc(fmtDT(t.ts))}<br>${esc(KINDS[t.portfolio])} · ${esc(t.id)}</div></div>
+  return `<div class="trade"><div><span class="pill ${t.side === 'buy' ? 'up' : 'down'}">${t.side === 'buy' ? 'Buy' : 'Sell'}</span> <a href="#asset-${t.portfolio}-${esc(t.symbol)}"><b>${esc(t.symbol)}</b></a><div class="meta"><span class="dt">${esc(fmtDT(t.ts))}</span> <span class="kd">${esc(KINDS[t.portfolio])} · ${esc(t.id)}</span></div></div>
   <div><span class="pill acc">${esc(t.category)}</span> <span class="meta num">${esc(gbp(t.gbp_value))} at ${esc(gbp(t.price_gbp))} · ${esc(t.confidence)} confidence · ${esc(t.horizon)}${t.realised_pnl_gbp != null ? ` · realised <span class="${cls(t.realised_pnl_gbp)}">${esc(gbp(t.realised_pnl_gbp))}</span>` : ''}${o != null ? ` · since <span class="${cls(o)}">${esc(pct(o))}</span>` : ''}</span>
   <p>${brief(t.reason)}</p><div class="src">${src}${t.research_id ? `<a href="#research">Research ${esc(t.research_id)}</a>` : ''}</div></div></div>`;
 }
@@ -564,6 +583,7 @@ function render() {
   else { name = 'overview'; html = overview(); after = afterOverview; }
   $('#view').innerHTML = html + `<p class="disc">Fictional money only; no real trades are placed. Prices from Yahoo Finance and Kraken, updated hourly. Stock trades fill at the latest available price (the last close when US markets are shut). Fees ${esc(D.config.fees_pct.stocks)}% per stock trade and ${esc(D.config.fees_pct.crypto)}% per crypto trade. Built ${esc(fmtDT(D.built))}. Not financial advice.</p>`;
   document.querySelectorAll('.rail a.nav, .tabstrip a').forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + name ? 'page' : 'false'));
+  { const cur = document.querySelector('.tabstrip a[aria-current=page]'), ts = document.querySelector('.tabstrip'); if (cur && ts && ts.offsetParent) ts.scrollTo({left: cur.offsetLeft - (ts.clientWidth - cur.offsetWidth) / 2, behavior: 'smooth'}); }
   document.querySelectorAll('[data-go]').forEach(el => el.onclick = () => { location.hash = '#asset-' + el.dataset.go; });
   document.querySelectorAll('#pfChips button').forEach(b => b.onclick = () => { S.tfPf = b.dataset.v; render(); });
   document.querySelectorAll('#catChips button').forEach(b => b.onclick = () => { S.tfCat = b.dataset.v; render(); });
