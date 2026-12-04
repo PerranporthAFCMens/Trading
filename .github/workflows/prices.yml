@@ -1,12 +1,17 @@
-name: Update prices
+name: Update prices and website
 
 on:
   schedule:
     - cron: "17 * * * *"   # hourly
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["data/research.json", "data/trades.json", "data/reviews.json", "data/universe.json", "site/**", "scripts/build_site.py"]
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: prices
@@ -14,6 +19,7 @@ concurrency:
 
 jobs:
   update:
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -35,3 +41,29 @@ jobs:
             sleep $((i * 5))
           done
           exit 1
+
+  website:
+    needs: update
+    if: always() && (needs.update.result == 'success' || needs.update.result == 'skipped')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Build the dashboard
+        run: |
+          python scripts/build_site.py
+          mkdir -p _site && cp dist/dashboard.html _site/index.html && touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
