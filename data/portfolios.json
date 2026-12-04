@@ -1,6 +1,6 @@
 {
  "stocks": {
-  "cash": 1750.0,
+  "cash": 1350.0,
   "holdings": {
    "SPY": {
     "qty": 3.5019228616528193,
@@ -16,21 +16,26 @@
     "qty": 2.016571113038277,
     "cost_gbp": 500.0,
     "opened": "2026-12-04T00:20:08Z"
+   },
+   "JNJ": {
+    "qty": 1.9224954572500934,
+    "cost_gbp": 400.0,
+    "opened": "2026-12-04T15:43:33Z"
    }
   },
   "realised_pnl": 0.0,
-  "fees_paid": 4.875
+  "fees_paid": 5.475
  },
  "crypto": {
-  "cash": 4000.0,
+  "cash": 3500.0,
   "holdings": {
    "BTC": {
-    "qty": 0.024551161822173623,
-    "cost_gbp": 1000.0,
+    "qty": 0.037209683029550814,
+    "cost_gbp": 1500.0,
     "opened": "2026-12-04T00:20:08Z"
    }
   },
   "realised_pnl": 0.0,
-  "fees_paid": 4.0
+  "fees_paid": 6.0
  }
 }
