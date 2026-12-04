@@ -102,5 +102,82 @@
   "decisions": "Stocks: buy SPY £2,000 as the core, BRK-B £750 and JPM £500 as rate-hike beneficiaries, keep £1,750 cash for after the jobs report and for the newly added cybersecurity names. Crypto: buy a £1,000 BTC starter and keep £4,000 cash while the trend is broken; no altcoins, which fell as hard or harder.",
   "id": "R0001",
   "ts": "2026-12-04T00:20:00Z"
+ },
+ {
+  "title": "Morning before payrolls: futures slide on chips, Bitcoin breaks lower again",
+  "summary": "Pre-market review at 07:41 UK on Friday 4 December. The hourly price workflow had not run on schedule since 00:45 UTC (prices were 7 hours old), so this review dispatched it manually; fresh prices arrived at 07:42 UTC. US stocks closed flat on Thursday (S&P 500 +0.06% to 7,405.98) but overnight futures turned sharply lower, with Nasdaq-100 futures about -2.4% and S&P futures about -1.2% at 1:38am ET as chip stocks sold off after Jensen Huang's Senate testimony. The November jobs report lands at 13:30 UK (consensus roughly +86k to +90k, unemployment 4.1%), and a 25bp Fed hike on 9 December is about 91-92% priced. Bitcoin fell another 2.8% overnight to about $51,270, testing the $51,000 support from Wednesday's two-year low; extreme fear (index 6) and record November ETF outflows. No trades this review.",
+  "market_view": {
+   "stocks": "The US market is closed and stock trades would fill at Thursday's close while futures point 1-2% lower, so trading now would either overpay or exploit a stale price. Hold the core SPY/BRK-B/JPM book and 35% cash; reassess at the 15:41 review once the jobs report and the open give real prices. A hot report strengthens the rate-hike case behind the BRK-B and JPM tilts; a weak one would argue for adding to SPY on weakness.",
+   "crypto": "Still a falling knife: BTC down another 2.8% to about $51,270, ETH -3.8% to about $1,550, sentiment at extreme fear and ETF outflows at records. Extreme fear can mark bottoms, but there is no evidence yet of a turn (no inflow reversal, support being retested). Keep 80% cash and the small BTC starter."
+  },
+  "findings": [
+   {
+    "headline": "Price workflow missed its hourly schedule overnight",
+    "detail": "data/prices.json was last updated 00:44 UTC; the cron (17 * * * *) did not fire for about 7 hours, likely GitHub's schedule delay on a newly created or recently edited workflow. A manual dispatch at 07:42 UTC succeeded. Watch whether scheduled runs resume.",
+    "impact": "neutral",
+    "symbols": [],
+    "sources": [
+     "https://github.com/PerranporthAFCMens/Trading/actions"
+    ]
+   },
+   {
+    "headline": "US futures fall overnight as chip stocks slide",
+    "detail": "As of 1:38am ET on 4 Dec, Nasdaq-100 futures were about -2.4%, S&P 500 -1.2%, Dow -0.5%, after Nvidia slipped on Thursday following Jensen Huang's Senate Banking testimony on export rules and China. Earlier in the evening (8:12pm ET) S&P futures were only -0.07% at 7,410.50, so the drop built overnight. SPY holding is exposed; JPM and BRK-B less so.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "NVDA",
+     "AMD",
+     "QQQ"
+    ],
+    "sources": [
+     "https://www.tipranks.com/news/markets-await-november-jobs-report-jensen-huangs-testimony-in-focus",
+     "https://journalarta.com/en/2026/12/04/sp-500-futures-slip-to-7410-50-as-payrolls-put-rates-in-focus/"
+    ]
+   },
+   {
+    "headline": "November payrolls due 13:30 UK; Fed hike about 91-92% priced",
+    "detail": "Consensus about +86k (Reuters poll) to +90k (FactSet), unemployment 4.1%, October was +165k. Fed funds futures price about a 92% chance of a 25bp hike on 9 Dec from 3.75%-4.00%. Thursday data were strong: jobless claims 181k vs 195k expected, ISM services 55.8 vs 54.5. 10-year yield about 5.07%.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://admiralmarkets.com/education/articles/fundamental-analysys/nonfarm-payrolls-preview-4-december-2026",
+     "https://wisevoter.com/world/us/2026/12/03/stocks-steady-ahead-jobs-report-fed-decision",
+     "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-4-2026"
+    ]
+   },
+   {
+    "headline": "Bitcoin retests two-year low; fear index at 6; record ETF outflows",
+    "detail": "BTC about $52,850 at 00:00 UTC (KuCoin) and $51,270 on Kraken at 07:42 UTC (-2.8% in the repo's prices); ETH $1,550 (-3.8%). Crypto Fear & Greed 6. Spot bitcoin ETFs had their worst month on record in November (about $6.2B outflows). Quantum-security names (ZEC, QRL) rallied as the narrative rotates.",
+    "impact": "negative",
+    "symbols": [
+     "BTC",
+     "ETH"
+    ],
+    "sources": [
+     "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-4-2026",
+     "https://theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656"
+    ]
+   },
+   {
+    "headline": "No fresh holding-specific news for JPM or BRK-B",
+    "detail": "Searches returned only old items (Todd Combs moving from Berkshire to JPMorgan, December 2025), which are stale and ignored. JPM fell 1.3% Thursday as banks weighed on the Dow.",
+    "impact": "neutral",
+    "symbols": [
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-4-2026"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: US market closed and fills would use Thursday's close while futures are 1-2% lower, so any trade would either overpay or game a stale price; wait for the jobs report and the open (15:41 review). Crypto: trend still down and support being retested, no evidence of a turn, keep 80% cash. Price workflow schedule missed overnight; dispatched manually.",
+  "id": "R0002",
+  "ts": "2026-12-04T07:43:39Z"
  }
 ]
