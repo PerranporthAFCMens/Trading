@@ -101,7 +101,12 @@
   ],
   "decisions": "Stocks: buy SPY £2,000 as the core, BRK-B £750 and JPM £500 as rate-hike beneficiaries, keep £1,750 cash for after the jobs report and for the newly added cybersecurity names. Crypto: buy a £1,000 BTC starter and keep £4,000 cash while the trend is broken; no altcoins, which fell as hard or harder.",
   "id": "R0001",
-  "ts": "2026-12-04T00:20:00Z"
+  "ts": "2026-12-04T00:20:00Z",
+  "tldr": "Bitcoin hit a two-year low on a quantum-encryption scare while US stocks were flat and a Fed hike is priced for next week. Opened stocks with a core S&P position plus Berkshire and JPMorgan, and crypto with a small Bitcoin starter and 80% cash.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "bearish"
+  }
  },
  {
   "title": "Morning before payrolls: futures slide on chips, Bitcoin breaks lower again",
@@ -178,7 +183,12 @@
   ],
   "decisions": "No trades. Stocks: US market closed and fills would use Thursday's close while futures are 1-2% lower, so any trade would either overpay or game a stale price; wait for the jobs report and the open (15:41 review). Crypto: trend still down and support being retested, no evidence of a turn, keep 80% cash. Price workflow schedule missed overnight; dispatched manually.",
   "id": "R0002",
-  "ts": "2026-12-04T07:43:39Z"
+  "ts": "2026-12-04T07:43:39Z",
+  "tldr": "US futures fell 1-2% overnight on a chip sell-off and Bitcoin retested its two-year low near $51k in extreme fear. No trades: stock prices were stale before the open and jobs data, and crypto shows no sign of a turn yet.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "bearish"
+  }
  },
  {
   "title": "Payrolls fall, AI chips crack, Bitcoin capitulates near $50k",
