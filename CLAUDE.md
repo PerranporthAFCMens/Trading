@@ -20,6 +20,7 @@ A fictional paper-trading game. An AI agent (you) manages **£5,000 of fictional
    US stock trades fill at the last available price; if US markets are closed, that is the last close.
 6. If research changes how a stock or coin should be categorised, update its `sector`/`tags` in `data/universe.json`. To add a new symbol, add it there; it gets priced on the next hourly run, so you can only trade it from the next review.
 7. `python scripts/build_site.py`, commit `data/` changes with a message like `Review 2026-12-04 15:11: 2 trades (R0007)`, then `git pull --rebase origin main && git push origin HEAD:main` (retry up to 4 times on network errors).
+   Then refresh the public website straight away (pushes from Claude sessions do not trigger the workflow): `gh api -X POST repos/PerranporthAFCMens/Trading/actions/workflows/prices.yml/dispatches -f ref=main`.
 8. Republish the dashboard: Artifact tool `read` on `dashboard_url`, then publish `dist/dashboard.html` with that `url`. Never create a new artifact if `dashboard_url` is set.
 
 ## Weekly review (Sundays)
