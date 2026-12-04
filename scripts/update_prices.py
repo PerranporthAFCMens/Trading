@@ -60,10 +60,16 @@ def yahoo_chart(sym, rng="5d"):
     meta = res["meta"]
     closes = res["indicators"]["quote"][0]["close"]
     series = [(day(t), c) for t, c in zip(res.get("timestamp", []), closes) if c is not None]
+    mt = int(meta.get("regularMarketTime", time.time()))
+    prev = meta.get("previousClose") or meta.get("chartPreviousClose") or meta["regularMarketPrice"]
+    # chartPreviousClose is the close before the whole range; use the prior daily bar instead
+    earlier = [c for d, c in series if d < day(mt)]
+    if earlier:
+        prev = earlier[-1]
     return {
         "price": float(meta["regularMarketPrice"]),
-        "prev_close": float(meta.get("chartPreviousClose") or meta.get("previousClose") or meta["regularMarketPrice"]),
-        "market_time": int(meta.get("regularMarketTime", time.time())),
+        "prev_close": float(prev),
+        "market_time": mt,
         "currency": meta.get("currency", "USD"),
         "series": series,
     }
