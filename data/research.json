@@ -277,5 +277,74 @@
   "decisions": "Stocks: buy £400 JNJ (defensive healthcare, diversifies away from the AI-heavy index while the chip sell-off runs); hold SPY, BRK-B and JPM; keep about 27% cash until the Fed. No chip dip-buying. Crypto: buy a second small BTC tranche of £500 on record capitulation, keep about 70% cash; no altcoins while they fall faster than BTC. Price schedule still broken; dispatched manually.",
   "id": "R0003",
   "ts": "2026-12-04T15:43:26Z"
+ },
+ {
+  "title": "Bitcoin breaks $50k; stocks hold up as chips drag the index",
+  "tldr": "Bitcoin broke below $50k to about $48.2k (-8.6% on the day) after $716M of ETF outflows; the S&P fell about 1.6% on an AI/chip sell-off while BRK-B and JNJ rose. No trades: no sign of a crypto turn, and the stock book waits for the Fed on 9 December. Both portfolios lead their benchmarks.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "bearish"
+  },
+  "summary": "Fresh prices (20:42 UTC, workflow dispatched manually) show stocks at £4,956 (-0.87%) vs the S&P benchmark at £4,910 (-1.81%), and crypto at £4,882 (-2.36%) vs BTC buy-and-hold at £4,578 (-8.45%). The cash buffers and defensive tilts are doing their job. Bitcoin lost the $50k level that earlier notes treated as support, with record ETF outflows and over $1B of liquidations. Payrolls missed but the Fed hike next week is still about 95% priced; 10-year yields fell.",
+  "market_view": {
+   "stocks": "Rotation out of AI/chips into defensives continues, which suits BRK-B and JNJ. Hold the book and the 27% cash until the Fed decision on 9 December rather than trade into the close.",
+   "crypto": "Support at $50k has broken and ETF holders are still selling, so the falling-knife view from R0003 stands. Keep about 70% cash; add only on evidence of a turn (ETF inflows returning or BTC reclaiming the mid-$50ks)."
+  },
+  "findings": [
+   {
+    "headline": "Bitcoin breaks below $50k to about $48.2k after $716M of ETF outflows",
+    "detail": "Spot BTC ETFs shed $716M on what analysts called the largest capitulation day ever; liquidations topped $1B as BTC slid below $49k. ETH is under $1,550.",
+    "impact": "negative",
+    "symbols": [
+     "BTC",
+     "ETH"
+    ],
+    "sources": [
+     "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+     "https://www.cryptotimes.io/2026/12/05/crypto-liquidations-hit-1-02b-as-bitcoin-slides-below-49k/",
+     "https://www.cryptotimes.io/2026/12/04/bitcoin-ethereum-etfs-lose-870m-as-btc-slides-below-51k-eth-trades-under-1600/"
+    ]
+   },
+   {
+    "headline": "AI/chip sell-off drags the S&P about 1.6% lower while the Dow holds near flat",
+    "detail": "Nvidia and AMD led a Nasdaq drop of nearly 2% at midday on renewed OpenAI revenue fears; money rotated into the rest of the market.",
+    "impact": "negative",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/",
+     "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    ]
+   },
+   {
+    "headline": "Defensive tilts work: BRK-B +1.0% and JNJ +1.6% on a down day",
+    "detail": "Both rose with the rotation away from tech, keeping the stock portfolio about 0.9 points ahead of the S&P since start.",
+    "impact": "positive",
+    "symbols": [
+     "BRK-B",
+     "JNJ"
+    ],
+    "sources": [
+     "https://247wallst.com/cards/money-is-rotating-out-of-tech-and-into-the-rest-of-the-marke-gspc-market-bell-01m90s878ta81fnvsea7rppqs4"
+    ]
+   },
+   {
+    "headline": "Fed hike still about 95% priced for 9 December despite payrolls falling 6k",
+    "detail": "Treasury yields slid after the jobs miss, but traders kept pricing a hike; JPM slipped 1.2% with lower long yields.",
+    "impact": "neutral",
+    "symbols": [
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+     "https://finscans.com/news/2026/12/04/us-economy-sheds-6000-jobs-in-november-as-fed-rate-hike"
+    ]
+   }
+  ],
+  "decisions": "No trades. Crypto: $50k support broke with record outflows and no turn signal, so keep about 70% cash per R0003's rule. Stocks: hold the defensive book and cash until the Fed on 9 December; nothing in the news changes the earlier theses.",
+  "id": "R0004",
+  "ts": "2026-12-04T20:43:22Z"
  }
 ]
