@@ -1,0 +1,771 @@
+{
+ "note": "Initial categories from public information; the review agent updates tags as news changes.",
+ "stocks": [
+  {
+   "symbol": "AAPL",
+   "name": "Apple",
+   "sector": "Technology",
+   "tags": [
+    "Mega-cap",
+    "Quality",
+    "Growth"
+   ]
+  },
+  {
+   "symbol": "MSFT",
+   "name": "Microsoft",
+   "sector": "Technology",
+   "tags": [
+    "Mega-cap",
+    "Quality",
+    "AI",
+    "Growth"
+   ]
+  },
+  {
+   "symbol": "NVDA",
+   "name": "NVIDIA",
+   "sector": "Semiconductors",
+   "tags": [
+    "Mega-cap",
+    "AI",
+    "Growth",
+    "High-beta"
+   ]
+  },
+  {
+   "symbol": "AMZN",
+   "name": "Amazon",
+   "sector": "Consumer discretionary",
+   "tags": [
+    "Mega-cap",
+    "Growth",
+    "AI"
+   ]
+  },
+  {
+   "symbol": "GOOGL",
+   "name": "Alphabet",
+   "sector": "Communication services",
+   "tags": [
+    "Mega-cap",
+    "AI",
+    "Quality"
+   ]
+  },
+  {
+   "symbol": "META",
+   "name": "Meta Platforms",
+   "sector": "Communication services",
+   "tags": [
+    "Mega-cap",
+    "AI",
+    "Growth"
+   ]
+  },
+  {
+   "symbol": "TSLA",
+   "name": "Tesla",
+   "sector": "Consumer discretionary",
+   "tags": [
+    "Mega-cap",
+    "High-beta",
+    "Growth"
+   ]
+  },
+  {
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "sector": "Semiconductors",
+   "tags": [
+    "Mega-cap",
+    "AI",
+    "Dividend"
+   ]
+  },
+  {
+   "symbol": "AMD",
+   "name": "Advanced Micro Devices",
+   "sector": "Semiconductors",
+   "tags": [
+    "AI",
+    "High-beta",
+    "Growth"
+   ]
+  },
+  {
+   "symbol": "TSM",
+   "name": "Taiwan Semiconductor (ADR)",
+   "sector": "Semiconductors",
+   "tags": [
+    "AI",
+    "Quality"
+   ]
+  },
+  {
+   "symbol": "ASML",
+   "name": "ASML (ADR)",
+   "sector": "Semiconductors",
+   "tags": [
+    "Quality",
+    "AI"
+   ]
+  },
+  {
+   "symbol": "ARM",
+   "name": "Arm Holdings (ADR)",
+   "sector": "Semiconductors",
+   "tags": [
+    "AI",
+    "High-beta",
+    "Growth"
+   ]
+  },
+  {
+   "symbol": "INTC",
+   "name": "Intel",
+   "sector": "Semiconductors",
+   "tags": [
+    "Value",
+    "Turnaround"
+   ]
+  },
+  {
+   "symbol": "QCOM",
+   "name": "Qualcomm",
+   "sector": "Semiconductors",
+   "tags": [
+    "Value",
+    "Dividend"
+   ]
+  },
+  {
+   "symbol": "ORCL",
+   "name": "Oracle",
+   "sector": "Technology",
+   "tags": [
+    "AI",
+    "Growth"
+   ]
+  },
+  {
+   "symbol": "CRM",
+   "name": "Salesforce",
+   "sector": "Technology",
+   "tags": [
+    "Growth",
+    "AI"
+   ]
+  },
+  {
+   "symbol": "ADBE",
+   "name": "Adobe",
+   "sector": "Technology",
+   "tags": [
+    "Quality",
+    "Value"
+   ]
+  },
+  {
+   "symbol": "PLTR",
+   "name": "Palantir",
+   "sector": "Technology",
+   "tags": [
+    "AI",
+    "High-beta",
+    "Momentum"
+   ]
+  },
+  {
+   "symbol": "NFLX",
+   "name": "Netflix",
+   "sector": "Communication services",
+   "tags": [
+    "Growth",
+    "Quality"
+   ]
+  },
+  {
+   "symbol": "UBER",
+   "name": "Uber",
+   "sector": "Industrials",
+   "tags": [
+    "Growth"
+   ]
+  },
+  {
+   "symbol": "SHOP",
+   "name": "Shopify",
+   "sector": "Technology",
+   "tags": [
+    "Growth",
+    "High-beta"
+   ]
+  },
+  {
+   "symbol": "COIN",
+   "name": "Coinbase",
+   "sector": "Financials",
+   "tags": [
+    "Crypto-linked",
+    "High-beta"
+   ]
+  },
+  {
+   "symbol": "HOOD",
+   "name": "Robinhood",
+   "sector": "Financials",
+   "tags": [
+    "Crypto-linked",
+    "High-beta",
+    "Momentum"
+   ]
+  },
+  {
+   "symbol": "MSTR",
+   "name": "Strategy (MicroStrategy)",
+   "sector": "Technology",
+   "tags": [
+    "Crypto-linked",
+    "High-beta"
+   ]
+  },
+  {
+   "symbol": "JPM",
+   "name": "JPMorgan Chase",
+   "sector": "Financials",
+   "tags": [
+    "Quality",
+    "Dividend",
+    "Cyclical"
+   ]
+  },
+  {
+   "symbol": "BAC",
+   "name": "Bank of America",
+   "sector": "Financials",
+   "tags": [
+    "Value",
+    "Dividend",
+    "Cyclical"
+   ]
+  },
+  {
+   "symbol": "GS",
+   "name": "Goldman Sachs",
+   "sector": "Financials",
+   "tags": [
+    "Cyclical",
+    "Dividend"
+   ]
+  },
+  {
+   "symbol": "V",
+   "name": "Visa",
+   "sector": "Financials",
+   "tags": [
+    "Quality",
+    "Growth"
+   ]
+  },
+  {
+   "symbol": "MA",
+   "name": "Mastercard",
+   "sector": "Financials",
+   "tags": [
+    "Quality",
+    "Growth"
+   ]
+  },
+  {
+   "symbol": "BRK-B",
+   "name": "Berkshire Hathaway B",
+   "sector": "Financials",
+   "tags": [
+    "Value",
+    "Defensive",
+    "Quality"
+   ]
+  },
+  {
+   "symbol": "LLY",
+   "name": "Eli Lilly",
+   "sector": "Healthcare",
+   "tags": [
+    "Growth",
+    "Quality"
+   ]
+  },
+  {
+   "symbol": "UNH",
+   "name": "UnitedHealth",
+   "sector": "Healthcare",
+   "tags": [
+    "Defensive",
+    "Value"
+   ]
+  },
+  {
+   "symbol": "JNJ",
+   "name": "Johnson & Johnson",
+   "sector": "Healthcare",
+   "tags": [
+    "Defensive",
+    "Dividend"
+   ]
+  },
+  {
+   "symbol": "ABBV",
+   "name": "AbbVie",
+   "sector": "Healthcare",
+   "tags": [
+    "Dividend",
+    "Defensive"
+   ]
+  },
+  {
+   "symbol": "MRK",
+   "name": "Merck",
+   "sector": "Healthcare",
+   "tags": [
+    "Value",
+    "Dividend",
+    "Defensive"
+   ]
+  },
+  {
+   "symbol": "PFE",
+   "name": "Pfizer",
+   "sector": "Healthcare",
+   "tags": [
+    "Value",
+    "Dividend"
+   ]
+  },
+  {
+   "symbol": "PG",
+   "name": "Procter & Gamble",
+   "sector": "Consumer staples",
+   "tags": [
+    "Defensive",
+    "Dividend",
+    "Quality"
+   ]
+  },
+  {
+   "symbol": "KO",
+   "name": "Coca-Cola",
+   "sector": "Consumer staples",
+   "tags": [
+    "Defensive",
+    "Dividend"
+   ]
+  },
+  {
+   "symbol": "PEP",
+   "name": "PepsiCo",
+   "sector": "Consumer staples",
+   "tags": [
+    "Defensive",
+    "Dividend",
+    "Value"
+   ]
+  },
+  {
+   "symbol": "COST",
+   "name": "Costco",
+   "sector": "Consumer staples",
+   "tags": [
+    "Quality",
+    "Growth",
+    "Defensive"
+   ]
+  },
+  {
+   "symbol": "WMT",
+   "name": "Walmart",
+   "sector": "Consumer staples",
+   "tags": [
+    "Defensive",
+    "Quality"
+   ]
+  },
+  {
+   "symbol": "MCD",
+   "name": "McDonald's",
+   "sector": "Consumer discretionary",
+   "tags": [
+    "Defensive",
+    "Dividend"
+   ]
+  },
+  {
+   "symbol": "NKE",
+   "name": "Nike",
+   "sector": "Consumer discretionary",
+   "tags": [
+    "Value",
+    "Turnaround"
+   ]
+  },
+  {
+   "symbol": "HD",
+   "name": "Home Depot",
+   "sector": "Consumer discretionary",
+   "tags": [
+    "Cyclical",
+    "Dividend"
+   ]
+  },
+  {
+   "symbol": "DIS",
+   "name": "Disney",
+   "sector": "Communication services",
+   "tags": [
+    "Value",
+    "Turnaround"
+   ]
+  },
+  {
+   "symbol": "XOM",
+   "name": "Exxon Mobil",
+   "sector": "Energy",
+   "tags": [
+    "Value",
+    "Dividend",
+    "Cyclical"
+   ]
+  },
+  {
+   "symbol": "CVX",
+   "name": "Chevron",
+   "sector": "Energy",
+   "tags": [
+    "Value",
+    "Dividend",
+    "Cyclical"
+   ]
+  },
+  {
+   "symbol": "NEE",
+   "name": "NextEra Energy",
+   "sector": "Utilities",
+   "tags": [
+    "Defensive",
+    "Dividend"
+   ]
+  },
+  {
+   "symbol": "CEG",
+   "name": "Constellation Energy",
+   "sector": "Utilities",
+   "tags": [
+    "AI",
+    "Momentum"
+   ]
+  },
+  {
+   "symbol": "CAT",
+   "name": "Caterpillar",
+   "sector": "Industrials",
+   "tags": [
+    "Cyclical",
+    "Quality"
+   ]
+  },
+  {
+   "symbol": "GE",
+   "name": "GE Aerospace",
+   "sector": "Industrials",
+   "tags": [
+    "Momentum",
+    "Quality"
+   ]
+  },
+  {
+   "symbol": "BA",
+   "name": "Boeing",
+   "sector": "Industrials",
+   "tags": [
+    "Turnaround",
+    "High-beta"
+   ]
+  },
+  {
+   "symbol": "LMT",
+   "name": "Lockheed Martin",
+   "sector": "Industrials",
+   "tags": [
+    "Defensive",
+    "Dividend"
+   ]
+  },
+  {
+   "symbol": "RTX",
+   "name": "RTX",
+   "sector": "Industrials",
+   "tags": [
+    "Defensive",
+    "Dividend"
+   ]
+  },
+  {
+   "symbol": "SPY",
+   "name": "SPDR S&P 500 ETF",
+   "sector": "Index ETF",
+   "tags": [
+    "Index ETF",
+    "Core"
+   ]
+  },
+  {
+   "symbol": "QQQ",
+   "name": "Invesco Nasdaq-100 ETF",
+   "sector": "Index ETF",
+   "tags": [
+    "Index ETF",
+    "Growth"
+   ]
+  },
+  {
+   "symbol": "IWM",
+   "name": "iShares Russell 2000 ETF",
+   "sector": "Index ETF",
+   "tags": [
+    "Index ETF",
+    "Small-cap"
+   ]
+  },
+  {
+   "symbol": "GLD",
+   "name": "SPDR Gold Shares",
+   "sector": "Commodity ETF",
+   "tags": [
+    "Commodity",
+    "Defensive"
+   ]
+  },
+  {
+   "symbol": "TLT",
+   "name": "iShares 20+ Year Treasury ETF",
+   "sector": "Bond ETF",
+   "tags": [
+    "Bonds",
+    "Defensive"
+   ]
+  },
+  {
+   "symbol": "XLE",
+   "name": "Energy Select Sector SPDR",
+   "sector": "Sector ETF",
+   "tags": [
+    "Cyclical",
+    "Sector ETF"
+   ]
+  }
+ ],
+ "crypto": [
+  {
+   "symbol": "BTC",
+   "name": "Bitcoin",
+   "kraken_pair": "XBTUSD",
+   "sector": "Store of value",
+   "tags": [
+    "Large-cap",
+    "Core"
+   ]
+  },
+  {
+   "symbol": "ETH",
+   "name": "Ethereum",
+   "kraken_pair": "ETHUSD",
+   "sector": "Smart-contract platform",
+   "tags": [
+    "Large-cap",
+    "Core"
+   ]
+  },
+  {
+   "symbol": "SOL",
+   "name": "Solana",
+   "kraken_pair": "SOLUSD",
+   "sector": "Smart-contract platform",
+   "tags": [
+    "Large-cap",
+    "High-beta"
+   ]
+  },
+  {
+   "symbol": "XRP",
+   "name": "XRP",
+   "kraken_pair": "XRPUSD",
+   "sector": "Payments",
+   "tags": [
+    "Large-cap"
+   ]
+  },
+  {
+   "symbol": "ADA",
+   "name": "Cardano",
+   "kraken_pair": "ADAUSD",
+   "sector": "Smart-contract platform",
+   "tags": [
+    "Mid-cap"
+   ]
+  },
+  {
+   "symbol": "DOGE",
+   "name": "Dogecoin",
+   "kraken_pair": "XDGUSD",
+   "sector": "Meme",
+   "tags": [
+    "High-beta",
+    "Meme"
+   ]
+  },
+  {
+   "symbol": "LINK",
+   "name": "Chainlink",
+   "kraken_pair": "LINKUSD",
+   "sector": "Oracle / infrastructure",
+   "tags": [
+    "Mid-cap",
+    "DeFi"
+   ]
+  },
+  {
+   "symbol": "AVAX",
+   "name": "Avalanche",
+   "kraken_pair": "AVAXUSD",
+   "sector": "Smart-contract platform",
+   "tags": [
+    "Mid-cap",
+    "High-beta"
+   ]
+  },
+  {
+   "symbol": "DOT",
+   "name": "Polkadot",
+   "kraken_pair": "DOTUSD",
+   "sector": "Interoperability",
+   "tags": [
+    "Mid-cap"
+   ]
+  },
+  {
+   "symbol": "LTC",
+   "name": "Litecoin",
+   "kraken_pair": "LTCUSD",
+   "sector": "Payments",
+   "tags": [
+    "Mid-cap"
+   ]
+  },
+  {
+   "symbol": "BCH",
+   "name": "Bitcoin Cash",
+   "kraken_pair": "BCHUSD",
+   "sector": "Payments",
+   "tags": [
+    "Mid-cap"
+   ]
+  },
+  {
+   "symbol": "XLM",
+   "name": "Stellar",
+   "kraken_pair": "XLMUSD",
+   "sector": "Payments",
+   "tags": [
+    "Mid-cap"
+   ]
+  },
+  {
+   "symbol": "TRX",
+   "name": "TRON",
+   "kraken_pair": "TRXUSD",
+   "sector": "Smart-contract platform",
+   "tags": [
+    "Large-cap"
+   ]
+  },
+  {
+   "symbol": "UNI",
+   "name": "Uniswap",
+   "kraken_pair": "UNIUSD",
+   "sector": "DeFi",
+   "tags": [
+    "DeFi",
+    "Mid-cap"
+   ]
+  },
+  {
+   "symbol": "AAVE",
+   "name": "Aave",
+   "kraken_pair": "AAVEUSD",
+   "sector": "DeFi",
+   "tags": [
+    "DeFi",
+    "Mid-cap"
+   ]
+  },
+  {
+   "symbol": "ATOM",
+   "name": "Cosmos",
+   "kraken_pair": "ATOMUSD",
+   "sector": "Interoperability",
+   "tags": [
+    "Mid-cap"
+   ]
+  },
+  {
+   "symbol": "NEAR",
+   "name": "NEAR Protocol",
+   "kraken_pair": "NEARUSD",
+   "sector": "Smart-contract platform",
+   "tags": [
+    "Mid-cap",
+    "AI"
+   ]
+  },
+  {
+   "symbol": "SUI",
+   "name": "Sui",
+   "kraken_pair": "SUIUSD",
+   "sector": "Smart-contract platform",
+   "tags": [
+    "Mid-cap",
+    "High-beta"
+   ]
+  },
+  {
+   "symbol": "ARB",
+   "name": "Arbitrum",
+   "kraken_pair": "ARBUSD",
+   "sector": "Layer 2",
+   "tags": [
+    "Mid-cap",
+    "Layer 2"
+   ]
+  },
+  {
+   "symbol": "OP",
+   "name": "Optimism",
+   "kraken_pair": "OPUSD",
+   "sector": "Layer 2",
+   "tags": [
+    "Mid-cap",
+    "Layer 2"
+   ]
+  },
+  {
+   "symbol": "USDC",
+   "name": "USD Coin (cash parking)",
+   "kraken_pair": "USDCUSD",
+   "sector": "Stablecoin",
+   "tags": [
+    "Stablecoin",
+    "Defensive"
+   ]
+  }
+ ]
+}

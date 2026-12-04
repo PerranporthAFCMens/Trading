@@ -1,0 +1,371 @@
+<title>Agent vs Market</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a financial newspaper's markets page
+   IDEA the paper's weekly "who's winning" leader: agent vs index, scored in public
+   PICTURE the race chart: portfolio value against its benchmark since day one
+   COLOUR white, ink #121212, red #e3120b leads (the agent), slate #2e6f8e (benchmark), pale #e3ecf0 panels; night #10191e
+   TYPE Source Serif 4 display + Inter text
+   LAYOUT laptop: headline + scoreboard across, race chart full width, tabs below; phone: stacked, chart under scoreboard */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#eef2f4);--muted:light-dark(#5b6670,#9fb0bb);--rule:light-dark(#d5dde2,#2a3a44);--panel:light-dark(#e3ecf0,#172630);--red:light-dark(#e3120b,#ff5a4f);--slate:light-dark(#2e6f8e,#7fb6d1);--up:light-dark(#1a7f4b,#4fd08a);--down:light-dark(#c4210f,#ff6b5e)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+a{color:var(--slate)}
+.band{padding-block:20px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.tab-red{display:inline-block;width:44px;height:8px;background:var(--red);margin-bottom:14px}
+h1{font:700 clamp(30px,4.4vw,46px)/1.06 "Source Serif 4",Georgia,serif;letter-spacing:-.02em;margin:0 0 6px;max-width:22ch}
+h2{font:600 24px/1.15 "Source Serif 4",Georgia,serif;letter-spacing:-.01em;margin:0 0 10px}
+h3{font:600 16px/1.3 Inter,sans-serif;margin:0 0 6px}
+.sub{color:var(--muted);margin:0;max-width:70ch}
+.top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:end}
+.score{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:1px;background:var(--rule);border-block:1px solid var(--rule)}
+.card{background:var(--bg);padding:12px 14px}
+.card .k{color:var(--muted);font-size:13px}
+.card .v{font:600 28px/1.1 "Source Serif 4",serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.card .d{font-size:13px;white-space:nowrap}
+.up{color:var(--up)}.down{color:var(--down)}
+.chartbox{border-top:2px solid var(--ink);margin-top:18px;padding-top:10px}
+.chartbar{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+.seg button{font:500 13px Inter,sans-serif;background:none;color:var(--ink);border:0;padding:8px 12px;min-height:36px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.legend{display:flex;gap:14px;font-size:13px;color:var(--muted);flex-wrap:wrap}
+.legend i{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:5px}
+.fig{position:relative;height:300px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:12px Inter,sans-serif;fill:var(--muted);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+nav.tabs{display:flex;gap:2px;border-bottom:1px solid var(--rule);overflow-x:auto;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:2}
+nav.tabs a{padding:12px 14px;text-decoration:none;color:var(--muted);font-weight:500;white-space:nowrap;border-bottom:3px solid transparent}
+nav.tabs a[aria-current=page]{color:var(--ink);border-color:var(--red)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.panel{background:var(--panel);border-radius:6px;padding:14px 16px}
+.rows{display:grid;gap:6px}
+.row{display:grid;grid-template-columns:8.5em minmax(0,1fr) auto;gap:10px;align-items:center;font-size:14px}
+.row .bar{height:12px;background:color-mix(in srgb,var(--slate) 22%,transparent);border-radius:2px;overflow:hidden}
+.row .bar b{display:block;height:100%;background:var(--slate)}
+.row .bar b.r{background:var(--red)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-weight:500;color:var(--muted);border-bottom:1px solid var(--ink);padding:6px 8px;white-space:nowrap}
+td{border-bottom:1px solid var(--rule);padding:8px;vertical-align:top}
+tr.click{cursor:pointer}
+tr.click:hover td{background:var(--panel)}
+.badge{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;background:var(--panel);color:var(--ink);white-space:nowrap}
+.badge.buy{background:color-mix(in srgb,var(--up) 18%,transparent);color:var(--up)}
+.badge.sell{background:color-mix(in srgb,var(--down) 16%,transparent);color:var(--down)}
+.tag{display:inline-block;font-size:12px;border:1px solid var(--rule);border-radius:4px;padding:0 6px;margin:2px 4px 0 0;color:var(--muted)}
+.trade{border-top:1px solid var(--rule);padding:14px 0;display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:16px}
+.trade .meta{font-size:13px;color:var(--muted)}
+.trade .reason{margin:6px 0}
+.trade .src a{font-size:13px;margin-right:10px;overflow-wrap:anywhere}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.chips button{font:500 13px Inter,sans-serif;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:99px;padding:6px 12px;min-height:34px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.empty{color:var(--muted);padding:18px 0}
+.note{border-top:1px solid var(--rule);padding:16px 0}
+.finding{margin:8px 0 0;padding-left:12px;border-left:3px solid var(--rule)}
+.finding.positive{border-color:var(--up)}.finding.negative{border-color:var(--down)}
+.md h3{margin-top:14px}.md ul{padding-left:20px}
+dialog{border:0;border-radius:8px;padding:0;width:min(860px,94vw);max-height:90vh;background:var(--bg);color:var(--ink);box-shadow:0 10px 40px rgba(0,0,0,.25)}
+dialog::backdrop{background:rgba(10,20,26,.45)}
+.dlg{padding:18px 20px}
+.dlg header{display:flex;justify-content:space-between;gap:12px;align-items:start}
+.x{font-size:22px;background:none;border:0;color:var(--ink);cursor:pointer;min-width:44px;min-height:44px}
+.foot{color:var(--muted);font-size:13px;border-top:1px solid var(--rule)}
+@media(max-width:760px){.top,.grid2{grid-template-columns:minmax(0,1fr)}.trade{grid-template-columns:minmax(0,1fr);gap:4px}.fig{height:240px}.row{grid-template-columns:6.5em minmax(0,1fr) auto}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.hide-s{display:none}}
+</style>
+
+<div class="band"><div class="wrap">
+  <div class="tab-red"></div>
+  <div class="top">
+    <div>
+      <h1 id="headline">Agent vs Market</h1>
+      <p class="sub" id="subline">A fictional £5,000 stock portfolio against the S&amp;P 500, and £5,000 in crypto against Bitcoin. Every trade is made by an AI agent and comes with its reasons.</p>
+    </div>
+    <div class="score" id="score"></div>
+  </div>
+  <div class="chartbox">
+    <div class="chartbar">
+      <div class="seg" role="group" aria-label="Portfolio">
+        <button id="c-stocks" aria-pressed="true">Stocks vs S&amp;P 500</button><button id="c-crypto" aria-pressed="false">Crypto vs Bitcoin</button>
+      </div>
+      <div class="legend"><span><i style="background:var(--red)"></i>Agent portfolio</span><span><i style="background:var(--slate)"></i><span id="bench-name">S&amp;P 500</span>, same £5,000</span></div>
+    </div>
+    <div class="fig" id="race"></div>
+  </div>
+</div></div>
+
+<nav class="tabs band" style="padding-block:0" aria-label="Sections">
+  <a href="#overview">Overview</a><a href="#stocks">Stocks</a><a href="#crypto">Crypto</a><a href="#trades">Trades</a><a href="#research">Research</a><a href="#reviews">Weekly reviews</a>
+</nav>
+
+<main class="band"><div class="wrap" id="view"></div></main>
+
+<div class="band foot"><div class="wrap" id="foot"></div></div>
+
+<dialog id="dlg"><div class="dlg" id="dlg-body"></div></dialog>
+
+<script type="application/json" id="data">__DATA__</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = u => /^https:\/\//.test(u || '') ? esc(u) : null;
+const gbp = (v, dp = 2) => (v < 0 ? '−' : '') + '£' + Math.abs(v).toLocaleString('en-GB', {minimumFractionDigits: dp, maximumFractionDigits: dp});
+const pct = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(2) + '%';
+const cls = v => v > 0 ? 'up' : v < 0 ? 'down' : '';
+const fmtDate = s => new Date(s).toLocaleString('en-GB', {day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit'});
+const fmtDay = s => new Date(s).toLocaleDateString('en-GB', {day: 'numeric', month: 'short'});
+const START = D.config.starting_cash_gbp;
+const meta = (kind, sym) => (D.universe[kind] || []).find(u => u.symbol === sym) || {symbol: sym, name: sym, sector: 'Other', tags: []};
+const px = (kind, sym) => (D.prices[kind] || {})[sym] || {};
+const started = !!D.config.start;
+const snaps = D.snapshots || [];
+const last = snaps[snaps.length - 1] || {};
+
+function valuation(kind) {
+  const pf = D.portfolios?.[kind] || {cash: START, holdings: {}};
+  const rows = Object.entries(pf.holdings).map(([sym, h]) => {
+    const p = px(kind, sym).price_gbp ?? (h.cost_gbp / h.qty);
+    const value = h.qty * p;
+    return {sym, ...h, price: p, value, pnl: value - h.cost_gbp, pnlPct: (value / h.cost_gbp - 1) * 100, day: px(kind, sym).change_pct || 0, m: meta(kind, sym)};
+  }).sort((a, b) => b.value - a.value);
+  const total = pf.cash + rows.reduce((s, r) => s + r.value, 0);
+  return {pf, rows, total};
+}
+const V = {stocks: valuation('stocks'), crypto: valuation('crypto')};
+const benchNow = kind => last[kind + '_bench'] ?? START;
+
+/* ---------- header ---------- */
+{
+  const s = V.stocks.total, c = V.crypto.total, bs = benchNow('stocks'), bc = benchNow('crypto');
+  const ex = k => (V[k].total - benchNow(k)) / START * 100;
+  if (started && (D.trades || []).length) {
+    const lead = (x, name) => x >= 0 ? `ahead of ${name} by ${Math.abs(x).toFixed(1)} pts` : `behind ${name} by ${Math.abs(x).toFixed(1)} pts`;
+    $('#headline').textContent = `The agent is ${lead(ex('stocks'), 'the S&P')} in stocks and ${lead(ex('crypto'), 'Bitcoin')} in crypto`;
+  } else if (started) {
+    $('#headline').textContent = 'The game has started: £10,000 of fictional money, no trades yet';
+  }
+  const card = (k, v, d, dcls) => `<div class="card"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div><div class="d ${dcls}">${esc(d)}</div></div>`;
+  $('#score').innerHTML =
+    card('Stocks portfolio', gbp(s, 0), `${pct((s / START - 1) * 100)} · S&P ${pct((bs / START - 1) * 100)}`, cls(s - bs)) +
+    card('Crypto portfolio', gbp(c, 0), `${pct((c / START - 1) * 100)} · BTC ${pct((bc / START - 1) * 100)}`, cls(c - bc)) +
+    card('Combined', gbp(s + c, 0), `${pct(((s + c) / (2 * START) - 1) * 100)} · benchmarks ${pct(((bs + bc) / (2 * START) - 1) * 100)}`, cls(s + c - bs - bc));
+}
+
+/* ---------- SVG line chart ---------- */
+function lineChart(el, series, opts = {}) {
+  const draw = () => {
+    const W = el.clientWidth, H = el.clientHeight;
+    const m = {l: 58, r: opts.endLabels ? 92 : 16, t: 14, b: 26};
+    const pts = series.flatMap(s => s.points);
+    if (pts.length < 2) { el.innerHTML = `<svg viewBox="0 0 ${W} ${H}"><text x="${W / 2}" y="${H / 2}" text-anchor="middle">${esc(opts.empty || 'Not enough data yet')}</text></svg>`; return; }
+    let x0 = Math.min(...pts.map(p => p[0])), x1 = Math.max(...pts.map(p => p[0]));
+    if (x1 === x0) x1 = x0 + 1;
+    let y0 = Math.min(...pts.map(p => p[1])), y1 = Math.max(...pts.map(p => p[1]));
+    if (opts.base != null) { y0 = Math.min(y0, opts.base); y1 = Math.max(y1, opts.base); }
+    const pad = (y1 - y0) * 0.08 || Math.abs(y1) * 0.01 || 1; y0 -= pad; y1 += pad;
+    const X = t => m.l + (t - x0) / (x1 - x0) * (W - m.l - m.r);
+    const Y = v => m.t + (1 - (v - y0) / (y1 - y0)) * (H - m.t - m.b);
+    const step = niceStep((y1 - y0) / 4);
+    let g = '';
+    for (let v = Math.ceil(y0 / step) * step; v <= y1; v += step) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${m.l - 8}" y="${Y(v) + 4}" text-anchor="end">${esc(opts.fmtY ? opts.fmtY(v) : v)}</text>`;
+    if (opts.base != null) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(opts.base)}" y2="${Y(opts.base)}" stroke="var(--muted)" stroke-dasharray="3 4"/>`;
+    const short = x1 - x0 < 4 * 864e5;
+    const nT = W < 520 ? (short ? 2 : 3) : (short ? 4 : 6);
+    for (let i = 0; i <= nT; i++) { const t = x0 + (x1 - x0) * i / nT; g += `<text x="${X(t)}" y="${H - 6}" text-anchor="${i === 0 ? 'start' : i === nT ? 'end' : 'middle'}">${esc(short ? new Date(t).toLocaleString('en-GB', {day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit'}) : fmtDay(t))}</text>`; }
+    let lines = '', labels = '';
+    series.forEach(s => {
+      if (!s.points.length) return;
+      const d = s.points.map((p, i) => (i ? 'L' : 'M') + X(p[0]).toFixed(1) + ' ' + Y(p[1]).toFixed(1)).join('');
+      lines += `<path d="${d}" fill="none" stroke="${s.color}" stroke-width="${s.width || 2}" stroke-linejoin="round"/>`;
+      const lp = s.points[s.points.length - 1];
+      if (opts.endLabels) labels += `<text x="${X(lp[0]) + 6}" y="${Y(lp[1]) + 4}" style="fill:${s.color};font-weight:600">${esc(s.label)}</text>`;
+    });
+    let marks = '';
+    (opts.markers || []).forEach(mk => {
+      const x = X(mk.t), y = Y(mk.v), up = mk.side === 'buy';
+      marks += `<path d="M${x} ${up ? y + 4 : y - 4}l-6 ${up ? 10 : -10}h12z" fill="var(${up ? '--up' : '--down'})"><title>${esc(mk.title)}</title></path>`;
+    });
+    el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(opts.aria || 'chart')}">${g}${lines}${marks}${labels}</svg>`;
+  };
+  if (el._ro) el._ro.disconnect();
+  el._ro = new ResizeObserver(draw); el._ro.observe(el); draw();
+}
+function niceStep(raw) { const p = 10 ** Math.floor(Math.log10(raw || 1)); const n = raw / p; return (n < 1.5 ? 1 : n < 3 ? 2 : n < 7 ? 5 : 10) * p; }
+
+/* ---------- race chart ---------- */
+let raceKind = 'stocks';
+function drawRace() {
+  const t = s => Date.parse(s.ts);
+  const pts = k => snaps.filter(s => s[k] != null).map(s => [t(s), s[k]]);
+  $('#bench-name').textContent = raceKind === 'stocks' ? 'S&P 500' : 'Bitcoin';
+  lineChart($('#race'), [
+    {points: pts(raceKind + '_bench'), color: 'var(--slate)', label: raceKind === 'stocks' ? 'S&P 500' : 'Bitcoin'},
+    {points: pts(raceKind), color: 'var(--red)', width: 2.6, label: 'Agent'}
+  ], {base: START, endLabels: true, fmtY: v => '£' + Math.round(v).toLocaleString('en-GB'), empty: 'The race chart fills in as hourly prices arrive', aria: 'Portfolio value against benchmark'});
+  $('#c-stocks').setAttribute('aria-pressed', raceKind === 'stocks');
+  $('#c-crypto').setAttribute('aria-pressed', raceKind === 'crypto');
+}
+$('#c-stocks').onclick = () => { raceKind = 'stocks'; drawRace(); };
+$('#c-crypto').onclick = () => { raceKind = 'crypto'; drawRace(); };
+drawRace();
+
+/* ---------- pieces ---------- */
+const trades = (D.trades || []).slice().reverse();
+function outcome(t) {
+  const now = px(t.portfolio, t.symbol).price_gbp;
+  if (!now) return null;
+  const mv = (now / t.price_gbp - 1) * 100;
+  return t.side === 'buy' ? mv : -mv;
+}
+function tradeHtml(t) {
+  const o = outcome(t);
+  const src = (t.sources || []).map((u, i) => safeUrl(u) ? `<a href="${safeUrl(u)}" target="_blank" rel="noopener">Source ${i + 1}</a>` : '').join('');
+  const res = t.research_id ? `<a href="#research" data-note="${esc(t.research_id)}">Research ${esc(t.research_id)}</a>` : '';
+  return `<div class="trade"><div><span class="badge ${t.side}">${t.side === 'buy' ? 'Buy' : 'Sell'}</span> <b>${esc(t.symbol)}</b><div class="meta">${esc(fmtDate(t.ts))}<br>${esc(t.portfolio === 'stocks' ? 'Stocks' : 'Crypto')} · ${esc(t.id)}</div></div>
+  <div><span class="badge">${esc(t.category)}</span> <span class="meta">${gbp(t.gbp_value)} at ${gbp(t.price_gbp, t.price_gbp < 1 ? 4 : 2)} · confidence ${esc(t.confidence)} · horizon ${esc(t.horizon)}${t.realised_pnl_gbp != null ? ` · realised <span class="${cls(t.realised_pnl_gbp)}">${gbp(t.realised_pnl_gbp)}</span>` : ''}${o != null ? ` · since: <span class="${cls(o)}">${pct(o)} ${t.side === 'sell' ? '(good if price fell)' : ''}</span>` : ''}</span>
+  <p class="reason">${esc(t.reason)}</p><div class="src">${src}${res}</div></div></div>`;
+}
+function barRows(items, total, red) {
+  if (!items.length) return '<div class="empty">Nothing here yet.</div>';
+  const max = Math.max(...items.map(i => i.v));
+  return '<div class="rows">' + items.map(i => `<div class="row"><span>${esc(i.k)}</span><div class="bar"><b class="${red ? 'r' : ''}" style="width:${(i.v / max * 100).toFixed(1)}%"></b></div><span class="num">${(i.v / total * 100).toFixed(1)}%</span></div>`).join('') + '</div>';
+}
+function holdingsTable(kind) {
+  const {rows, total} = V[kind];
+  if (!rows.length) return '<div class="empty">No positions yet. All cash.</div>';
+  return `<div class="scroll"><table><thead><tr><th>Holding</th><th class="num">Value</th><th class="num">Weight</th><th class="num">P&amp;L</th><th class="num hide-s">Today</th></tr></thead><tbody>` +
+    rows.map(r => `<tr class="click" data-kind="${kind}" data-sym="${esc(r.sym)}"><td><b>${esc(r.sym)}</b> <span class="hide-s" style="color:var(--muted)">${esc(r.m.name)}</span></td><td class="num">${gbp(r.value)}</td><td class="num">${(r.value / total * 100).toFixed(1)}%</td><td class="num ${cls(r.pnl)}">${gbp(r.pnl)} (${pct(r.pnlPct)})</td><td class="num hide-s ${cls(r.day)}">${pct(r.day)}</td></tr>`).join('') +
+    '</tbody></table></div>';
+}
+
+/* ---------- views ---------- */
+function overview() {
+  const blocks = ['stocks', 'crypto'].map(kind => {
+    const {pf, rows, total} = V[kind];
+    const alloc = rows.map(r => ({k: r.sym, v: r.value})).concat(pf.cash > 0.5 ? [{k: 'Cash', v: pf.cash}] : []);
+    return `<section><h2>${kind === 'stocks' ? 'Stocks' : 'Crypto'}: ${gbp(total)}</h2><p class="sub" style="margin-bottom:12px">Cash ${gbp(pf.cash)} · realised ${gbp(pf.realised_pnl || 0)} · fees paid ${gbp(pf.fees_paid || 0)}</p>${barRows(alloc, total, kind === 'crypto')}<p><a href="#${kind}">Open the ${kind} portfolio →</a></p></section>`;
+  }).join('');
+  const latestReview = (D.reviews || []).slice(-1)[0];
+  const latestNote = (D.research || []).slice(-1)[0];
+  return `<div class="grid2">${blocks}</div>
+  <div class="grid2" style="margin-top:28px">
+    <section><h2>Latest trades</h2>${trades.slice(0, 4).map(tradeHtml).join('') || '<div class="empty">No trades yet.</div>'}<p><a href="#trades">All trades →</a></p></section>
+    <section><h2>Latest thinking</h2>${latestNote ? `<div class="panel"><h3>${esc(latestNote.title)}</h3><p class="sub">${esc(fmtDate(latestNote.ts))}</p><p>${esc(latestNote.summary)}</p><a href="#research">Read the research →</a></div>` : '<div class="empty">The first research note will appear after the first review.</div>'}
+    ${latestReview ? `<div class="panel" style="margin-top:14px"><h3>Week ${esc(latestReview.week)}: ${esc(latestReview.headline)}</h3><a href="#reviews">Read the weekly review →</a></div>` : ''}</section>
+  </div>`;
+}
+let tagFilter = {stocks: 'All', crypto: 'All'};
+function portfolio(kind) {
+  const {pf, rows, total} = V[kind];
+  const bySector = {};
+  rows.forEach(r => bySector[r.m.sector] = (bySector[r.m.sector] || 0) + r.value);
+  const sectors = Object.entries(bySector).map(([k, v]) => ({k, v})).sort((a, b) => b.v - a.v);
+  const tags = ['All', ...new Set(D.universe[kind].flatMap(u => u.tags))];
+  const held = new Set(rows.map(r => r.sym));
+  const list = D.universe[kind].filter(u => tagFilter[kind] === 'All' || u.tags.includes(tagFilter[kind]));
+  const bench = benchNow(kind);
+  return `<div class="grid2"><section><h2>${kind === 'stocks' ? 'Stock' : 'Crypto'} holdings</h2><p class="sub" style="margin-bottom:10px">${gbp(total)} (${pct((total / START - 1) * 100)}) against ${kind === 'stocks' ? 'the S&P 500' : 'Bitcoin'} at ${gbp(bench)} (${pct((bench / START - 1) * 100)}). Cash ${gbp(pf.cash)}. Tap a holding for its chart and trades.</p>${holdingsTable(kind)}</section>
+  <section><h2>By ${kind === 'stocks' ? 'sector' : 'category'}</h2>${barRows(sectors.concat(pf.cash > 0.5 ? [{k: 'Cash', v: pf.cash}] : []), total, kind === 'crypto')}</section></div>
+  <section style="margin-top:28px"><h2>Watchlist and categories</h2><p class="sub">Every ${kind === 'stocks' ? 'stock and ETF' : 'coin'} the agent may trade, categorised from public information. The agent updates tags as news changes.</p>
+  <div class="chips" id="tagchips">${tags.map(t => `<button data-tag="${esc(t)}" aria-pressed="${t === tagFilter[kind]}">${esc(t)}</button>`).join('')}</div>
+  <div class="scroll"><table><thead><tr><th>Symbol</th><th class="hide-s">Name</th><th>${kind === 'stocks' ? 'Sector' : 'Category'}</th><th class="hide-s">Tags</th><th class="num">Price</th><th class="num">Today</th></tr></thead><tbody>
+  ${list.map(u => { const p = px(kind, u.symbol); return `<tr class="click" data-kind="${kind}" data-sym="${esc(u.symbol)}"><td><b>${esc(u.symbol)}</b>${held.has(u.symbol) ? ' <span class="badge buy">held</span>' : ''}</td><td class="hide-s">${esc(u.name)}</td><td>${esc(u.sector)}</td><td class="hide-s">${u.tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</td><td class="num">${p.price_gbp != null ? gbp(p.price_gbp, p.price_gbp < 1 ? 4 : 2) : '–'}</td><td class="num ${cls(p.change_pct)}">${p.change_pct != null ? pct(p.change_pct) : '–'}</td></tr>`; }).join('')}
+  </tbody></table></div></section>`;
+}
+let tradeFilter = {pf: 'All', cat: 'All'};
+function tradesView() {
+  const cats = ['All', ...D.config.trade_categories.filter(c => trades.some(t => t.category === c))];
+  const list = trades.filter(t => (tradeFilter.pf === 'All' || t.portfolio === tradeFilter.pf) && (tradeFilter.cat === 'All' || t.category === tradeFilter.cat));
+  const byCat = {};
+  trades.forEach(t => { const o = outcome(t); if (o == null) return; const c = byCat[t.category] ||= {n: 0, w: 0}; c.n++; c.w += o > 0; });
+  const catRows = Object.entries(byCat).map(([k, c]) => `<tr><td>${esc(k)}</td><td class="num">${c.n}</td><td class="num">${Math.round(c.w / c.n * 100)}%</td></tr>`).join('');
+  return `<div class="grid2"><section><h2>Every trade, with its reason</h2><p class="sub">${trades.length} trades so far. "Since" shows how the price has moved after the trade; a sell is good if the price then fell.</p>
+  <div class="chips" id="pfchips">${['All', 'stocks', 'crypto'].map(p => `<button data-pf="${p}" aria-pressed="${p === tradeFilter.pf}">${p === 'All' ? 'Both portfolios' : p === 'stocks' ? 'Stocks' : 'Crypto'}</button>`).join('')}</div>
+  <div class="chips" id="catchips">${cats.map(c => `<button data-cat="${esc(c)}" aria-pressed="${c === tradeFilter.cat}">${esc(c === 'All' ? 'All categories' : c)}</button>`).join('')}</div></section>
+  <section><h2>Hit rate by category</h2>${catRows ? `<div class="scroll"><table><thead><tr><th>Category</th><th class="num">Trades</th><th class="num">Right so far</th></tr></thead><tbody>${catRows}</tbody></table></div>` : '<div class="empty">No trades yet.</div>'}</section></div>
+  <section style="margin-top:10px">${list.map(tradeHtml).join('') || '<div class="empty">No trades match.</div>'}</section>`;
+}
+function researchView() {
+  const notes = (D.research || []).slice().reverse();
+  if (!notes.length) return '<h2>Research</h2><div class="empty">Research notes from each review appear here, with sources.</div>';
+  return '<h2>Research notes</h2><p class="sub">Each review searches the news independently, records what it found, and links the trades it led to.</p>' + notes.map(n => {
+    const linked = (D.trades || []).filter(t => t.research_id === n.id).map(t => `${t.side === 'buy' ? 'Buy' : 'Sell'} ${t.symbol}`);
+    return `<article class="note" id="note-${esc(n.id)}"><h3>${esc(n.title)}</h3><div class="sub">${esc(n.id)} · ${esc(fmtDate(n.ts))}${linked.length ? ' · led to: ' + esc(linked.join(', ')) : ' · no trades'}</div>
+    <p>${esc(n.summary)}</p>${n.market_view ? `<p class="sub"><b>Stocks view:</b> ${esc(n.market_view.stocks || '')}<br><b>Crypto view:</b> ${esc(n.market_view.crypto || '')}</p>` : ''}
+    ${(n.findings || []).map(f => `<div class="finding ${esc(f.impact)}"><b>${esc(f.headline)}</b>${f.symbols?.length ? ' <span class="tag">' + f.symbols.map(esc).join('</span><span class="tag">') + '</span>' : ''}<div>${esc(f.detail)}</div><div class="src">${(f.sources || []).map((u, i) => safeUrl(u) ? `<a href="${safeUrl(u)}" target="_blank" rel="noopener">Source ${i + 1}</a> ` : '').join('')}</div></div>`).join('')}
+    <p><b>Decisions:</b> ${esc(n.decisions)}</p></article>`;
+  }).join('');
+}
+function md(s) {
+  return esc(s).split(/\n{2,}/).map(b => {
+    if (/^#{1,3} /.test(b)) return `<h3>${b.replace(/^#+ /, '')}</h3>`;
+    if (/^[-*] /m.test(b)) return '<ul>' + b.split('\n').filter(l => l.trim()).map(l => `<li>${l.replace(/^[-*] /, '')}</li>`).join('') + '</ul>';
+    return `<p>${b.replace(/\n/g, '<br>')}</p>`;
+  }).join('').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\[([^\]]+)\]\((https:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+}
+function reviewsView() {
+  const rv = (D.reviews || []).slice().reverse();
+  if (!rv.length) return '<h2>Weekly reviews</h2><div class="empty">The first weekly review arrives on Sunday evening: what worked, what failed, and what changes next week.</div>';
+  return '<h2>Weekly reviews</h2>' + rv.map(r => {
+    const p = r.stats?.portfolios || {};
+    const tile = (k, n) => p[k] ? `<div class="card"><div class="k">${n} this week</div><div class="v ${cls(p[k].return_pct)}">${pct(p[k].return_pct)}</div><div class="d">benchmark ${pct(p[k].benchmark_return_pct)} · ${p[k].excess_pct >= 0 ? 'beat by' : 'lagged by'} ${Math.abs(p[k].excess_pct).toFixed(2)} pts</div></div>` : '';
+    const list = (h, a) => a?.length ? `<h3>${h}</h3><ul>${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
+    return `<article class="note"><h2>Week ${esc(r.week)}: ${esc(r.headline)}</h2><div class="score" style="margin:10px 0">${tile('stocks', 'Stocks')}${tile('crypto', 'Crypto')}</div>
+    <div class="grid2"><div>${list('What worked', r.successes)}${list('What failed', r.failures)}</div><div>${list('Lessons', r.lessons)}${list('Next week', r.next_week)}</div></div>
+    ${r.body_markdown ? `<details><summary>Full write-up</summary><div class="md">${md(r.body_markdown)}</div></details>` : ''}</article>`;
+  }).join('');
+}
+
+/* ---------- drill-down ---------- */
+function openHolding(kind, sym) {
+  const m = meta(kind, sym), p = px(kind, sym), h = D.portfolios?.[kind]?.holdings?.[sym];
+  const hist = (D.history?.[kind]?.[sym] || []).map(([d, v]) => [Date.parse(d), v]);
+  const ts = (D.trades || []).filter(t => t.portfolio === kind && t.symbol === sym);
+  const value = h ? h.qty * (p.price_gbp || 0) : 0;
+  $('#dlg-body').innerHTML = `<header><div><h2 style="margin:0">${esc(sym)} · ${esc(m.name)}</h2><div class="sub">${esc(m.sector)} ${m.tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div></div><button class="x" id="dlg-x" aria-label="Close">×</button></header>
+  <div class="score" style="margin:12px 0">
+   <div class="card"><div class="k">Price</div><div class="v">${p.price_gbp != null ? gbp(p.price_gbp, p.price_gbp < 1 ? 4 : 2) : '–'}</div><div class="d ${cls(p.change_pct)}">${p.change_pct != null ? pct(p.change_pct) + ' today' : ''}${p.currency === 'USD' ? ' · $' + Number(p.price).toLocaleString('en-US', {maximumFractionDigits: 4}) : ''}</div></div>
+   <div class="card"><div class="k">Position</div><div class="v">${h ? gbp(value) : 'None'}</div><div class="d ${h ? cls(value - h.cost_gbp) : ''}">${h ? `cost ${gbp(h.cost_gbp)} · ${pct((value / h.cost_gbp - 1) * 100)}` : 'not held'}</div></div>
+  </div>
+  <div class="fig" id="hfig" style="height:260px"></div>
+  <p class="sub" style="font-size:13px">Daily closing price in GBP. Green triangles mark the agent's buys, red its sells.</p>
+  <h3 style="margin-top:12px">Trades in ${esc(sym)}</h3>${ts.slice().reverse().map(tradeHtml).join('') || '<div class="empty">No trades yet.</div>'}`;
+  const dlg = $('#dlg'); dlg.showModal();
+  $('#dlg-x').onclick = () => dlg.close();
+  lineChart($('#hfig'), [{points: hist, color: 'var(--ink)', label: sym}], {
+    fmtY: v => '£' + (v < 10 ? v.toFixed(2) : Math.round(v).toLocaleString('en-GB')), empty: 'Price history arrives with the next hourly update', aria: sym + ' price',
+    markers: ts.map(t => ({t: Date.parse(t.ts), v: t.price_gbp, side: t.side, title: `${t.side} ${gbp(t.gbp_value)} · ${t.category}`}))
+  });
+}
+$('#dlg').addEventListener('click', e => { if (e.target.id === 'dlg') e.target.close(); });
+
+/* ---------- router ---------- */
+const routes = {overview, stocks: () => portfolio('stocks'), crypto: () => portfolio('crypto'), trades: tradesView, research: researchView, reviews: reviewsView};
+function render() {
+  if ($('#dlg').open) $('#dlg').close();
+  const r = (location.hash || '#overview').slice(1);
+  const name = routes[r] ? r : 'overview';
+  $('#view').innerHTML = routes[name]();
+  document.querySelectorAll('nav.tabs a').forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + name ? 'page' : 'false'));
+  $('#view').querySelectorAll('tr.click').forEach(tr => tr.onclick = () => openHolding(tr.dataset.kind, tr.dataset.sym));
+  $('#view').querySelectorAll('#tagchips button').forEach(b => b.onclick = () => { tagFilter[name] = b.dataset.tag; render(); });
+  $('#view').querySelectorAll('#pfchips button').forEach(b => b.onclick = () => { tradeFilter.pf = b.dataset.pf; render(); });
+  $('#view').querySelectorAll('#catchips button').forEach(b => b.onclick = () => { tradeFilter.cat = b.dataset.cat; render(); });
+  $('#view').querySelectorAll('a[data-note]').forEach(a => a.onclick = e => { e.preventDefault(); location.hash = '#research'; setTimeout(() => document.getElementById('note-' + a.dataset.note)?.scrollIntoView(), 50); });
+}
+window.addEventListener('hashchange', render);
+render();
+
+$('#foot').innerHTML = `Fictional money only: no real trades are placed. Prices from Yahoo Finance and Kraken, updated hourly${D.prices.updated ? ', last at ' + esc(fmtDate(D.prices.updated)) : ''}; this page was built ${esc(fmtDate(D.built))}. Stock trades fill at the latest available price (the last close when US markets are shut). Fees: ${esc(D.config.fees_pct.stocks)}% per stock trade, ${esc(D.config.fees_pct.crypto)}% per crypto trade. Game started ${D.config.start ? esc(fmtDate(D.config.start.ts)) : 'soon'}. Not financial advice.`;
+}
+</script>

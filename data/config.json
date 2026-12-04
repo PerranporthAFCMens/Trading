@@ -1,0 +1,36 @@
+{
+ "game": "Fictional paper-trading game: can an AI agent beat the market with \u00a35,000 in stocks and \u00a35,000 in crypto?",
+ "starting_cash_gbp": 5000,
+ "fees_pct": {
+  "stocks": 0.15,
+  "crypto": 0.4
+ },
+ "fee_note": "Approximates a UK retail broker's FX + commission on US stocks, and Kraken/Coinbase retail taker fees on crypto.",
+ "min_trade_gbp": 50,
+ "benchmarks": {
+  "stocks_index": {
+   "name": "S&P 500 (in GBP)",
+   "yahoo": "^GSPC"
+  },
+  "crypto": {
+   "name": "Bitcoin buy-and-hold",
+   "symbol": "BTC"
+  }
+ },
+ "trade_categories": [
+  "Momentum",
+  "Value",
+  "News catalyst",
+  "Earnings",
+  "Macro",
+  "Sector rotation",
+  "Thematic",
+  "Index core",
+  "Rebalance",
+  "Take profit",
+  "Stop loss",
+  "Risk off"
+ ],
+ "dashboard_url": null,
+ "review_schedule": "07:41, 15:11 and 20:41 UK time every day; weekly review Sundays 18:13 UK time"
+}
