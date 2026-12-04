@@ -7,7 +7,7 @@ A fictional paper-trading game. An AI agent (you) manages **£5,000 of fictional
 - `.github/workflows/prices.yml` runs hourly on GitHub Actions: `scripts/update_prices.py` writes `data/prices.json`, `data/price_history.json` and appends `data/snapshots.json`. The Claude cloud sandbox cannot reach price APIs, so **always use the prices in the repo**; never invent prices.
 - `scripts/trade.py` is the only way to trade. It enforces the rules (long only, no leverage, cash ≥ 0, fees, a written reason, at least one source or research note) and appends to `data/trades.json` and `data/portfolios.json`.
 - `scripts/log_research.py` and `scripts/log_review.py` record research notes and weekly reviews.
-- `scripts/build_site.py` bundles everything into `dist/dashboard.html`, which is published as a Claude Artifact (URL in `data/config.json` → `dashboard_url`).
+- `scripts/build_site.py` bundles everything into `dist/dashboard.html`, which is published as a Claude Artifact (URL in `data/config.json` → `dashboard_url`) and, by the workflow, to GitHub Pages at https://perranporthafcmens.github.io/Trading/ (hourly and after every push of trades or research).
 
 ## Each scheduled review (three times a day)
 
