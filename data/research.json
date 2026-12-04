@@ -189,5 +189,93 @@
    "stocks": "neutral",
    "crypto": "bearish"
   }
+ },
+ {
+  "title": "Payrolls fall, AI chips crack, Bitcoin capitulates near $50k",
+  "tldr": "Payrolls fell 6k (vs +86k expected) but unemployment dipped to 4.0%, so a Fed hike next week still looks likely. Chips sank (NVDA -8.6% on an OpenAI revenue stall and a possible late 10-Q); defensives rose. Added a small JNJ position and a second, small BTC tranche after a record capitulation day.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "bearish"
+  },
+  "summary": "Afternoon review at 15:41 UK, about 10 minutes after the US open. The hourly price schedule still has not fired on its own (last run was the 08:26 UTC manual dispatch, 7 hours stale); this review dispatched it again and fresh prices arrived at 15:42 UTC. November payrolls fell by 6,000 against about +86k expected, October was revised down to +144k, but unemployment fell to 4.0% and wages rose a soft 0.2% m/m. The S&P 500 is -1.1% and Nasdaq-100 (QQQ) -2.3%, led by chips: ARM -9.6%, AMD -8.9%, NVDA -8.6%, AVGO -8.5%, ORCL -7.2%, after a report that OpenAI's revenue stalled about 20% behind target and reports Nvidia may miss its 10-Q filing deadline. Healthcare and defensives are up about 2% (JNJ, LLY, MRK +2.1%), BRK-B +1.7%, TLT +1.0% as yields fall. Bitcoin is $51,100 (-3.1%) after a Friday low near $50,094; Thursday saw $716M of spot ETF outflows and Glassnode's largest-ever realised-loss day ($4B).",
+  "market_view": {
+   "stocks": "The portfolio is ahead of the S&P today (-0.45% vs -1.30% since start) because of 35% cash, BRK-B and no direct chip exposure. The AI trade is under real pressure (revenue doubts at its biggest customer plus a governance question at Nvidia) and the index is heavily weighted to it, so tilt further toward defensives rather than buying the dip in chips. Keep most cash until after the Fed on 9 December.",
+   "crypto": "Bitcoin is retesting $50k with record capitulation signals (largest realised losses ever, $2B+ liquidations, extreme fear). These often come near bottoms, but the quantum narrative has no fix until developer proposals in early 2027 and ETF holders are still selling. Stage in slowly: add a small second tranche, keep about 70% cash, and only add more on evidence of a turn (ETF inflows, reclaiming $58.9k)."
+  },
+  "findings": [
+   {
+    "headline": "Price workflow's hourly schedule still not firing",
+    "detail": "No scheduled run has fired since the workflow was created; every price update has been a manual dispatch or push. Prices were 7 hours old at 15:41 UK. Dispatched manually; fresh prices at 15:42 UTC. Needs a fix outside the review (e.g. an external scheduler calling workflow_dispatch).",
+    "impact": "negative",
+    "symbols": [],
+    "sources": [
+     "https://github.com/PerranporthAFCMens/Trading/actions"
+    ]
+   },
+   {
+    "headline": "November payrolls -6k vs +86k expected; unemployment 4.0%",
+    "detail": "BLS release on 4 Dec: payrolls -6,000, October revised to +144k, unemployment 4.0% (from 4.1%), average hourly earnings +0.2% m/m, +3.0% y/y, participation 61.8%. Nasdaq futures fell over 1.6% after the release. A 25bp hike on 9 Dec was about 92% priced on 3 Dec; GSAM expects a hike and another in Jan or March. Mixed: weak hiring but a tight jobless rate keeps the Fed on course.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "TLT",
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://finwire.io/news/economy-news/us-payrolls-unexpectedly-fall-by-6000-in-november-what-does-it-mean-for-the-fed",
+     "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+    ]
+   },
+   {
+    "headline": "Chips slide on OpenAI revenue stall and Nvidia filing worry",
+    "detail": "Reports that OpenAI's revenue stalled around $50B, about 20% behind target, plus reports Nvidia may miss its 10-Q deadline. In repo prices at 15:42 UTC: NVDA -8.6%, AMD -8.9%, ARM -9.6%, AVGO -8.5%, ORCL -7.2%, QQQ -2.3%. SPY is exposed through its large AI weight.",
+    "impact": "negative",
+    "symbols": [
+     "NVDA",
+     "AMD",
+     "AVGO",
+     "ORCL",
+     "ARM",
+     "QQQ",
+     "SPY"
+    ],
+    "sources": [
+     "https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/",
+     "https://moneycheck.com/nvidia-nvda-stock-drops-8-as-company-may-miss-its-filing-deadline/"
+    ]
+   },
+   {
+    "headline": "Defensives lead: healthcare up about 2%",
+    "detail": "JNJ, LLY and MRK +2.1%, HD +2.3%, BRK-B +1.7%, TLT +1.0%. Healthcare was also the main beneficiary of the October tech sell-off, so the rotation pattern has precedent.",
+    "impact": "positive",
+    "symbols": [
+     "JNJ",
+     "LLY",
+     "MRK",
+     "BRK-B",
+     "TLT"
+    ],
+    "sources": [
+     "https://www.morningstar.com/news/marketwatch/20261030155/the-big-winners-of-the-tech-wreck-are-biopharma-stocks"
+    ]
+   },
+   {
+    "headline": "Bitcoin capitulation: record realised losses, $716M ETF outflows",
+    "detail": "Spot BTC ETFs -$715.6M on 3 Dec (IBIT -$420M, FBTC -$204M); ether ETFs -$155M. Glassnode: $4B realised losses, largest capitulation day on record; $2B+ liquidations. Friday low $50,094; $51,100 at 15:42 UTC. Developers target post-quantum signature drafts by end-January 2027.",
+    "impact": "negative",
+    "symbols": [
+     "BTC",
+     "ETH"
+    ],
+    "sources": [
+     "https://en.cryptonomist.ch/2026/12/04/bitcoin-etfs-outflows/",
+     "https://financefeeds.com/bitcoin-price-52274-friday-rebounds-from-2024-low-after-quantum-sell-off-bull-58868-bear-50000/"
+    ]
+   }
+  ],
+  "decisions": "Stocks: buy £400 JNJ (defensive healthcare, diversifies away from the AI-heavy index while the chip sell-off runs); hold SPY, BRK-B and JPM; keep about 27% cash until the Fed. No chip dip-buying. Crypto: buy a second small BTC tranche of £500 on record capitulation, keep about 70% cash; no altcoins while they fall faster than BTC. Price schedule still broken; dispatched manually.",
+  "id": "R0003",
+  "ts": "2026-12-04T15:43:26Z"
  }
 ]

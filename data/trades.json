@@ -99,5 +99,57 @@
   "gbp_value": 1000.0,
   "fee_gbp": 4.0,
   "cash_after": 4000.0
+ },
+ {
+  "id": "T0005",
+  "ts": "2026-12-04T15:43:33Z",
+  "portfolio": "stocks",
+  "side": "buy",
+  "symbol": "JNJ",
+  "name": "Johnson & Johnson",
+  "category": "Sector rotation",
+  "reason": "Chip and AI stocks fell 7-10% today on an OpenAI revenue stall and a possible late Nvidia 10-Q, while healthcare rose about 2%. JNJ is a low-beta, non-AI defensive that diversifies a book whose SPY core is heavily AI-weighted; healthcare also led after the October tech sell-off. Funded from cash, keeping about 27% cash for after the Fed.",
+  "sources": [
+   "https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/",
+   "https://www.morningstar.com/news/marketwatch/20261030155/the-big-winners-of-the-tech-wreck-are-biopharma-stocks"
+  ],
+  "research_id": "R0003",
+  "confidence": "medium",
+  "horizon": "weeks",
+  "price_gbp": 207.750816,
+  "price_native": 269.86,
+  "currency": "USD",
+  "price_time": "2026-12-04T15:42:10Z",
+  "fx_gbpusd": 1.29896,
+  "qty": 1.9224954572500934,
+  "gbp_value": 400.0,
+  "fee_gbp": 0.6,
+  "cash_after": 1350.0
+ },
+ {
+  "id": "T0006",
+  "ts": "2026-12-04T15:43:33Z",
+  "portfolio": "crypto",
+  "side": "buy",
+  "symbol": "BTC",
+  "name": "Bitcoin",
+  "category": "Value",
+  "reason": "Second small tranche of a staged entry. Thursday was the largest realised-loss day on record (Glassnode, $4B) with $716M of spot ETF outflows and $2B+ liquidations, and BTC is testing $50k support; capitulation like this often comes near a low. The quantum narrative is unresolved, so this is only £500 and about 70% of the crypto book stays in cash; more only on ETF inflows or a reclaim of $58.9k.",
+  "sources": [
+   "https://en.cryptonomist.ch/2026/12/04/bitcoin-etfs-outflows/",
+   "https://financefeeds.com/bitcoin-price-52274-friday-rebounds-from-2024-low-after-quantum-sell-off-bull-58868-bear-50000/"
+  ],
+  "research_id": "R0003",
+  "confidence": "low",
+  "horizon": "weeks",
+  "price_gbp": 39341.08825522,
+  "price_native": 51102.5,
+  "currency": "USD",
+  "price_time": "2026-12-04T15:42:16Z",
+  "fx_gbpusd": 1.29896,
+  "qty": 0.012658521207377189,
+  "gbp_value": 500.0,
+  "fee_gbp": 2.0,
+  "cash_after": 3500.0
  }
 ]
