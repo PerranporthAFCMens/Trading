@@ -1,0 +1,103 @@
+[
+ {
+  "id": "T0001",
+  "ts": "2026-12-04T00:20:08Z",
+  "portfolio": "stocks",
+  "side": "buy",
+  "symbol": "SPY",
+  "name": "SPDR S&P 500 ETF",
+  "category": "Index core",
+  "reason": "Core holding that tracks the benchmark. The S&P 500 is flat and sitting on its 50-day average, so there is no strong signal to bet against it; owning 40% in the index keeps the portfolio from falling far behind while the tilts are tested.",
+  "sources": [
+   "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+  ],
+  "research_id": "R0001",
+  "confidence": "high",
+  "horizon": "months",
+  "price_gbp": 570.258135,
+  "price_native": 739.18,
+  "currency": "USD",
+  "price_time": "2026-12-03T21:00:00Z",
+  "fx_gbpusd": 1.29622,
+  "qty": 3.5019228616528193,
+  "gbp_value": 2000.0,
+  "fee_gbp": 3.0,
+  "cash_after": 3000.0
+ },
+ {
+  "id": "T0002",
+  "ts": "2026-12-04T00:20:08Z",
+  "portfolio": "stocks",
+  "side": "buy",
+  "symbol": "BRK-B",
+  "name": "Berkshire Hathaway B",
+  "category": "Macro",
+  "reason": "Markets price a near-certain Fed hike next week. Berkshire's very large cash and Treasury pile earns more as rates rise, and the stock is in an uptrend (+10% in 30 days, above its 50-day average), so it is a defensive way to stay invested into a hawkish Fed.",
+  "sources": [
+   "https://ey.com/en_us/insights/strategy/macroeconomics/fomc-meeting"
+  ],
+  "research_id": "R0001",
+  "confidence": "medium",
+  "horizon": "months",
+  "price_gbp": 443.180942,
+  "price_native": 574.46,
+  "currency": "USD",
+  "price_time": "2026-12-03T21:00:02Z",
+  "fx_gbpusd": 1.29622,
+  "qty": 1.6897725714929321,
+  "gbp_value": 750.0,
+  "fee_gbp": 1.12,
+  "cash_after": 2250.0
+ },
+ {
+  "id": "T0003",
+  "ts": "2026-12-04T00:20:08Z",
+  "portfolio": "stocks",
+  "side": "buy",
+  "symbol": "JPM",
+  "name": "JPMorgan Chase",
+  "category": "Macro",
+  "reason": "A December rate hike (about 96% priced) widens bank lending margins. JPMorgan is the highest-quality large bank and sits only about 1.5% below its 50-day average, a reasonable entry versus chasing names that already ran.",
+  "sources": [
+   "https://ey.com/en_us/insights/strategy/macroeconomics/fomc-meeting",
+   "https://kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+  ],
+  "research_id": "R0001",
+  "confidence": "medium",
+  "horizon": "weeks",
+  "price_gbp": 247.573714,
+  "price_native": 320.91,
+  "currency": "USD",
+  "price_time": "2026-12-03T21:00:03Z",
+  "fx_gbpusd": 1.29622,
+  "qty": 2.016571113038277,
+  "gbp_value": 500.0,
+  "fee_gbp": 0.75,
+  "cash_after": 1750.0
+ },
+ {
+  "id": "T0004",
+  "ts": "2026-12-04T00:20:08Z",
+  "portfolio": "crypto",
+  "side": "buy",
+  "symbol": "BTC",
+  "name": "Bitcoin",
+  "category": "Index core",
+  "reason": "Small starter position after Bitcoin's fall to a two-year low. The trend is clearly broken (down 32% in 30 days, about 24% under its 50-day average) and the quantum-encryption scare is a new narrative, so most of the crypto money stays in cash; this 20% keeps some exposure in case the panic reverses quickly.",
+  "sources": [
+   "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html"
+  ],
+  "research_id": "R0001",
+  "confidence": "low",
+  "horizon": "weeks",
+  "price_gbp": 40568.34487973,
+  "price_native": 52585.5,
+  "currency": "USD",
+  "price_time": "2026-12-04T00:18:43Z",
+  "fx_gbpusd": 1.29622,
+  "qty": 0.024551161822173623,
+  "gbp_value": 1000.0,
+  "fee_gbp": 4.0,
+  "cash_after": 4000.0
+ }
+]

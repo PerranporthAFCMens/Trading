@@ -31,6 +31,17 @@
   "Stop loss",
   "Risk off"
  ],
- "dashboard_url": null,
- "review_schedule": "07:41, 15:11 and 20:41 UK time every day; weekly review Sundays 18:13 UK time"
+ "dashboard_url": "https://claude.ai/artifact/EuUShnRgvgXqua6vSgLUkB",
+ "review_schedule": "07:41, 15:11 and 20:41 UK time every day; weekly review Sundays 18:13 UK time",
+ "start": {
+  "ts": "2026-12-04T00:20:00Z",
+  "benchmark_units": {
+   "stocks": 0.8751171350629882,
+   "crypto": 0.12324880432818085
+  },
+  "benchmark_start_prices_gbp": {
+   "stocks": 5713.520853,
+   "crypto": 40568.34487973
+  }
+ }
 }

@@ -1,0 +1,106 @@
+[
+ {
+  "title": "Opening positions: quantum scare hits crypto, Fed hike priced for next week",
+  "summary": "The game starts the morning after Bitcoin fell about 9% to its lowest level since August 2024, after the NSA told sensitive US government systems to speed up the move to quantum-proof encryption. US stocks were flat (S&P 500 +0.06% to 7,406) with money rotating into cybersecurity and quantum names. Markets price a near-certain Fed rate hike next week, and the November jobs report is due at 13:30 UK time today. The opening stance is a core S&P position with defensive and rate-sensitive tilts in stocks, and mostly cash in crypto while Bitcoin's trend is broken.",
+  "market_view": {
+   "stocks": "Index near its 50-day average and flat on the day; a hawkish Fed and an expanding Senate probe into Nvidia argue for staying close to the index with tilts to quality financials, and holding cash to deploy after the jobs report.",
+   "crypto": "Severe downtrend: BTC is down 32% in 30 days and about 24% below its 50-day average in GBP, ETH down 31%. A new risk narrative (quantum attacks on bitcoin's cryptography) is unlikely to fade within days. Trend-following says stay mostly in cash; take only a small starter position."
+  },
+  "findings": [
+   {
+    "headline": "Bitcoin falls about 9% to a two-year low on quantum-encryption warning",
+    "detail": "Bitcoin traded around $54,000 (-9%) after dipping below $51,000, its lowest since August 2024, roughly $1.5T below its record. The NSA told the most sensitive government systems to 'immediately accelerate' adoption of quantum-proof encryption. Strategy fell about 15% and Coinbase 7.6%.",
+    "impact": "negative",
+    "symbols": [
+     "BTC",
+     "ETH",
+     "MSTR",
+     "COIN"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html",
+     "https://www.fool.com/investing/2026/12/03/bitcoin-dips-below-usd52-000-on-quantum-computing-fears-here-s-why-investors-should-be-concerned/"
+    ]
+   },
+   {
+    "headline": "Cybersecurity and quantum stocks surge on the same warning",
+    "detail": "Palo Alto +14.2%, Zscaler +14.3%, Cloudflare +13.2%; CrowdStrike, Fortinet and Okta up more than 10% early; IBM up over 5%; D-Wave +13.4%, IonQ +20.3%, Rigetti +16.1%. None of these were in the game's universe, so PANW, CRWD, ZS, NET, IBM and IONQ are being added for the next review.",
+    "impact": "positive",
+    "symbols": [
+     "PANW",
+     "CRWD",
+     "ZS",
+     "NET",
+     "IBM",
+     "IONQ"
+    ],
+    "sources": [
+     "https://kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today",
+     "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-d-wave-quantum-jumps-13-after-nsa-cybersecurity-warning-lifts-quantum-stocks/"
+    ]
+   },
+   {
+    "headline": "Fed expected to hike next week",
+    "detail": "The Fed held at 3.75%-4.00% in October with two dissents in favour of a hike; CME FedWatch shows about 96% odds of a December hike. Higher short rates help bank net interest income and cash-rich balance sheets, and weigh on long-duration growth stocks.",
+    "impact": "neutral",
+    "symbols": [
+     "JPM",
+     "BRK-B",
+     "TLT"
+    ],
+    "sources": [
+     "https://ey.com/en_us/insights/strategy/macroeconomics/fomc-meeting",
+     "https://kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+    ]
+   },
+   {
+    "headline": "Nvidia under an expanding Senate probe; stock 30% off in a month",
+    "detail": "Jensen Huang testified to the Senate Banking Committee that chips are being smuggled; the chair said the probe will expand, including subpoenaing Nvidia's board. NVDA fell 0.8% and is about 30% below where it was 30 days ago, well under its 50-day average.",
+    "impact": "negative",
+    "symbols": [
+     "NVDA"
+    ],
+    "sources": [
+     "https://kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today",
+     "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+    ]
+   },
+   {
+    "headline": "Salesforce drops 4.9% on weak guidance",
+    "detail": "Fiscal Q3 EPS $4.14 on $11.6B revenue, but Q4 guidance missed; BofA cut its target to $265 from $285.",
+    "impact": "negative",
+    "symbols": [
+     "CRM"
+    ],
+    "sources": [
+     "https://kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+    ]
+   },
+   {
+    "headline": "November jobs report due today",
+    "detail": "Consensus is about +90,000 jobs and 4.1% unemployment. A strong print would cement the hike; a weak one could reprice it. Holding some cash until after the release.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+    ]
+   }
+  ],
+  "category_updates": [
+   {
+    "symbol": "IBM",
+    "tags": [
+     "Quantum",
+     "Value",
+     "Dividend"
+    ],
+    "why": "Added after the NSA quantum warning lifted quantum and security names"
+   }
+  ],
+  "decisions": "Stocks: buy SPY £2,000 as the core, BRK-B £750 and JPM £500 as rate-hike beneficiaries, keep £1,750 cash for after the jobs report and for the newly added cybersecurity names. Crypto: buy a £1,000 BTC starter and keep £4,000 cash while the trend is broken; no altcoins, which fell as hard or harder.",
+  "id": "R0001",
+  "ts": "2026-12-04T00:20:00Z"
+ }
+]

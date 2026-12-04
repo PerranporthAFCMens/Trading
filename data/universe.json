@@ -562,6 +562,66 @@
     "Cyclical",
     "Sector ETF"
    ]
+  },
+  {
+   "symbol": "PANW",
+   "name": "Palo Alto Networks",
+   "sector": "Cybersecurity",
+   "tags": [
+    "Cybersecurity",
+    "Quantum-safe",
+    "Momentum"
+   ]
+  },
+  {
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
+   "sector": "Cybersecurity",
+   "tags": [
+    "Cybersecurity",
+    "Growth",
+    "Momentum"
+   ]
+  },
+  {
+   "symbol": "ZS",
+   "name": "Zscaler",
+   "sector": "Cybersecurity",
+   "tags": [
+    "Cybersecurity",
+    "Growth",
+    "Momentum"
+   ]
+  },
+  {
+   "symbol": "NET",
+   "name": "Cloudflare",
+   "sector": "Cybersecurity",
+   "tags": [
+    "Cybersecurity",
+    "Growth",
+    "High-beta"
+   ]
+  },
+  {
+   "symbol": "IBM",
+   "name": "IBM",
+   "sector": "Technology",
+   "tags": [
+    "Quantum",
+    "Value",
+    "Dividend"
+   ]
+  },
+  {
+   "symbol": "IONQ",
+   "name": "IonQ",
+   "sector": "Quantum computing",
+   "tags": [
+    "Quantum",
+    "High-beta",
+    "Speculative"
+   ]
   }
  ],
  "crypto": [

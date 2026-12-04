@@ -1,0 +1,11 @@
+[
+ {
+  "ts": "2026-12-04T00:20:00Z",
+  "stocks": 5000,
+  "crypto": 5000,
+  "stocks_cash": 5000,
+  "crypto_cash": 5000,
+  "stocks_bench": 5000,
+  "crypto_bench": 5000
+ }
+]
