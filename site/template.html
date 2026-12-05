@@ -635,7 +635,8 @@ function mineHistory(V) {
   return pts;
 }
 const srcPill = s => s === 'live' ? '<span class="pill up">Live</span>' : s === 'hourly' ? '<span class="pill">Hourly</span>' : s === 'stale' ? '<span class="pill down">Stale</span>' : s === 'fx' ? '<span class="pill">USD</span>' : '<span class="pill" title="No price feed; value as shown in your app">Fixed</span>';
-const VERD = {buy: 'up', add: 'up', hold: 'acc', trim: 'down', sell: 'down'};
+const VERD = {buy: 'up', add: 'up', hold: 'acc', trim: 'down', sell: 'down', cleanup: ''};
+const ARW = {up: '▲', flat: '▶', down: '▼'};
 function mineLocked() {
   const has = !!D.vault;
   return `<h1>My portfolio</h1><p class="lead">Your real holdings, kept separate from the game. They are stored encrypted; only your passphrase opens them, in this browser.</p>
@@ -658,13 +659,13 @@ function mineView() {
   const items = V.assets.filter(a => a.value >= 1).map(a => ({k: a.sym, v: a.value})).concat(V.cash > .5 ? [{k: 'Cash', v: V.cash}] : []);
   const OL = M.outlook || {};
   const acct = a => { const main = a.rows.filter(r => r.value >= .5).sort((x, y) => y.value - x.value), dust = a.rows.filter(r => r.value < .5);
-    const row = r => { const o = OL[r.sym]; return `<tr><td><div class="sym">${dot(r.sym)}<div><b>${esc(r.sym)}</b> ${o ? `<span class="pill ${VERD[o.verdict] || ''}" title="${esc(o.reason || '')}">${esc(o.verdict)}</span>` : ''}<div class="muted" style="font-size:12px">${esc(r.qty.toLocaleString('en-GB', {maximumFractionDigits: 8}))}<span class="hs"> · ${esc(r.name)}</span></div></div></div></td>
+    const row = r => { const o = OL[r.sym]; return `<tr><td><div class="sym">${dot(r.sym)}<div><b>${esc(r.sym)}</b> ${o ? `<span class="pill ${VERD[o.verdict] || ''}" title="${esc(o.reason || '')}">${esc(o.label || o.verdict)}</span>` : ''}<div class="muted" style="font-size:12px">${esc(r.qty.toLocaleString('en-GB', {maximumFractionDigits: 8}))}<span class="hs"> · ${esc(r.name)}</span></div></div></div></td>
       <td class="r num hs">${esc(gbp(r.px))}<div>${srcPill(r.src)}</div></td><td class="r num">${esc(gbp(r.value))}</td><td class="r num ${cls(r.chg)}">${esc(pct(r.chg))}</td>
       <td class="r num ${cls(r.pnl)}">${r.pnl == null ? '<span class="muted">–</span>' : esc(gbp(r.pnl)) + `<div style="font-size:12px">${esc(pct(r.pnlPct, 1))}</div>`}</td></tr>`; };
     return `<div class="card c12"><div class="head"><h2 style="margin:0">${esc(a.name)}</h2><div class="num"><b>${esc(gbp(a.total))}</b> <span class="${cls(a.day)}">${esc(gbp(a.day))} today</span>${a.pnl != null ? ` · <span class="${cls(a.pnl)}">${esc(gbp(a.pnl, 0))} P&amp;L</span>` : ''}</div></div>
     <div class="scroll"><table><thead><tr><th>Asset</th><th class="r hs">Price</th><th class="r">Value</th><th class="r">Today</th><th class="r">P&amp;L</th></tr></thead><tbody>${main.map(row).join('')}
     ${a.cash.map(c => `<tr><td><div class="sym">${dot(c.ccy)}<div><b>Cash ${esc(c.ccy)}</b><div class="muted" style="font-size:12px">${esc(c.amount.toLocaleString('en-GB', {minimumFractionDigits: 2}))} ${esc(c.ccy)}${c.note ? '<span class="hs"> · ' + esc(c.note) + '</span>' : ''}</div></div></div></td><td class="hs"></td><td class="r num">${esc(gbp(c.value))}</td><td></td><td></td></tr>`).join('')}</tbody></table></div>
-    ${dust.length ? `<details style="margin-top:8px"><summary class="muted">${dust.length} dust balance${dust.length > 1 ? 's' : ''} worth ${esc(gbp(dust.reduce((s, r) => s + r.value, 0)))}</summary><div class="scroll"><table><tbody>${dust.map(row).join('')}</tbody></table></div></details>` : ''}
+    ${dust.length ? `<details style="margin-top:8px"><summary class="muted">${OL.DUST ? `<span class="pill">${esc(OL.DUST.label)}</span> ` : ''}${dust.length} dust balance${dust.length > 1 ? 's' : ''} worth ${esc(gbp(dust.reduce((s, r) => s + r.value, 0)))}</summary><div class="scroll"><table><tbody>${dust.map(row).join('')}</tbody></table></div></details>` : ''}
     ${a.kind === 'stocks' ? '<p class="muted" style="font-size:12px;margin:8px 0 0">P&amp;L for shares needs your buy prices; send them and they will show here.</p>' : ''}</div>`; };
   const byAcct = V.accts.map(a => ({k: a.name, v: a.total}));
   return `<h1>My portfolio: ${esc(gbp(V.total, 0))}</h1>
@@ -677,6 +678,9 @@ function mineView() {
     ${kpi('Cash', gbp(V.cash), `${(V.cash / V.total * 100).toFixed(0)}% of the total`)}
     <div class="card c8"><h2>What today's holdings were worth each day</h2><div class="fig" id="mineChart"></div><p class="muted" style="font-size:12px;margin:6px 0 0">Your current quantities valued at each day's closing prices, so it shows market moves, not your past trades or deposits.</p></div>
     <div class="card c4"><h2>Where the money is</h2>${donut(items, V.total, gbp(V.total, 0), 'all accounts')}<h3 style="margin-top:14px">By account</h3>${barsHtml(byAcct, V.total)}</div>
+    ${Object.keys(OL).length ? `<div class="card c12"><div class="head"><h2 style="margin:0">What to do with each holding</h2>${safeUrl(M.outlook_url) ? `<a href="${safeUrl(M.outlook_url)}" target="_blank" rel="noopener">Full reasoning</a>` : ''}</div>
+      <div class="vl">${Object.values(OL).sort((x, y) => ({add: 0, buy: 0, sell: 1, trim: 1, hold: 2, cleanup: 3}[x.verdict] ?? 2) - ({add: 0, buy: 0, sell: 1, trim: 1, hold: 2, cleanup: 3}[y.verdict] ?? 2)).map(o => `<div class="frow" style="display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line)">${dot(o.symbol)}<div><b>${esc(o.symbol)}</b> <span class="pill ${VERD[o.verdict] || ''}">${esc(o.label || o.verdict)}</span> <span class="muted" style="font-size:12px;white-space:nowrap">12m ${esc(ARW[o.outlook_12m] || '')} ${esc(o.outlook_12m || '')} · ${esc(o.confidence || '')} confidence</span><div class="muted" style="font-size:13px;margin-top:2px">${esc(o.reason)}</div></div></div>`).join('')}</div>
+      <p class="muted" style="font-size:12px;margin:8px 0 0">Views as of ${esc(Object.values(OL)[0].date || '')}, for a mid-to-long-term holder. Not financial advice.</p></div>` : ''}
     ${V.accts.map(acct).join('')}
   </div>`;
 }
