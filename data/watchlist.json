@@ -1,0 +1,12 @@
+{
+ "note": "Extra symbols priced hourly for reference only. They are not part of the game universe and cannot be traded in the game.",
+ "stocks": [
+  {"symbol": "FVRR", "name": "Fiverr"},
+  {"symbol": "TRIG.L", "name": "Renewables Infrastructure Group"},
+  {"symbol": "2B7F.DE", "name": "iShares Automation & Robotics UCITS ETF (Dist)"}
+ ],
+ "crypto": [
+  {"symbol": "QNT", "name": "Quant", "kraken_pair": "QNTUSD"},
+  {"symbol": "BABY", "name": "Babylon", "kraken_pair": "BABYUSD"}
+ ]
+}

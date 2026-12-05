@@ -134,7 +134,24 @@ def main():
         earlier = [k for k in fx_by_day if k <= d]
         return fx_by_day[max(earlier)] if earlier else gbpusd
 
-    prices = {"updated": now_iso(), "fx": {"GBPUSD": gbpusd}, "stocks": {}, "crypto": {}, "bench": {}, "errors": errors}
+    # EUR/GBP (GBP per EUR), only needed for euro-listed watch symbols
+    eurgbp = old.get("fx", {}).get("EURGBP")
+    try:
+        eurgbp, _ = kraken_ticker("EURGBP")
+    except Exception as e:  # noqa: BLE001
+        errors.append(f"fx eurgbp: {e}")
+
+    prices = {"updated": now_iso(), "fx": {"GBPUSD": gbpusd, "EURGBP": eurgbp}, "stocks": {}, "crypto": {}, "bench": {}, "watch": {}, "errors": errors}
+
+    def to_gbp(ccy, d=None):
+        """Divisor that turns a price in ccy into GBP."""
+        if ccy == "USD":
+            return fx_on(d) if d else gbpusd
+        if ccy in ("GBp", "GBX"):
+            return 100.0
+        if ccy == "EUR" and eurgbp:
+            return 1 / eurgbp
+        return 1.0
 
     def do_stock(sym, bucket, hist_bucket, backfill_range="1y"):
         try:
@@ -146,7 +163,7 @@ def main():
                 stale["stale"] = True
                 prices[bucket][sym] = stale
             return
-        rate = gbpusd if q["currency"] == "USD" else 1.0
+        rate = to_gbp(q["currency"])
         prices[bucket][sym] = {
             "price": q["price"], "currency": q["currency"], "price_gbp": round(q["price"] / rate, 6),
             "prev_close": q["prev_close"], "change_pct": round((q["price"] / q["prev_close"] - 1) * 100, 3) if q["prev_close"] else 0,
@@ -157,7 +174,7 @@ def main():
         if len(h) < 20 and src == "yahoo":
             try:
                 series = yahoo_chart(sym, backfill_range)["series"]
-                h[:] = [[d, round(c / (fx_on(d) if q["currency"] == "USD" else 1.0), 6)] for d, c in series]
+                h[:] = [[d, round(c / to_gbp(q["currency"], d), 6)] for d, c in series]
             except Exception as e:  # noqa: BLE001
                 errors.append(f"{sym} backfill: {e}")
         upsert(h, day(q["market_time"]), prices[bucket][sym]["price_gbp"])
@@ -166,30 +183,40 @@ def main():
         do_stock(s["symbol"], "stocks", "stocks")
     do_stock(config["benchmarks"]["stocks_index"]["yahoo"], "bench", "bench")
 
-    for c in universe["crypto"]:
+    def do_crypto(c, bucket, hist_bucket):
         sym, pair = c["symbol"], c["kraken_pair"]
         try:
             last, opn = kraken_ticker(pair)
         except Exception as e:  # noqa: BLE001
             errors.append(f"{sym}: {e}")
-            if sym in old.get("crypto", {}):
-                stale = dict(old["crypto"][sym])
+            if sym in old.get(bucket, {}):
+                stale = dict(old[bucket][sym])
                 stale["stale"] = True
-                prices["crypto"][sym] = stale
-            continue
-        prices["crypto"][sym] = {
+                prices[bucket][sym] = stale
+            return
+        prices[bucket][sym] = {
             "price": last, "currency": "USD", "price_gbp": round(last / gbpusd, 8),
             "prev_close": opn, "change_pct": round((last / opn - 1) * 100, 3) if opn else 0,
             "market_time": now_iso(), "source": "kraken",
         }
-        h = hist.setdefault("crypto", {}).setdefault(sym, [])
+        h = hist.setdefault(hist_bucket, {}).setdefault(sym, [])
         if len(h) < 20:
             try:
                 h[:] = [[d, round(cl / fx_on(d), 8)] for d, cl in kraken_daily(pair)]
             except Exception as e:  # noqa: BLE001
                 errors.append(f"{sym} backfill: {e}")
-        upsert(h, today, prices["crypto"][sym]["price_gbp"])
+        upsert(h, today, prices[bucket][sym]["price_gbp"])
         time.sleep(0.4)  # stay well inside Kraken's public rate limit
+
+    for c in universe["crypto"]:
+        do_crypto(c, "crypto", "crypto")
+
+    # Extra symbols priced for reference only (not tradable in the game)
+    watch = load("watchlist.json", {}) or {}
+    for s in watch.get("stocks", []):
+        do_stock(s["symbol"], "watch", "watch")
+    for c in watch.get("crypto", []):
+        do_crypto(c, "watch", "watch")
 
     save("prices.json", prices)
     save("price_history.json", hist)
