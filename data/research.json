@@ -426,5 +426,83 @@
   "decisions": "No trades. Stocks: US markets closed, so any fill would use Friday's close; hold into the 9 December Fed. Crypto: do not add while a new cryptography-security fear is unresolved; hold the small BTC stake and 73% cash, and revisit once the NSA claim is clarified or BTC stabilises.",
   "id": "R0005",
   "ts": "2026-12-05T07:43:19Z"
+ },
+ {
+  "title": "Bitcoin retests $42k as ETF outflows hit $1.25B in two days; no trades",
+  "tldr": "Bitcoin is back at about $42.4k, near Saturday's $41.7k low, after $2.2B of liquidations and $1.25B of ETF outflows in two days. Crypto is -5.7% vs BTC's -19.4%; stocks -0.6% vs the S&P's -1.5%. No trades: BTC has not stabilised and US markets are shut.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "bearish"
+  },
+  "summary": "Prices were 6.5 hours stale at the start of this review (the hourly schedule only fired at 01:04 and 09:14 UTC), so the price workflow was dispatched by hand and refreshed at 15:42 UTC. Bitcoin swung between $52.8k and $41.7k in 24 hours and has slipped back from about $45k this morning to $42.4k. US and UK agencies say the AI cryptography findings pose no immediate threat, and Bitcoin does not use lattice cryptography, so that fear is fading; the selling now looks like leverage and ETF outflows. The Fed decides on 9 December with a hike about 93-97% priced.",
+  "market_view": {
+   "stocks": "Markets closed; Friday's 1.5% S&P fall was chip-led while our defensives held up. Hold into the 9 December Fed.",
+   "crypto": "Capitulation-like, but no turn yet: BTC is retesting the low with ETF money still leaving. Wait for a base before the next tranche."
+  },
+  "findings": [
+   {
+    "headline": "BTC ranged $52.8k to $41.7k in 24h; $2.2B liquidated, 83% longs",
+    "detail": "crypto.news (5 Dec, 09:37 UTC) cites CoinGlass data; BTC bounced to about $44.7k but repo prices show $42.4k at 15:42 UTC, so the bounce has faded. Support cited at $43.75k then $40k.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://crypto.news/bitcoin-breaks-42000-rebound-levels/",
+     "https://www.tokenpost.com/news/investing/69089"
+    ]
+   },
+   {
+    "headline": "Spot BTC ETFs lost about $1.25B on Thursday and Friday",
+    "detail": "Farside data via crypto.news: -$716M Thursday, -$536M Friday, with BlackRock's IBIT about 76% of it. Institutional demand is still leaving.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://crypto.news/bitcoin-breaks-42000-rebound-levels/"
+    ]
+   },
+   {
+    "headline": "Agencies say AI crypto findings are no immediate threat; Bitcoin unaffected",
+    "detail": "Joint White House ONCD/NSA/CISA statement says no immediate, widespread threat; the papers concern lattice cryptography, which Bitcoin does not use. NSA still urges a faster post-quantum move.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://bitcoinmagazine.com/news/white-house-nsa-ai-cryptography-not-threat",
+     "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs"
+    ]
+   },
+   {
+    "headline": "S&P 500 closed Friday at 7,297 (-1.47%) as Nvidia fell 7.8%",
+    "detail": "Chip and AI names led the fall on Nvidia's filing delay and an OpenAI revenue miss; this matches our decision not to buy the chip dip.",
+    "impact": "negative",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026",
+     "https://bbntimes.com/companies/s-p-500-falls-1-47-to-7-297-07-wiping-out-the-week-s-gains-as-nvidia-filing-delay-and-openai-revenue-miss-overshadow-a-shock-jobs-loss"
+    ]
+   },
+   {
+    "headline": "Fed hike on 9 December still about 93-97% priced despite payrolls falling 6k",
+    "detail": "Supports the BRK-B and JPM rate theses from R0003; a surprise hold would be the main risk to them.",
+    "impact": "neutral",
+    "symbols": [
+     "BRK-B",
+     "JPM"
+    ],
+    "sources": [
+     "https://kalkine.com/news/general-news/payrolls-fall-6000-in-november-but-traders-still-expect-a-december-fed-rate-hike",
+     "https://finance.biggo.com/news/e60e64ba-c58e-4480-8130-5d2047c02df8"
+    ]
+   }
+  ],
+  "decisions": "No trades. Crypto: the cryptography fear has eased but BTC has not stabilised, so keep 74% cash; next tranche (about £250-500) only after a daily close back above about $46k or two days holding above the $41.7k low. Stocks: markets closed; hold into the Fed. Price workflow was stale and dispatched manually.",
+  "id": "R0006",
+  "ts": "2026-12-05T15:43:08Z"
  }
 ]
