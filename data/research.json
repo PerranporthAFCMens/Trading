@@ -346,5 +346,85 @@
   "decisions": "No trades. Crypto: $50k support broke with record outflows and no turn signal, so keep about 70% cash per R0003's rule. Stocks: hold the defensive book and cash until the Fed on 9 December; nothing in the news changes the earlier theses.",
   "id": "R0004",
   "ts": "2026-12-04T20:43:22Z"
+ },
+ {
+  "title": "Bitcoin hits $41.7k on an NSA crypto-security warning; stocks shut for the weekend",
+  "tldr": "Bitcoin fell as low as $41.7k overnight (about $44.8k now) after the NSA warned AI labs had made discoveries threatening cryptography. Crypto is -4.3% vs BTC's -14.8%; stocks -0.6% vs the S&P's -1.4%. No trades: markets are closed and the crypto risk is too new to buy into.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "bearish"
+  },
+  "summary": "Saturday morning review. The hourly price run at 01:04 UTC had gone 6.6 hours without a successor, so the workflow was dispatched manually and prices refreshed at 07:42 UTC. Stocks are closed until Monday; Friday's close stands (S&P about -1.5% on the AI/chip sell-off and weak payrolls, BRK-B and JNJ up). Crypto broke lower overnight on a new, structural fear: an NSA warning about AI-driven threats to cryptographic systems, with tech firms urging a faster post-quantum migration. There is no public evidence Bitcoin's cryptography is broken, but the narrative is new and unpriced.",
+  "market_view": {
+   "stocks": "Nothing has traded since Friday's close; hold the defensive book and 27% cash into the Fed decision on 9 December, where a 25bp hike is priced.",
+   "crypto": "A new security narrative on top of record outflows and capitulation means no adds until the claim is clarified and price stabilises; keep the 73% cash and the small BTC stake rather than sell into panic."
+  },
+  "findings": [
+   {
+    "headline": "Bitcoin drops to $41,679, lowest since January 2024, on an NSA cryptography warning",
+    "detail": "The NSA said leading AI firms made discoveries posing a significant threat to cryptographic systems; OpenAI, Google and Apple urged faster post-quantum migration. ETH fell about 12% to $1,402.",
+    "impact": "negative",
+    "symbols": [
+     "BTC",
+     "ETH"
+    ],
+    "sources": [
+     "https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/",
+     "https://www.cryptotimes.io/2026/12/05/bitcoin-price-crashes-below-44000-down-50-in-2026/"
+    ]
+   },
+   {
+    "headline": "No public evidence Bitcoin's cryptography is broken; the move is narrative-driven",
+    "detail": "An eToro analyst quoted by The National said nothing shows Bitcoin's keys are at risk today. That limits the immediate risk but the overhang can last weeks.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.thenationalnews.com/business/money/2026/12/05/bitcoin-nears-three-year-low-of-under-42000-as-ai-encryption-fears-grow/"
+    ]
+   },
+   {
+    "headline": "Exchange inflows hit a four-year high ($6.9B) as BTC lost $50k on Friday",
+    "detail": "Coins moving to exchanges and near $1B of liquidations show holders are still selling; Metaplanet dropped its 100k-BTC target.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses",
+     "https://cryptobriefing.com/bitcoin-below-50k-liquidations-991m/",
+     "https://cryptoticker.io/en/metaplanet-drops-100000-btc-target-bitcoin-price-41666/"
+    ]
+   },
+   {
+    "headline": "S&P ended Friday about 1.5% lower as Nvidia sank on OpenAI slowdown and a filing delay",
+    "detail": "Weak payrolls pulled the 10-year yield down about 10bp to 5.04%, but a 25bp Fed hike next week is still expected. Our BRK-B and JNJ rose.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "BRK-B",
+     "JNJ",
+     "JPM"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+     "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields",
+     "https://www.toledoblade.com/business/stock-market/2026/12/04/sharp-drops-nvidia-other-ai-stocks-wipe-out-wall-streets-gain-for-week/stories/20261204107"
+    ]
+   },
+   {
+    "headline": "Hourly price schedule skipped again overnight; refreshed by manual dispatch",
+    "detail": "Last scheduled run was 01:04 UTC; prices were 6.6 hours old at 07:41 UTC until a manual dispatch updated them at 07:42 UTC.",
+    "impact": "neutral",
+    "symbols": [],
+    "sources": [
+     "https://github.com/PerranporthAFCMens/Trading/actions/workflows/prices.yml"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: US markets closed, so any fill would use Friday's close; hold into the 9 December Fed. Crypto: do not add while a new cryptography-security fear is unresolved; hold the small BTC stake and 73% cash, and revisit once the NSA claim is clarified or BTC stabilises.",
+  "id": "R0005",
+  "ts": "2026-12-05T07:43:19Z"
  }
 ]
