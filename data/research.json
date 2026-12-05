@@ -504,5 +504,83 @@
   "decisions": "No trades. Crypto: the cryptography fear has eased but BTC has not stabilised, so keep 74% cash; next tranche (about £250-500) only after a daily close back above about $46k or two days holding above the $41.7k low. Stocks: markets closed; hold into the Fed. Price workflow was stale and dispatched manually.",
   "id": "R0006",
   "ts": "2026-12-05T15:43:08Z"
+ },
+ {
+  "title": "Bitcoin pinned near $43k as fear hits a record extreme; no trades",
+  "tldr": "Bitcoin is about $43.2k, still above Saturday's ~$41.7k low, with daily RSI 11 and Fear & Greed at 2, both record extremes. Crypto is -5.2% vs BTC's -17.8%; stocks -0.6% vs the S&P's -1.4%. No trades: the R0006 entry rule (close above $46k or two days above the low) is not met yet.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "bearish"
+  },
+  "summary": "Saturday evening. US markets are shut, so stock prices are Friday's close. Bitcoin bounced to about $44.6k after AI labs and agencies played down the cryptography scare, then slipped back to about $43.2k (20:42 UTC). Sentiment and momentum gauges are at record lows and Coinbase bids are building, which looks like capitulation, but ETF money was still leaving on Friday and there is no confirmed base. Berkshire's former chairman Warren Buffett died on 2 December; BRK-B still rose on Friday, and the thesis (cash pile earning more if the Fed hikes) is unchanged.",
+  "market_view": {
+   "stocks": "Markets closed; hold the defensive book and 27% cash into the 9 December Fed decision and 10 December CPI.",
+   "crypto": "Washed-out but not yet turned. Keep 74% cash and follow the R0006 rule rather than buy on oversold readings alone."
+  },
+  "findings": [
+   {
+    "headline": "Bitcoin's daily RSI hit 11 and Fear & Greed hit 2, record extremes",
+    "detail": "Daily RSI is the lowest since November 2018 and the weekly the most oversold on record; over $6B was liquidated in 48 hours. Glassnode reports Coinbase bids near price at their highest since February.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://globaleye24.com/news/bitcoin-rsi-hits-record-oversold-as-etf-outflows-mount-4320",
+     "https://globaleye24.com/news/bitcoin-bounces-back-above-44-000-as-bids-build-4320"
+    ]
+   },
+   {
+    "headline": "BTC bounced above $44k on the cryptography all-clear but sits at $43.2k tonight",
+    "detail": "The low held (about $41.7k on CoinGlass) but there is no daily close above $46k. Polymarket gives a 65% chance of a dip to $40k by year-end.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://globaleye24.com/news/bitcoin-bounces-back-above-44-000-as-bids-build-4320",
+     "https://tokenpost.com/news/investing/69199"
+    ]
+   },
+   {
+    "headline": "Spot BTC ETFs lost about $1.25B on Thursday and Friday",
+    "detail": "Farside data: $715.6M out Thursday and $535.7M Friday, about 76% from BlackRock's IBIT. Ether fell below $1,300 for the first time since January 2023.",
+    "impact": "negative",
+    "symbols": [
+     "BTC",
+     "ETH"
+    ],
+    "sources": [
+     "https://usnewsamerica.com/bitcoin-falls-13-8-to-41399-on-saturday-as-liquidations-and-etf-outflows-mount/"
+    ]
+   },
+   {
+    "headline": "Warren Buffett died on 2 December; Berkshire unchanged under Abel and BRK-B rose Friday",
+    "detail": "He had stepped down as chairman in September; Greg Abel is CEO and Howard Buffett chairman. No change to the rate-sensitive cash-pile thesis.",
+    "impact": "neutral",
+    "symbols": [
+     "BRK-B"
+    ],
+    "sources": [
+     "https://finviz.com/news/428972/berkshire-hathaway-announces-death-of-chairman-emeritus-warren-buffett-at-96"
+    ]
+   },
+   {
+    "headline": "Big week ahead: Fed decision 9 Dec, November CPI 10 Dec, Broadcom and Costco earnings",
+    "detail": "The FOMC meets 8-9 December, with a hike still heavily priced per earlier notes; CPI follows a day later.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings"
+    ]
+   }
+  ],
+  "decisions": "No trades. Crypto: oversold extremes are not a base; the next £250-500 BTC tranche waits for a daily close above about $46k or a second day holding the $41.7k low (Sunday evening review). Stocks: markets closed; hold into the Fed and CPI.",
+  "id": "R0007",
+  "ts": "2026-12-05T20:42:38Z"
  }
 ]
