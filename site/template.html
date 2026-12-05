@@ -182,12 +182,13 @@ h1{font-size:22px}h2{font-size:16px}
     <a class="nav" href="#trades"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 4v16M7 4l-3 3M7 4l3 3M17 20V4m0 16l-3-3m3 3l3-3"/></svg>Trades</a>
     <a class="nav" href="#research"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg>Research</a>
     <a class="nav" href="#reviews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Weekly reviews</a>
+    <a class="nav" href="#mine" style="margin-top:12px;border-top:1px solid var(--line);border-radius:0 0 10px 10px;padding-top:14px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>My portfolio</a>
     <div class="foot" id="railfoot"></div>
   </aside>
   <div class="main">
     <div class="topbar" id="topbar"></div>
     <nav class="tabstrip" aria-label="Sections">
-      <a href="#overview">Overview</a><a href="#markets">Markets</a><a href="#stocks">Stocks</a><a href="#crypto">Crypto</a><a href="#trades">Trades</a><a href="#research">Research</a><a href="#reviews">Reviews</a>
+      <a href="#overview">Overview</a><a href="#markets">Markets</a><a href="#stocks">Stocks</a><a href="#crypto">Crypto</a><a href="#trades">Trades</a><a href="#research">Research</a><a href="#reviews">Reviews</a><a href="#mine">My portfolio</a>
     </nav>
     <main class="page" id="view"></main>
   </div>
@@ -327,6 +328,7 @@ const kpi = (k, v, d, dc) => `<div class="card kpi c3"><div class="k">${esc(k)}<
 /* ---------- visual summary pieces ---------- */
 const SVG = (d, extra = '') => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ${extra}>${d}</svg>`;
 const IC = {
+  lock: SVG('<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/>'),
   bolt: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z" fill="#fff"/></svg>',
   cal: SVG('<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>'),
   coins: SVG('<circle cx="9" cy="9" r="5"/><path d="M14.5 6.5a5 5 0 11-5 10.9"/>'),
@@ -568,6 +570,123 @@ function reviewsView() {
     <div class="grid"><div class="c6">${list('What worked', r.successes, 'w')}${list('What failed', r.failures, 'f')}</div><div class="c6">${list('Lessons', r.lessons, 'l')}${list('Next week', r.next_week, 'n')}</div></div>${r.body_markdown ? `<details><summary>Full write-up</summary><div>${md(r.body_markdown)}</div></details>` : ''}</div>`; }).join('');
 }
 
+/* ---------- my real portfolio (encrypted vault, decrypted in this browser only) ---------- */
+const MINE = {data: null, live: {}, liveAt: null, liveErr: null, timer: null, err: '', busy: false};
+const b64u8 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function openVault(pw) {
+  const v = D.vault, te = new TextEncoder();
+  const base = await crypto.subtle.importKey('raw', te.encode(pw), 'PBKDF2', false, ['deriveKey']);
+  const key = await crypto.subtle.deriveKey({name: 'PBKDF2', salt: b64u8(v.salt), iterations: v.iter, hash: 'SHA-256'}, base, {name: 'AES-GCM', length: 256}, false, ['decrypt']);
+  const pt = await crypto.subtle.decrypt({name: 'AES-GCM', iv: b64u8(v.iv)}, key, b64u8(v.ct));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+const store = {get: k => { try { return localStorage.getItem(k) || sessionStorage.getItem(k); } catch (e) { return null; } },
+  set: (k, v, keep) => { try { (keep ? localStorage : sessionStorage).setItem(k, v); } catch (e) {} },
+  del: k => { try { localStorage.removeItem(k); sessionStorage.removeItem(k); } catch (e) {} }};
+async function tryUnlock(pw, keep) {
+  MINE.busy = true; MINE.err = ''; render();
+  try { MINE.data = await openVault(pw); store.set('mine-key', pw, keep); pollLive(); }
+  catch (e) { MINE.err = 'That passphrase did not open it. Check it and try again.'; store.del('mine-key'); }
+  MINE.busy = false; render();
+}
+async function pollLive() {
+  clearTimeout(MINE.timer);
+  if (!MINE.data || (location.hash || '').slice(1) !== 'mine') return;
+  const ids = [...new Set(MINE.data.accounts.flatMap(a => a.positions.map(p => p.cg).filter(Boolean)))];
+  try {
+    const r = await fetch('https://api.coingecko.com/api/v3/simple/price?vs_currencies=gbp&include_24hr_change=true&ids=' + ids.join(','));
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    MINE.live = await r.json(); MINE.liveAt = Date.now(); MINE.liveErr = null;
+  } catch (e) { MINE.liveErr = String(e.message || e); }
+  if ((location.hash || '').slice(1) === 'mine' && !document.querySelector('#view details[open]')) render();
+  MINE.timer = setTimeout(pollLive, MINE.liveErr ? 180000 : 60000);
+}
+function minePrice(p) {
+  const fx = D.prices.fx?.GBPUSD || 1.27;
+  if (p.usd_stable) return {px: 1 / fx, chg: 0, src: 'fx'};
+  const L = p.cg && MINE.live[p.cg];
+  if (L && L.gbp != null) return {px: L.gbp, chg: L.gbp_24h_change ?? null, src: 'live'};
+  if (p.repo) { const i = p.repo.indexOf(':'), e = (D.prices[p.repo.slice(0, i)] || {})[p.repo.slice(i + 1)]; if (e && e.price_gbp) return {px: e.price_gbp, chg: e.change_pct ?? null, src: e.stale ? 'stale' : 'hourly'}; }
+  return {px: p.qty ? (p.snap_gbp || 0) / p.qty : 0, chg: null, src: 'snap'};
+}
+function mineValue() {
+  const fx = D.prices.fx?.GBPUSD || 1.27, accts = [];
+  for (const a of MINE.data.accounts) {
+    const rows = a.positions.map(p => { const q = minePrice(p), value = p.qty * q.px, day = q.chg == null ? 0 : value - value / (1 + q.chg / 100);
+      return {...p, ...q, value, day, pnl: p.cost_gbp != null ? value - p.cost_gbp : null, pnlPct: p.cost_gbp ? (value / p.cost_gbp - 1) * 100 : null}; });
+    const cash = (a.cash || []).map(c => ({...c, value: c.ccy === 'GBP' ? c.amount : c.ccy === 'USD' ? c.amount / fx : 0}));
+    const inv = rows.reduce((s, r) => s + r.value, 0), cashV = cash.reduce((s, c) => s + c.value, 0);
+    const day = rows.reduce((s, r) => s + r.day, 0), costed = rows.filter(r => r.pnl != null);
+    accts.push({...a, rows, cash, inv, cashV, total: inv + cashV, day, pnl: costed.length ? costed.reduce((s, r) => s + r.pnl, 0) : null, cost: costed.reduce((s, r) => s + r.cost_gbp, 0)});
+  }
+  const total = accts.reduce((s, a) => s + a.total, 0), day = accts.reduce((s, a) => s + a.day, 0), cash = accts.reduce((s, a) => s + a.cashV, 0);
+  const by = {}; accts.forEach(a => a.rows.forEach(r => { const g = by[r.sym] ||= {sym: r.sym, name: r.name, value: 0, pnl: 0, cost: 0, hasCost: false, chg: r.chg, src: r.src, px: r.px}; g.value += r.value; if (r.pnl != null) { g.pnl += r.pnl; g.cost += r.cost_gbp; g.hasCost = true; } }));
+  const assets = Object.values(by).sort((x, y) => y.value - x.value);
+  const pnlC = accts.filter(a => a.pnl != null).reduce((s, a) => s + a.pnl, 0), costC = accts.reduce((s, a) => s + a.cost, 0);
+  return {accts, total, day, cash, assets, pnlC, costC};
+}
+function mineHistory(V) {
+  // what today's holdings were worth each day (holdings fixed at today's quantities)
+  const series = [], flat = [];
+  V.accts.forEach(a => a.rows.forEach(r => { const i = (r.repo || '').indexOf(':'); const h = r.repo ? hist(r.repo.slice(0, i), r.repo.slice(i + 1)) : []; if (h.length > 5) series.push({q: r.qty, h, now: r.value}); else flat.push(r.value); }));
+  const base = flat.reduce((s, v) => s + v, 0) + V.cash, axis = hist('crypto', 'BTC').map(p => p[0]).filter(t => t >= Date.now() - 180 * DAY);
+  const pts = axis.map(t => [t, base + series.reduce((s, x) => { const v = valAt(x.h, t); return s + (v == null ? x.now : x.q * v); }, 0)]);
+  if (pts.length) pts.push([Date.now(), V.total]);
+  return pts;
+}
+const srcPill = s => s === 'live' ? '<span class="pill up">Live</span>' : s === 'hourly' ? '<span class="pill">Hourly</span>' : s === 'stale' ? '<span class="pill down">Stale</span>' : s === 'fx' ? '<span class="pill">USD</span>' : '<span class="pill" title="No price feed; value as shown in your app">Fixed</span>';
+const VERD = {buy: 'up', add: 'up', hold: 'acc', trim: 'down', sell: 'down'};
+function mineLocked() {
+  const has = !!D.vault;
+  return `<h1>My portfolio</h1><p class="lead">Your real holdings, kept separate from the game. They are stored encrypted; only your passphrase opens them, in this browser.</p>
+  <div class="card" style="max-width:460px"><div class="sym" style="margin-bottom:12px"><div class="mark" style="width:40px;height:40px;border-radius:12px">${IC.lock}</div><div><b>Locked</b><div class="muted" style="font-size:13px">${has ? 'Enter your passphrase to see your portfolio.' : 'No portfolio has been added yet.'}</div></div></div>
+  ${has ? `<form id="unlockF" autocomplete="off"><label for="pw" class="muted" style="font-size:13px">Passphrase</label>
+  <input id="pw" type="password" autocomplete="current-password" style="display:block;width:100%;font-size:16px;padding:11px 12px;margin:4px 0 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink)">
+  <label style="display:flex;gap:8px;align-items:center;font-size:13px;margin-bottom:12px;min-height:32px"><input type="checkbox" id="keep" checked style="width:18px;height:18px"> Remember on this device</label>
+  <button type="submit" style="width:100%;min-height:44px;border:0;border-radius:10px;background:var(--accent);color:#fff;font-weight:600;cursor:pointer">${MINE.busy ? 'Unlocking…' : 'Unlock'}</button>
+  ${MINE.err ? `<p class="down" style="margin:10px 0 0;font-size:13px">${esc(MINE.err)}</p>` : ''}</form>` : ''}</div>`;
+}
+function mineView() {
+  if (!MINE.data) return mineLocked();
+  const V = mineValue(), M = MINE.data, dayPct = V.total - V.day ? V.day / (V.total - V.day) * 100 : 0, pnlPct = V.costC ? V.pnlC / V.costC * 100 : null;
+  const worst = V.assets.filter(a => a.hasCost && a.pnl < -50).sort((x, y) => x.pnl - y.pnl).slice(0, 2);
+  const live = MINE.liveAt && Date.now() - MINE.liveAt < 5 * 60e3;
+  const sum = `Your portfolio is worth ${B(gbp(V.total, 0))}, ${V.day >= 0 ? 'up' : 'down'} ${B(gbp(Math.abs(V.day), 0), cls(V.day))} (${esc(pct(dayPct))}) today. ` +
+    (pnlPct != null ? `Your crypto is ${B(gbp(Math.abs(V.pnlC), 0), cls(V.pnlC))} ${V.pnlC < 0 ? 'below' : 'above'} what you paid (${esc(pct(pnlPct, 1))})${worst.length ? ', mostly ' + worst.map(w => `${esc(w.name)} (${esc(gbp(w.pnl, 0))})`).join(' and ') : ''}. ` : '') +
+    `${(V.cash / V.total * 100).toFixed(0)}% is cash (${esc(gbp(V.cash, 0))}).`;
+  const pills = `<span class="pill ${live ? 'up' : ''}">${live ? '● Crypto live · ' + esc(fmtDT(MINE.liveAt)) : 'Crypto hourly'}</span> <span class="pill">Shares as of ${esc(fmtDT(D.prices.updated))}</span> <span class="pill">Holdings from your screenshots, ${esc(fmtDT(M.as_of))}</span>`;
+  const items = V.assets.filter(a => a.value >= 1).map(a => ({k: a.sym, v: a.value})).concat(V.cash > .5 ? [{k: 'Cash', v: V.cash}] : []);
+  const OL = M.outlook || {};
+  const acct = a => { const main = a.rows.filter(r => r.value >= .5).sort((x, y) => y.value - x.value), dust = a.rows.filter(r => r.value < .5);
+    const row = r => { const o = OL[r.sym]; return `<tr><td><div class="sym">${dot(r.sym)}<div><b>${esc(r.sym)}</b> ${o ? `<span class="pill ${VERD[o.verdict] || ''}" title="${esc(o.reason || '')}">${esc(o.verdict)}</span>` : ''}<div class="muted" style="font-size:12px">${esc(r.qty.toLocaleString('en-GB', {maximumFractionDigits: 8}))}<span class="hs"> · ${esc(r.name)}</span></div></div></div></td>
+      <td class="r num hs">${esc(gbp(r.px))}<div>${srcPill(r.src)}</div></td><td class="r num">${esc(gbp(r.value))}</td><td class="r num ${cls(r.chg)}">${esc(pct(r.chg))}</td>
+      <td class="r num ${cls(r.pnl)}">${r.pnl == null ? '<span class="muted">–</span>' : esc(gbp(r.pnl)) + `<div style="font-size:12px">${esc(pct(r.pnlPct, 1))}</div>`}</td></tr>`; };
+    return `<div class="card c12"><div class="head"><h2 style="margin:0">${esc(a.name)}</h2><div class="num"><b>${esc(gbp(a.total))}</b> <span class="${cls(a.day)}">${esc(gbp(a.day))} today</span>${a.pnl != null ? ` · <span class="${cls(a.pnl)}">${esc(gbp(a.pnl, 0))} P&amp;L</span>` : ''}</div></div>
+    <div class="scroll"><table><thead><tr><th>Asset</th><th class="r hs">Price</th><th class="r">Value</th><th class="r">Today</th><th class="r">P&amp;L</th></tr></thead><tbody>${main.map(row).join('')}
+    ${a.cash.map(c => `<tr><td><div class="sym">${dot(c.ccy)}<div><b>Cash ${esc(c.ccy)}</b><div class="muted" style="font-size:12px">${esc(c.amount.toLocaleString('en-GB', {minimumFractionDigits: 2}))} ${esc(c.ccy)}${c.note ? '<span class="hs"> · ' + esc(c.note) + '</span>' : ''}</div></div></div></td><td class="hs"></td><td class="r num">${esc(gbp(c.value))}</td><td></td><td></td></tr>`).join('')}</tbody></table></div>
+    ${dust.length ? `<details style="margin-top:8px"><summary class="muted">${dust.length} dust balance${dust.length > 1 ? 's' : ''} worth ${esc(gbp(dust.reduce((s, r) => s + r.value, 0)))}</summary><div class="scroll"><table><tbody>${dust.map(row).join('')}</tbody></table></div></details>` : ''}
+    ${a.kind === 'stocks' ? '<p class="muted" style="font-size:12px;margin:8px 0 0">P&amp;L for shares needs your buy prices; send them and they will show here.</p>' : ''}</div>`; };
+  const byAcct = V.accts.map(a => ({k: a.name, v: a.total}));
+  return `<h1>My portfolio: ${esc(gbp(V.total, 0))}</h1>
+  <div class="facts"><span>${IC.lock}Private: decrypted in this browser only</span><span><button id="lockBtn" style="border:0;background:none;color:var(--accent2);cursor:pointer;padding:0;min-height:32px">Lock</button></span></div>
+  ${tldr(sum, pills)}
+  <div class="grid">
+    ${kpi('Total value', gbp(V.total), `${V.accts.length} accounts`)}
+    ${kpi('Today', gbp(V.day), pct(dayPct), cls(V.day))}
+    ${kpi('Crypto P&L', pnlPct == null ? '–' : gbp(V.pnlC), pnlPct == null ? '' : `${pct(pnlPct, 1)} on ${gbp(V.costC, 0)} paid`, cls(V.pnlC))}
+    ${kpi('Cash', gbp(V.cash), `${(V.cash / V.total * 100).toFixed(0)}% of the total`)}
+    <div class="card c8"><h2>What today's holdings were worth each day</h2><div class="fig" id="mineChart"></div><p class="muted" style="font-size:12px;margin:6px 0 0">Your current quantities valued at each day's closing prices, so it shows market moves, not your past trades or deposits.</p></div>
+    <div class="card c4"><h2>Where the money is</h2>${donut(items, V.total, gbp(V.total, 0), 'all accounts')}<h3 style="margin-top:14px">By account</h3>${barsHtml(byAcct, V.total)}</div>
+    ${V.accts.map(acct).join('')}
+  </div>`;
+}
+function afterMine() {
+  const f = $('#unlockF');
+  if (f) { f.onsubmit = e => { e.preventDefault(); const pw = $('#pw').value.trim(); if (pw) tryUnlock(pw, $('#keep').checked); }; if (!MINE.busy) $('#pw')?.focus(); return; }
+  const lb = $('#lockBtn'); if (lb) lb.onclick = () => { MINE.data = null; MINE.live = {}; store.del('mine-key'); clearTimeout(MINE.timer); render(); };
+  if (MINE.data) chart($('#mineChart'), [{points: mineHistory(mineValue()), color: 'var(--accent)', width: 2.2, fill: true, label: 'Portfolio'}], {fmtY: fGBP, aria: 'Value of current holdings over time', empty: 'History fills in as daily prices arrive'});
+}
+
 /* ---------- router ---------- */
 function bindSeg(sel, fn) { document.querySelectorAll(sel + ' button').forEach(b => b.onclick = () => fn(b.dataset.v)); }
 function render() {
@@ -580,8 +699,9 @@ function render() {
   else if (h === 'trades') html = tradesView();
   else if (h === 'research') html = researchView();
   else if (h === 'reviews') html = reviewsView();
+  else if (h === 'mine') { html = mineView(); after = afterMine; }
   else { name = 'overview'; html = overview(); after = afterOverview; }
-  $('#view').innerHTML = html + `<p class="disc">Fictional money only; no real trades are placed. Prices from Yahoo Finance and Kraken, updated hourly. Stock trades fill at the latest available price (the last close when US markets are shut). Fees ${esc(D.config.fees_pct.stocks)}% per stock trade and ${esc(D.config.fees_pct.crypto)}% per crypto trade. Built ${esc(fmtDT(D.built))}. Not financial advice.</p>`;
+  $('#view').innerHTML = html + (name === 'mine' ? `<p class="disc">Real holdings, transcribed from your app screenshots; they change only when you send new ones. Crypto prices live from CoinGecko when reachable, otherwise hourly from Kraken; shares from Yahoo Finance when the hourly job last ran. Not financial advice.</p>` : `<p class="disc">Fictional money only; no real trades are placed. Prices from Yahoo Finance and Kraken, updated hourly. Stock trades fill at the latest available price (the last close when US markets are shut). Fees ${esc(D.config.fees_pct.stocks)}% per stock trade and ${esc(D.config.fees_pct.crypto)}% per crypto trade. Built ${esc(fmtDT(D.built))}. Not financial advice.</p>`);
   document.querySelectorAll('.rail a.nav, .tabstrip a').forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + name ? 'page' : 'false'));
   { const cur = document.querySelector('.tabstrip a[aria-current=page]'), ts = document.querySelector('.tabstrip'); if (cur && ts && ts.offsetParent) ts.scrollTo({left: cur.offsetLeft - (ts.clientWidth - cur.offsetWidth) / 2, behavior: 'smooth'}); }
   document.querySelectorAll('[data-go]').forEach(el => el.onclick = () => { location.hash = '#asset-' + el.dataset.go; });
@@ -589,7 +709,8 @@ function render() {
   document.querySelectorAll('#catChips button').forEach(b => b.onclick = () => { S.tfCat = b.dataset.v; render(); });
   after();
 }
-window.addEventListener('hashchange', () => { window.scrollTo(0, 0); render(); });
+window.addEventListener('hashchange', () => { window.scrollTo(0, 0); render(); if (location.hash === '#mine') pollLive(); });
 render();
+{ const k = store.get('mine-key'); if (k && D.vault && location.hash === '#mine') tryUnlock(k, !!(() => { try { return localStorage.getItem('mine-key'); } catch (e) { return null; } })()); else if (k && D.vault) openVault(k).then(d => { MINE.data = d; }).catch(() => store.del('mine-key')); }
 }
 </script>
