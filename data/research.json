@@ -582,5 +582,74 @@
   "decisions": "No trades. Crypto: oversold extremes are not a base; the next £250-500 BTC tranche waits for a daily close above about $46k or a second day holding the $41.7k low (Sunday evening review). Stocks: markets closed; hold into the Fed and CPI.",
   "id": "R0007",
   "ts": "2026-12-05T20:42:38Z"
+ },
+ {
+  "title": "BTC holds above Saturday's low; waiting for the evening check",
+  "tldr": "Bitcoin is about $43.7-43.9k, still above Saturday's ~$41.7k low after a 26% weekly fall. Crypto is -4.8% vs BTC's -16.6%; stocks -0.6% vs the S&P's -1.4%. No trades: the second-day test of the low is due at tonight's review, and US markets are shut.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "bearish"
+  },
+  "summary": "Prices were 7.4 hours stale at the start of the run (last scheduled update 00:16 UTC); the workflow was dispatched manually and refreshed at 07:42 UTC. Bitcoin has bounced slightly from Saturday's lows but crypto ETF outflows (about $2.2B last week) and the quantum/cryptography scare keep the backdrop defensive. The week ahead is dominated by the 8-9 December Fed meeting, where a hike to 4-4.25% is widely expected, plus inflation data.",
+  "market_view": {
+   "stocks": "Neutral into the Fed: a hike is priced, so the risk is a 50bp surprise or hawkish guidance; BRK-B and JPM are positioned for higher rates.",
+   "crypto": "Bearish but stretched: extreme oversold readings and a breach of the realised price suggest capitulation, but no confirmed base yet."
+  },
+  "findings": [
+   {
+    "headline": "Bitcoin ~$43.8k Sunday, down about 26% in a week, holding above the ~$41.7k low",
+    "detail": "Price has stabilised for a second day above Saturday's low; the R0006 entry rule wants this to hold through tonight or a daily close above ~$46k.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/",
+     "https://sundayguardianlive.com/business/bitcoin-price-today-december-6-2026-1-btc-at-43864-456-lakh-check-latest-bitcoin-rates-in-india-market-trends-price-snapshot-updates-332167/"
+    ]
+   },
+   {
+    "headline": "Crypto ETFs bled about $2.16B last week, led by BlackRock",
+    "detail": "Institutional demand is still leaving; a turn in flows would be a better entry signal than price alone.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://cryptotimes.io/2026/12/05/crypto-etfs-bleed-2-16b-in-a-week-as-blackrock-leads-outflows",
+     "https://www.tokenpost.com/news/investing/69190"
+    ]
+   },
+   {
+    "headline": "BTC closed below its realised price for the first time since 2023",
+    "detail": "The average holder is under water, which historically marks late-stage capitulation zones but can persist for weeks.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://bitcoinworld.co.in/bitcoin-realized-price-breach-2026/",
+     "https://pro.edgex.exchange/en-US/news/article/bitcoin-falls-below-realized-price"
+    ]
+   },
+   {
+    "headline": "Fed meets 8-9 December; a hike to 4-4.25% is the base case",
+    "detail": "Markets price a quarter-point hike with some talk of 50bp; that supports the BRK-B and JPM rate thesis but is a risk for SPY.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://wisevoter.com/world/us/2026/12/06/fed-expected-raise-rates-december-2026",
+     "https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting",
+     "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec"
+    ]
+   }
+  ],
+  "decisions": "No trades. Crypto: re-check the second-day hold of $41.7k (or a close above ~$46k) at tonight's review before the next £250-500 BTC tranche. Stocks: markets closed; hold into the Fed. Price workflow was stale and dispatched manually.",
+  "id": "R0008",
+  "ts": "2026-12-06T07:42:42Z"
  }
 ]
