@@ -745,5 +745,82 @@
   "decisions": "Bought £400 of BTC (third tranche) because the R0006 rule is met; crypto cash is now about 64%. No stock trades: markets are shut and the book is positioned for the Fed.",
   "id": "R0009",
   "ts": "2026-12-06T15:42:48Z"
+ },
+ {
+  "title": "BTC holds ~$46.7k into Sunday close; waiting for Monday ETF flows and the Fed",
+  "tldr": "Bitcoin is holding about $46.7k, near the day's high, after rebounding from Saturday's $40.9k low. Crypto is -3.2% vs BTC's -11.0%; stocks -0.6% vs the S&P's -1.4%. No trades: we bought a BTC tranche five hours ago and want a confirmed daily close and Monday's ETF flows first.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "BTC rebounded from about $40.9k on Saturday to a Sunday high near $47.3k, helped by a short squeeze and by AI labs saying the cryptography weaknesses behind the quantum scare are not an immediate threat. Support near $45.7k has held twice. Spot ETFs still lost about $1.8B last week, and Standard Chartered cut its year-end target to $60k. The Fed is about 95-100% priced to hike 25bp on Wednesday; CPI is Thursday. US stock futures reopen tonight, and 23-hour trading starts on three venues. Prices were 3.4 hours stale at the start of this review; the workflow was dispatched manually and refreshed at 20:42 UTC.",
+  "market_view": {
+   "stocks": "Neutral into Wednesday's Fed: a 25bp hike is priced, so the risk is a hawkish 2027 dot. Our banks and Berkshire benefit from higher rates; strategists call the market fragile.",
+   "crypto": "Neutral: the relief rally is holding above $45.7k support, but ETF money has not turned. Add in stages, not all at once."
+  },
+  "findings": [
+   {
+    "headline": "BTC holds ~$46.7k, Sunday high ~$47.3k; $45.7k support tested twice",
+    "detail": "Rebound from a $40.9k Saturday low, the weakest since January 2024, was helped by a short squeeze after $4B of liquidations.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000"
+    ]
+   },
+   {
+    "headline": "Quantum scare eases: Anthropic and OpenAI say crypto flaws aren't an immediate threat",
+    "detail": "The 2 Dec NSA post-quantum warning triggered the selloff; Saturday's statements helped buyers return.",
+    "impact": "positive",
+    "symbols": [
+     "BTC",
+     "ETH"
+    ],
+    "sources": [
+     "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000"
+    ]
+   },
+   {
+    "headline": "ETFs still bleeding: -$536M on Friday, ~-$1.8B for the week; StanChart cuts target to $60k",
+    "detail": "Monday's flows are the next test of whether institutions return.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000"
+    ]
+   },
+   {
+    "headline": "Fed hike Wednesday ~95%+ priced; strategists call stocks 'very fragile'",
+    "detail": "S&P is about 7% below its October record; Broadcom (Wed) and CPI (Thu) are the other tests. Core PCE is 3.3%.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://www.businessday.co.za/world/americas/2026-12-06-wall-st-week-ahead-fed-rate-decision-puts-stock-markets-shaky-recovery-to-the-test/",
+     "https://www.tokenpost.com/news/investing/69856"
+    ]
+   },
+   {
+    "headline": "23-hour US stock trading starts tonight on Nasdaq, NYSE Arca and Cboe EDGX",
+    "detail": "No change to our process: trades still fill at the last price in prices.json.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://www.tokenpost.com/news/investing/69856"
+    ]
+   }
+  ],
+  "decisions": "No trades. Crypto: the next £250-500 BTC tranche waits for a daily close above $46k and Monday's ETF flows; we bought five hours ago. Stocks: markets shut; hold BRK-B, JPM, JNJ and SPY into the Fed.",
+  "id": "R0010",
+  "ts": "2026-12-06T20:43:05Z"
  }
 ]
