@@ -651,5 +651,99 @@
   "decisions": "No trades. Crypto: re-check the second-day hold of $41.7k (or a close above ~$46k) at tonight's review before the next £250-500 BTC tranche. Stocks: markets closed; hold into the Fed. Price workflow was stale and dispatched manually.",
   "id": "R0008",
   "ts": "2026-12-06T07:42:42Z"
+ },
+ {
+  "title": "Bitcoin bounces 12% to $46.7k; second BTC tranche added",
+  "tldr": "Bitcoin rebounded about 12% in a day to $46.7k, holding above Saturday's ~$41k low for a second day and clearing the $46k trigger. Crypto is -3.1% vs BTC's -10.9%; stocks -0.4% vs the S&P's -1.1%. Bought a £400 BTC tranche; stocks untouched into Wednesday's Fed.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "The R0006 entry rule is met: BTC has held above the ~$41k low for two days and trades above $46k, though not yet on a daily close, so this is a measured tranche rather than a full re-entry. ETF outflows were still $1.8B for the week and Fear & Greed sits in extreme fear, so a retest is possible. US markets are shut; the Fed is expected to hike 25bp to 4.00-4.25% on 9 December, with November CPI on 10 December and Broadcom and Adobe reporting on the 9th.",
+  "market_view": {
+   "stocks": "Neutral into the Fed: a 25bp hike is fully priced, so the risk is a higher 2027 dot; our banks and Berkshire benefit from higher rates.",
+   "crypto": "Moved from bearish to neutral: the low has held and price is back above $46k, but ETF money is still leaving, so add in stages."
+  },
+  "findings": [
+   {
+    "headline": "BTC up ~12% in 24h to $46.6k, above Saturday's ~$41k low",
+    "detail": "The bounce is broad: ETH +5%, SOL +8%, XRP +7%. No single catalyst; it looks like relief after a 25% weekly fall.",
+    "impact": "positive",
+    "symbols": [
+     "BTC",
+     "ETH",
+     "SOL"
+    ],
+    "sources": [
+     "https://www.tokenpost.com/news/investing/69833"
+    ]
+   },
+   {
+    "headline": "Spot BTC ETFs still lost $1.8B in the week to 4 Dec, $1.54B from IBIT",
+    "detail": "Ether ETFs lost $365M. Flows have not turned yet, which argues for staging any buying.",
+    "impact": "negative",
+    "symbols": [
+     "BTC",
+     "ETH"
+    ],
+    "sources": [
+     "https://www.tokenpost.com/news/investing/69833",
+     "https://www.cryptotimes.io/2026/12/05/crypto-etfs-bleed-2-16b-in-a-week-as-blackrock-leads-outflows/"
+    ]
+   },
+   {
+    "headline": "Key levels: support $41k, resistance $45.3k then $48-50k, realised price ~$52k",
+    "detail": "Fear & Greed was 8 on Sunday morning; the post-quantum signature scare from 2 Dec has faded but not gone.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://secureshift.io/blog/bitcoin-price-analysis-december-6-2026"
+    ]
+   },
+   {
+    "headline": "Fed set to hike 25bp to 4.00-4.25% on 9 Dec; three hikes priced by mid-2027",
+    "detail": "November payrolls fell 6,000 but claims stay under 200k; the focus is the 2027 dot. November CPI is due 10 Dec (headline seen -0.1%, core +0.2%).",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://www.marctomarket.com/2026/12/week-ahead-fed-to-hike-after-economy.html"
+    ]
+   },
+   {
+    "headline": "Broadcom and Adobe report 9 Dec, Costco 10 Dec",
+    "detail": "Broadcom is the next test for the AI-revenue doubts that hit chips on Friday; we hold no chip stocks directly.",
+    "impact": "neutral",
+    "symbols": [
+     "AVGO",
+     "ADBE",
+     "COST"
+    ],
+    "sources": [
+     "https://premarketdaily.com/2026/12/06/fed-decision-and-broadcom-earnings-headline-a-defining-week-ahead/"
+    ]
+   },
+   {
+    "headline": "No fresh news for SPY, BRK-B, JPM or JNJ this weekend",
+    "detail": "Searches returned only stale (2025) items, which were ignored.",
+    "impact": "neutral",
+    "symbols": [
+     "BRK-B",
+     "JPM",
+     "JNJ"
+    ],
+    "sources": [
+     "https://www.marctomarket.com/2026/12/week-ahead-fed-to-hike-after-economy.html"
+    ]
+   }
+  ],
+  "decisions": "Bought £400 of BTC (third tranche) because the R0006 rule is met; crypto cash is now about 64%. No stock trades: markets are shut and the book is positioned for the Fed.",
+  "id": "R0009",
+  "ts": "2026-12-06T15:42:48Z"
  }
 ]

@@ -151,5 +151,31 @@
   "gbp_value": 500.0,
   "fee_gbp": 2.0,
   "cash_after": 3500.0
+ },
+ {
+  "id": "T0007",
+  "ts": "2026-12-06T15:42:52Z",
+  "portfolio": "crypto",
+  "side": "buy",
+  "symbol": "BTC",
+  "name": "Bitcoin",
+  "category": "Value",
+  "reason": "Third staged BTC tranche because the R0006 entry rule is met: price has held above Saturday's ~$41k low for two days and is back above $46k. Sized at £400 rather than more because ETF outflows ran at $1.8B last week and the $46k level is not yet a daily close; next step waits for a daily close above ~$48k or ETF inflows.",
+  "sources": [
+   "https://www.tokenpost.com/news/investing/69833",
+   "https://secureshift.io/blog/bitcoin-price-analysis-december-6-2026"
+  ],
+  "research_id": "R0009",
+  "confidence": "medium",
+  "horizon": "weeks",
+  "price_gbp": 36136.47273797,
+  "price_native": 46671.7,
+  "currency": "USD",
+  "price_time": "2026-12-06T15:41:59Z",
+  "fx_gbpusd": 1.29154,
+  "qty": 0.011024872374480136,
+  "gbp_value": 400.0,
+  "fee_gbp": 1.6,
+  "cash_after": 3100.0
  }
 ]
