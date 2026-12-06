@@ -1,1 +1,192 @@
-[]
+[
+ {
+  "week": "2026-W49",
+  "period": {
+   "from": "2026-11-29T18:13:41.870500+00:00",
+   "to": "2026-12-06T18:13:41.870500+00:00"
+  },
+  "headline": "Cash cushioned a Bitcoin crash: both books ahead of benchmark, but every BTC buy is under water",
+  "tldr": "First (3-day) week: stocks -0.4% vs S&P -1.1%, crypto -3.2% vs Bitcoin -11.1%. Both beat their benchmarks, mostly by holding cash while BTC crashed, not by picking winners: all three BTC buys are down. Next week hinges on the Fed (9 Dec) and CPI (10 Dec).",
+  "stats": {
+   "period": {
+    "from": "2026-11-29T18:13:41.870500+00:00",
+    "to": "2026-12-06T18:13:41.870500+00:00"
+   },
+   "portfolios": {
+    "stocks": {
+     "start_value": 5000,
+     "end_value": 4981.42,
+     "return_pct": -0.37,
+     "benchmark_return_pct": -1.11,
+     "excess_pct": 0.74,
+     "since_start_pct": -0.37,
+     "benchmark_since_start_pct": -1.11
+    },
+    "crypto": {
+     "start_value": 5000,
+     "end_value": 4839.98,
+     "return_pct": -3.2,
+     "benchmark_return_pct": -11.08,
+     "excess_pct": 7.88,
+     "since_start_pct": -3.2,
+     "benchmark_since_start_pct": -11.08
+    }
+   },
+   "trades": [
+    {
+     "id": "T0001",
+     "ts": "2026-12-04T00:20:08Z",
+     "portfolio": "stocks",
+     "side": "buy",
+     "symbol": "SPY",
+     "category": "Index core",
+     "gbp_value": 2000.0,
+     "reason": "Core holding that tracks the benchmark. The S&P 500 is flat and sitting on its 50-day average, so there is no strong signal to bet against it; owning 40% in the index keeps the portfolio from falling far behind while the tilts are tested.",
+     "price_then": 570.258135,
+     "price_now": 563.769406,
+     "move_since_pct": -1.14,
+     "outcome_pct": -1.14,
+     "realised_pnl_gbp": null
+    },
+    {
+     "id": "T0002",
+     "ts": "2026-12-04T00:20:08Z",
+     "portfolio": "stocks",
+     "side": "buy",
+     "symbol": "BRK-B",
+     "category": "Macro",
+     "gbp_value": 750.0,
+     "reason": "Markets price a near-certain Fed hike next week. Berkshire's very large cash and Treasury pile earns more as rates rise, and the stock is in an uptrend (+10% in 30 days, above its 50-day average), so it is a defensive way to stay invested into a hawkish Fed.",
+     "price_then": 443.180942,
+     "price_now": 450.617523,
+     "move_since_pct": 1.68,
+     "outcome_pct": 1.68,
+     "realised_pnl_gbp": null
+    },
+    {
+     "id": "T0003",
+     "ts": "2026-12-04T00:20:08Z",
+     "portfolio": "stocks",
+     "side": "buy",
+     "symbol": "JPM",
+     "category": "Macro",
+     "gbp_value": 500.0,
+     "reason": "A December rate hike (about 96% priced) widens bank lending margins. JPMorgan is the highest-quality large bank and sits only about 1.5% below its 50-day average, a reasonable entry versus chasing names that already ran.",
+     "price_then": 247.573714,
+     "price_now": 246.118704,
+     "move_since_pct": -0.59,
+     "outcome_pct": -0.59,
+     "realised_pnl_gbp": null
+    },
+    {
+     "id": "T0004",
+     "ts": "2026-12-04T00:20:08Z",
+     "portfolio": "crypto",
+     "side": "buy",
+     "symbol": "BTC",
+     "category": "Index core",
+     "gbp_value": 1000.0,
+     "reason": "Small starter position after Bitcoin's fall to a two-year low. The trend is clearly broken (down 32% in 30 days, about 24% under its 50-day average) and the quantum-encryption scare is a new narrative, so most of the crypto money stays in cash; this 20% keeps some exposure in case the panic reverses quickly.",
+     "price_then": 40568.34487973,
+     "price_now": 36073.40586163,
+     "move_since_pct": -11.08,
+     "outcome_pct": -11.08,
+     "realised_pnl_gbp": null
+    },
+    {
+     "id": "T0005",
+     "ts": "2026-12-04T15:43:33Z",
+     "portfolio": "stocks",
+     "side": "buy",
+     "symbol": "JNJ",
+     "category": "Sector rotation",
+     "gbp_value": 400.0,
+     "reason": "Chip and AI stocks fell 7-10% today on an OpenAI revenue stall and a possible late Nvidia 10-Q, while healthcare rose about 2%. JNJ is a low-beta, non-AI defensive that diversifies a book whose SPY core is heavily AI-weighted; healthcare also led after the October tech sell-off. Funded from cash, keeping about 27% cash for after the Fed.",
+     "price_then": 207.750816,
+     "price_now": 207.743234,
+     "move_since_pct": -0.0,
+     "outcome_pct": -0.0,
+     "realised_pnl_gbp": null
+    },
+    {
+     "id": "T0006",
+     "ts": "2026-12-04T15:43:33Z",
+     "portfolio": "crypto",
+     "side": "buy",
+     "symbol": "BTC",
+     "category": "Value",
+     "gbp_value": 500.0,
+     "reason": "Second small tranche of a staged entry. Thursday was the largest realised-loss day on record (Glassnode, $4B) with $716M of spot ETF outflows and $2B+ liquidations, and BTC is testing $50k support; capitulation like this often comes near a low. The quantum narrative is unresolved, so this is only £500 and about 70% of the crypto book stays in cash; more only on ETF inflows or a reclaim of $58.9k.",
+     "price_then": 39341.08825522,
+     "price_now": 36073.40586163,
+     "move_since_pct": -8.31,
+     "outcome_pct": -8.31,
+     "realised_pnl_gbp": null
+    },
+    {
+     "id": "T0007",
+     "ts": "2026-12-06T15:42:52Z",
+     "portfolio": "crypto",
+     "side": "buy",
+     "symbol": "BTC",
+     "category": "Value",
+     "gbp_value": 400.0,
+     "reason": "Third staged BTC tranche because the R0006 entry rule is met: price has held above Saturday's ~$41k low for two days and is back above $46k. Sized at £400 rather than more because ETF outflows ran at $1.8B last week and the $46k level is not yet a daily close; next step waits for a daily close above ~$48k or ETF inflows.",
+     "price_then": 36136.47273797,
+     "price_now": 36073.40586163,
+     "move_since_pct": -0.17,
+     "outcome_pct": -0.17,
+     "realised_pnl_gbp": null
+    }
+   ],
+   "by_category": {
+    "Index core": {
+     "trades": 2,
+     "hit_rate_pct": 0,
+     "approx_pnl_gbp": -133.56
+    },
+    "Macro": {
+     "trades": 2,
+     "hit_rate_pct": 50,
+     "approx_pnl_gbp": 9.65
+    },
+    "Sector rotation": {
+     "trades": 1,
+     "hit_rate_pct": 0,
+     "approx_pnl_gbp": -0.01
+    },
+    "Value": {
+     "trades": 2,
+     "hit_rate_pct": 0,
+     "approx_pnl_gbp": -42.23
+    }
+   }
+  },
+  "successes": [
+   "Crypto +7.9 pts vs BTC: keeping ~60-80% in cash during a 25% weekly crash did the work.",
+   "Staged BTC entry with written triggers (R0006) stopped panic buying; T0007 waited for the rule.",
+   "BRK-B +1.7%, the best trade: the rate-hike / cash-pile thesis held as the Fed hike stayed priced.",
+   "Stocks +0.7 pts vs S&P: 27% cash and defensives (BRK-B, JNJ) softened the AI/chip sell-off."
+  ],
+  "failures": [
+   "First BTC tranche (T0004, £1,000) is -11%: bought a broken trend too early and too big for a starter.",
+   "Second BTC tranche (T0006) is -8%: the 'capitulation = low' call was early by ~£3k per coin.",
+   "SPY core -1.1% and JPM -0.6%: bank-margin thesis has not shown up in the price yet.",
+   "Crypto is still -3.2% in absolute terms; beating a crashing benchmark is not making money."
+  ],
+  "lessons": [
+   "Most of the outperformance is cash vs a falling market; it reverses fast if markets rally.",
+   "Three days is noise: no trade has had time to prove or disprove its reason.",
+   "Written entry rules worked better than gut calls; keep them for every add.",
+   "Starter sizes in a falling market should be smaller (T0004 at 20% was too much)."
+  ],
+  "next_week": [
+   "Fed decision 9 Dec and CPI 10 Dec: review the 27% stock cash after both, not before.",
+   "BTC: next tranche only on a daily close above ~$48k or a day of net ETF inflows; cut nothing above $41k.",
+   "Set a cash-drag rule: if BTC reclaims $52k (realised price), move crypto cash toward 50% invested.",
+   "Watch Broadcom/Adobe (9 Dec) for the AI-revenue story that hit chips this week."
+  ],
+  "body_markdown": "**Result.** The game started on Thursday 4 Dec, so this covers three days. Stocks £4,981 (-0.37%) vs S&P 500 in GBP -1.11%. Crypto £4,840 (-3.20%) vs Bitcoin buy-and-hold -11.08%.\n\n**What worked.** Position sizing, not stock picking. Crypto held most of its money in cash through the quantum-scare crash to ~$41k, and stocks kept 27% cash plus defensives while chips fell 7-10% on 4 Dec. BRK-B (+1.7%) is the only clear winner.\n\n**What failed.** All three BTC buys are under water (-11%, -8%, -0.2%). The first was bought into a broken trend; the capitulation call on 4 Dec was early. SPY and JPM are slightly down.\n\n**Luck vs skill.** The cash decision was reasoned (trend broken, ETF outflows), but how much it helped depends on the crash happening this week. If BTC rebounds hard, the same cash will lag. Judge again after a full week.\n\n**Change.** Smaller starters, written triggers for every add, and an explicit rule to put crypto cash back to work if BTC reclaims its ~$52k realised price.\n\nNot financial advice; fictional money.",
+  "ts": "2026-12-06T18:14:09Z"
+ }
+]
