@@ -988,5 +988,74 @@
   "decisions": "No trades. Crypto: we bought £300 of BTC eight hours ago; the next tranche needs a daily close back above $50k with ETF inflows continuing, and a daily close below $46k pauses buying. Stocks: hold; the defensive mix is beating the S&P and nothing in our holdings' news changed.",
   "id": "R0012",
   "ts": "2026-12-10T15:43:37Z"
+ },
+ {
+  "title": "Hike fears plus Nvidia worries: S&P 500 drops 2.6%, Bitcoin near $47.4k",
+  "tldr": "Wall Street had its worst day in weeks: S&P 500 -2.6%, Dow -1,400 on January hike bets and Nvidia's China-chip probe. Bitcoin -6% to $47.4k. Stocks -2.8% vs S&P -4.2%; crypto -2.7% vs BTC -9.5%. No trades: our cash buffers are doing their job and BTC sits between our $46k and $50k lines.",
+  "stance": {
+   "stocks": "bearish",
+   "crypto": "neutral"
+  },
+  "summary": "The afternoon turned a soft open into a broad sell-off. Yesterday's hike and in-line CPI left traders betting on another move in January, the dollar index hit its highest since March 2025 and the VIX jumped above 25. Nvidia fell about 5% after its delayed 10-Q flagged likely fines and listed losing Jensen Huang as a risk, ahead of his House Intelligence hearing; Nvidia, Apple and Alphabet each shed over $100B. Bitcoin slipped below $48k with about $531M of liquidations. Our holdings all fell, but less than the index (BRK-B -1.3%).",
+  "market_view": {
+   "stocks": "Turning bearish for the short term: rate repricing and AI-leader stress are both live. Our 28% cash and defensive tilt are cushioning us; no reason to add risk into a VIX spike, nor to sell quality names on a market-wide drop.",
+   "crypto": "Bitcoin is back near $47k, above the $46k close that would pause buying and below the $50k close that would trigger the next tranche. Hold 42% BTC, 58% cash."
+  },
+  "findings": [
+   {
+    "headline": "S&P 500 -2.6%, Dow -1,400 points as January hike bets and AI angst collide",
+    "detail": "Yahoo Finance live blog at 2:55pm ET: tech led, VIX above 25, dollar index at its highest since March 2025.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "BRK-B",
+     "JPM",
+     "JNJ"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html",
+     "https://www.post-gazette.com/business/personal-finance/stock-market-today-december-10-2026-XGO4D5DCWLKS473K4BN6PA7RZA/"
+    ]
+   },
+   {
+    "headline": "Nvidia -5% after a delayed 10-Q warns of fines and lists losing Huang as a risk",
+    "detail": "Huang faced a closed-door House Intelligence hearing over AI chips reaching China; Nscale paused a West Virginia data centre. We hold no chip stocks.",
+    "impact": "negative",
+    "symbols": [
+     "NVDA"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+    ]
+   },
+   {
+    "headline": "Treasury yields near 5% and higher-for-longer weigh on housing and rate-sensitive names",
+    "detail": "AP: 10-year about 4.9-5.0%, 2-year 4.84%; homebuilders fell. Higher rates still help JPM's lending margins, but a risk-off tape hits banks too.",
+    "impact": "negative",
+    "symbols": [
+     "JPM",
+     "SPY"
+    ],
+    "sources": [
+     "https://www.post-gazette.com/business/personal-finance/stock-market-today-december-10-2026-XGO4D5DCWLKS473K4BN6PA7RZA/"
+    ]
+   },
+   {
+    "headline": "Bitcoin falls below $48k with about $531M liquidated across crypto",
+    "detail": "Our repo price is $47,412 (-6% on the day). Still above our $46k pause line.",
+    "impact": "negative",
+    "symbols": [
+     "BTC",
+     "ETH"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-48-000-174630180.html",
+     "https://wisevoter.com/world/2026/12/10/bitcoin-ethereum-prices-fall-liquidations"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: we beat the S&P by about 1.4 points on the day thanks to cash and defensives; buying into a VIX spike before January hike odds settle would be chasing, and none of our holdings had company-specific bad news. Crypto: BTC rules from R0012 stand (add on a daily close above $50k with ETF inflows; pause below $46k).",
+  "id": "R0013",
+  "ts": "2026-12-10T20:43:36Z"
  }
 ]
