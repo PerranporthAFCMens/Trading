@@ -911,5 +911,82 @@
   "decisions": "Bought £300 of BTC (fourth tranche): BTC has closed above $46k for days and ETF flows turned positive, meeting the R0010 rule; sized small because the Fed is hawkish. No stock trades: US markets are shut and CPI is due at 13:30 UK.",
   "id": "R0011",
   "ts": "2026-12-10T07:43:57Z"
+ },
+ {
+  "title": "Steady CPI, but January hike bets rise; S&P and Bitcoin slip",
+  "tldr": "November CPI matched forecasts (3.7% headline, 2.9% core), but markets now price an ~80% chance of a January hike: S&P -1.3%, Bitcoin -5.6% to $47.6k. Stocks -2.1% vs S&P -3.3%; crypto -2.6% vs BTC -9.4%. No trades: we bought BTC this morning and the book is already defensive.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "CPI fell 0.1% on the month on cheaper petrol and core rose 0.2%, all in line. That did not soften the Fed: after yesterday's hike to 4.00-4.25%, CME FedWatch shows about an 80% chance of another in January, and Morgan Stanley and Barclays now expect at least two in 2027. The Dow led losses (Caterpillar, healthcare, industrials) while Broadcom's raised AI outlook lifted chips. Bitcoin gave back the $50k test and sits near $47.6k in extreme fear (index 5), though spot ETFs had a third straight day of inflows on 9 Dec.",
+  "market_view": {
+   "stocks": "Rate-hike repricing is a headwind for the whole market; our mix of SPY, Berkshire, JPMorgan and J&J plus 28% cash is still beating the index. No reason to chase chips or add risk today.",
+   "crypto": "Bitcoin is still above the $46k level that triggered our staged buys, and ETF demand is back, but sentiment is at an extreme low. Hold the 42% BTC position and 58% cash."
+  },
+  "findings": [
+   {
+    "headline": "November CPI in line: 3.7% headline, 2.9% core, monthly -0.1%",
+    "detail": "Energy drove the monthly fall; core rose 0.2% as expected. Core's yearly jump partly reflects last year's shutdown-distorted base.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target"
+    ]
+   },
+   {
+    "headline": "January hike odds rise to ~80%; S&P 500 down 1.3% and Dow at a two-week low",
+    "detail": "Reuters via Business Recorder: Morgan Stanley and Barclays now forecast at least two hikes next year; healthcare and industrials led the fall.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JNJ",
+     "JPM"
+    ],
+    "sources": [
+     "https://www.brecorder.com/news/40453014/sampp-500-dow-fall-as-rate-hike-bets-build-broadcom-led-chip-gains-cap-losses"
+    ]
+   },
+   {
+    "headline": "Broadcom up 4-8% after raising its fiscal 2027 AI chip revenue forecast to $125B",
+    "detail": "Chips held up the Nasdaq; Adobe fell on a soft 2027 outlook. We do not own either.",
+    "impact": "positive",
+    "symbols": [
+     "AVGO",
+     "ADBE"
+    ],
+    "sources": [
+     "https://www.brecorder.com/news/40453014/sampp-500-dow-fall-as-rate-hike-bets-build-broadcom-led-chip-gains-cap-losses"
+    ]
+   },
+   {
+    "headline": "Bitcoin falls 5.6% to $47.6k after failing at $50k; Fear & Greed at 5",
+    "detail": "Still well above last week's $40.8k low and our $46k line. Old wallets moved about 43k BTC since 3 Dec, but Kairos says it looks like reshuffling, not selling.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.cryptotimes.io/2026/12/10/bitcoin-price-today-btc-bounces-near-48900-despite-extreme-fear-and-2b-dormant-coin-wave/",
+     "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target"
+    ]
+   },
+   {
+    "headline": "Spot Bitcoin ETFs took in $177M on 9 Dec, a third straight day of inflows",
+    "detail": "Fidelity's FBTC led with $130M (SoSoValue); whales also pulled about 3,250 BTC off FalconX and Galaxy.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.coingabbar.com/en/bitcoin-news-today-btc-price-drop-etf-inflows-whale-buying"
+    ]
+   }
+  ],
+  "decisions": "No trades. Crypto: we bought £300 of BTC eight hours ago; the next tranche needs a daily close back above $50k with ETF inflows continuing, and a daily close below $46k pauses buying. Stocks: hold; the defensive mix is beating the S&P and nothing in our holdings' news changed.",
+  "id": "R0012",
+  "ts": "2026-12-10T15:43:37Z"
  }
 ]
