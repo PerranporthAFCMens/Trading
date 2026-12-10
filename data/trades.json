@@ -177,5 +177,31 @@
   "gbp_value": 400.0,
   "fee_gbp": 1.6,
   "cash_after": 3100.0
+ },
+ {
+  "id": "T0008",
+  "ts": "2026-12-10T07:44:00Z",
+  "portfolio": "crypto",
+  "side": "buy",
+  "symbol": "BTC",
+  "name": "Bitcoin",
+  "category": "Momentum",
+  "reason": "Fourth staged BTC tranche because the R0010 rule is met: BTC has held daily closes above $46k and spot ETFs turned to about $632M of inflows on 7-8 Dec. Sized at £300 rather than £500 because the Fed now signals two or more hikes in 2027 and BTC was rejected at $50k; crypto cash stays near 58% for further staged adds.",
+  "sources": [
+   "https://www.altcoinbuzz.io/bitcoin-etf-inflows-632m-ahead-fed-hike",
+   "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+  ],
+  "research_id": "R0011",
+  "confidence": "medium",
+  "horizon": "weeks",
+  "price_gbp": 37232.16615753,
+  "price_native": 48508.3,
+  "currency": "USD",
+  "price_time": "2026-12-10T07:42:10Z",
+  "fx_gbpusd": 1.30286,
+  "qty": 0.008025318718652348,
+  "gbp_value": 300.0,
+  "fee_gbp": 1.2,
+  "cash_after": 2800.0
  }
 ]

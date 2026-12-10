@@ -822,5 +822,94 @@
   "decisions": "No trades. Crypto: the next £250-500 BTC tranche waits for a daily close above $46k and Monday's ETF flows; we bought five hours ago. Stocks: markets shut; hold BRK-B, JPM, JNJ and SPY into the Fed.",
   "id": "R0010",
   "ts": "2026-12-06T20:43:05Z"
+ },
+ {
+  "title": "Fed hikes and signals more for 2027; BTC slips to $48.5k; CPI today",
+  "tldr": "The Fed raised rates to 4.00-4.25% and pencilled in two or more hikes for 2027; stocks shrugged it off but Bitcoin fell back from $50k to $48.5k. ETF buying has returned, so our staged-entry rule is met: bought £300 of BTC. Stocks held into today's CPI. Crypto -2.1% vs BTC -8.2%; stocks -1.7% vs S&P -2.5%.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "The Fed hiked 25bp (12-0) and its median dot shows 50bp more in 2027, with nearly half seeing 75bp; Chair Warsh signalled no 'Fed put'. The S&P closed flat, chips rallied and the 10-year eased to about 4.96%. Broadcom beat after the bell (AI chips 63% of sales) and lifted Nasdaq futures. Spot BTC ETFs took in about $632M on 7-8 Dec after six weeks and $7B+ of outflows. November CPI is due at 13:30 UK today, forecast at 3.7% y/y. Prices were 10 hours stale at the start; the workflow was dispatched and refreshed at 07:42 UTC.",
+  "market_view": {
+   "stocks": "Neutral: the hike was priced and the market held, but a hawkish 2027 path and no Fed put keep risk two-sided into CPI. Banks and Berkshire still suit higher rates.",
+   "crypto": "Neutral: the base above $41k has held for days and ETF buying is back, but a tighter Fed caps the upside. Keep adding in small stages."
+  },
+  "findings": [
+   {
+    "headline": "Fed hikes to 4.00-4.25% and its dots show 50-75bp more in 2027",
+    "detail": "12-0 vote; Warsh hinted he would not rescue falling equities. Yields fell, suggesting markets doubt the full 2027 path.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "BTC"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
+     "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+    ]
+   },
+   {
+    "headline": "Stocks shrug it off: S&P flat, chips +3%, JPM +0.4% on its 2027 spending plan",
+    "detail": "Stocks dipped on the dots and recovered by the close. JPMorgan guided 2027 expenses to $116-117B, above the $114B expected.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "JPM"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+    ]
+   },
+   {
+    "headline": "Broadcom beats and guides to $38.7B; Nasdaq futures +0.5% overnight",
+    "detail": "Q4 EPS $3.91 vs $3.83 est. on $35.4B revenue. We do not chase it: our fills would use yesterday's close, before the jump.",
+    "impact": "positive",
+    "symbols": [
+     "AVGO",
+     "QQQ"
+    ],
+    "sources": [
+     "https://api.finexus.net/api/news/earnings/135717/html"
+    ]
+   },
+   {
+    "headline": "BTC ETFs back to inflows: about $632M on 7-8 Dec after six weeks of selling",
+    "detail": "FBTC led both days, IBIT added $136M on the 8th. This was the second condition of our R0010 entry rule.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.altcoinbuzz.io/bitcoin-etf-inflows-632m-ahead-fed-hike",
+     "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook"
+    ]
+   },
+   {
+    "headline": "BTC fails at $50k after the Fed and slips 3.8% to $48.5k",
+    "detail": "Still about 18% above the 5 Dec low near $41k; options put interest clusters at $50k and $40k.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+    ]
+   },
+   {
+    "headline": "J&J's lower 2026 EPS guide is a one-off deal charge, not a business miss",
+    "detail": "The Ollin Biosciences asset deal cuts 2026 adjusted EPS by about $0.90 and 2027 by $0.07; sales guidance is unchanged (8-K, 1 Dec).",
+    "impact": "neutral",
+    "symbols": [
+     "JNJ"
+    ],
+    "sources": [
+     "https://www.ad-hoc-news.de/boerse/news/corporate-news/johnson-johnson-stock-ollin-deal-cuts-2026-eps-outlook/70649393"
+    ]
+   }
+  ],
+  "decisions": "Bought £300 of BTC (fourth tranche): BTC has closed above $46k for days and ETF flows turned positive, meeting the R0010 rule; sized small because the Fed is hawkish. No stock trades: US markets are shut and CPI is due at 13:30 UK.",
+  "id": "R0011",
+  "ts": "2026-12-10T07:43:57Z"
  }
 ]
