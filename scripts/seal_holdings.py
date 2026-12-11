@@ -23,17 +23,22 @@ from common import save, now_iso  # noqa: E402
 ITER = 600_000
 
 
+def seal(plain, pw):
+    """Encrypt bytes with a passphrase; returns the vault dict the site can open."""
+    salt, iv = os.urandom(16), os.urandom(12)
+    key = PBKDF2HMAC(algorithm=hashes.SHA256(), length=32, salt=salt, iterations=ITER).derive(pw.encode())
+    ct = AESGCM(key).encrypt(iv, plain, None)
+    b64 = lambda b: base64.b64encode(b).decode()  # noqa: E731
+    return {"v": 1, "kdf": "PBKDF2-SHA256", "iter": ITER, "salt": b64(salt), "iv": b64(iv), "ct": b64(ct), "sealed": now_iso()}
+
+
 def main():
     if len(sys.argv) != 3:
         sys.exit(__doc__)
     plain = open(sys.argv[1], "rb").read()
     json.loads(plain)  # must be valid JSON
-    pw = open(sys.argv[2], encoding="utf-8").read().strip().encode()
-    salt, iv = os.urandom(16), os.urandom(12)
-    key = PBKDF2HMAC(algorithm=hashes.SHA256(), length=32, salt=salt, iterations=ITER).derive(pw)
-    ct = AESGCM(key).encrypt(iv, plain, None)
-    b64 = lambda b: base64.b64encode(b).decode()  # noqa: E731
-    save("vault.json", {"v": 1, "kdf": "PBKDF2-SHA256", "iter": ITER, "salt": b64(salt), "iv": b64(iv), "ct": b64(ct), "sealed": now_iso()})
+    pw = open(sys.argv[2], encoding="utf-8").read().strip()
+    save("vault.json", seal(plain, pw))
     print(f"sealed {len(plain)} bytes into data/vault.json")
 
 

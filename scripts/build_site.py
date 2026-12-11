@@ -30,6 +30,7 @@ def main():
         "reviews": load("reviews.json", []),
         "history": {k: {s: v[-365:] for s, v in hist.get(k, {}).items()} for k in ("stocks", "crypto", "watch")},
         "vault": load("vault.json"),
+        "kvault": load("kraken_vault.json"),
     }
     blob = json.dumps(data, separators=(",", ":"), ensure_ascii=False).replace("<", "\\u003c")
     tpl = open(os.path.join(ROOT, "site", "template.html"), encoding="utf-8").read()
