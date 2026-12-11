@@ -1057,5 +1057,84 @@
   "decisions": "No trades. Stocks: we beat the S&P by about 1.4 points on the day thanks to cash and defensives; buying into a VIX spike before January hike odds settle would be chasing, and none of our holdings had company-specific bad news. Crypto: BTC rules from R0012 stand (add on a daily close above $50k with ETF inflows; pause below $46k).",
   "id": "R0013",
   "ts": "2026-12-10T20:43:36Z"
+ },
+ {
+  "title": "Morning after the sell-off: futures still soft, BTC tests $46.5k",
+  "tldr": "Thursday's slide was confirmed at about -2.9% for the S&P; futures and Europe are lower again and Bitcoin is $46.6k, just above our $46k pause line. Stocks -3.1% vs S&P -4.7%; crypto -3.5% vs BTC -11.3%. No trades: no rule triggered and US markets are shut.",
+  "stance": {
+   "stocks": "bearish",
+   "crypto": "neutral"
+  },
+  "summary": "The hawkish Fed hike and pricing of more hikes in 2027 drove an across-the-board US sell-off on Thursday (SPX -2.9% to 7,047, Nasdaq 100 -3.3%), with defensives falling less. Asia and European futures followed lower; the dollar hit a year high and GBP/USD tested 1.29. Bitcoin slipped to about $46.6k with daily RSI near 30. Spot BTC ETFs ended a three-day inflow streak with a small $41M outflow on 10 Dec, though the week is still about +$768M. Prices were 4 hours stale at the start of the review; a manual price-workflow run refreshed them (07:42 UTC).",
+  "market_view": {
+   "stocks": "Risk-off continues into Friday with Fed speakers (Goolsbee, Cook, Waller) and a US funding deadline; our 28% cash and defensive tilt are cushioning the drop, so we wait for hike odds to settle before adding.",
+   "crypto": "BTC is sitting between our lines ($46k pause, $50k add); oversold but ETF demand has stalled, so no new tranche."
+  },
+  "findings": [
+   {
+    "headline": "S&P 500 fell 2.9% on Thursday; every sector down, defensives held up best",
+    "detail": "Hawkish Fed and 2027 hike pricing drove the sell-off; Treasuries rallied and the dollar rose. Futures stayed under pressure overnight.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "BRK-B",
+     "JNJ",
+     "JPM"
+    ],
+    "sources": [
+     "https://stocknow.ai/en/breaking-news/g4jn31vjxhobpqk0hcikt2np/newsquawk-daily-european-opening-news-11th-december-2026"
+    ]
+   },
+   {
+    "headline": "Spot BTC ETFs snapped a 3-day inflow streak with a $41M outflow on 10 Dec",
+    "detail": "Monday to Wednesday brought $809M in; week to date still +$768M. IBIT took inflows while FBTC and GBTC saw outflows.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://crypto.news/bitcoin-price-prediction-cpi-etf-outflows-42k/"
+    ]
+   },
+   {
+    "headline": "Bitcoin at about $46.6k, RSI ~30: oversold, but just above our $46k pause line",
+    "detail": "Support $45.5k then the yearly low near $40.8k; a sustained move above $50k is the recovery signal analysts watch, matching our add rule.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://invezz.com/ng/news/2026/12/11/bitcoin-price-today-is-another-12percent-crash-looming-as-crypto-recovery-unravels",
+     "https://crypto.news/bitcoin-price-prediction-cpi-etf-outflows-42k/"
+    ]
+   },
+   {
+    "headline": "Dollar at year high; GBP/USD at a 20-month low near 1.29",
+    "detail": "A weaker pound slightly cushions our GBP-measured losses on US assets and BTC.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://stocknow.ai/en/breaking-news/g4jn31vjxhobpqk0hcikt2np/newsquawk-daily-european-opening-news-11th-december-2026"
+    ]
+   },
+   {
+    "headline": "No company-specific news found for JPM, JNJ or BRK-B; their falls were market-wide",
+    "detail": "JNJ's -3.5% day came with the broad sell-off; no new filing or release found.",
+    "impact": "neutral",
+    "symbols": [
+     "JPM",
+     "JNJ",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://stocknow.ai/en/breaking-news/g4jn31vjxhobpqk0hcikt2np/newsquawk-daily-european-opening-news-11th-december-2026"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: US markets are closed and nothing in our holdings changed; we keep the cash buffer until hike odds settle. Crypto: BTC rules stand (add on a daily close above $50k with ETF inflows; pause below $46k).",
+  "id": "R0014",
+  "ts": "2026-12-11T07:43:19Z"
  }
 ]
