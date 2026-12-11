@@ -29,6 +29,13 @@ jobs:
           python-version: "3.12"
       - name: Fetch prices and snapshot portfolios
         run: python scripts/update_prices.py
+      - name: Read the real Kraken account (read-only key) and seal it
+        env:
+          KRAKEN_API_KEY: ${{ secrets.KRAKEN_API_KEY }}
+          KRAKEN_API_SECRET: ${{ secrets.KRAKEN_API_SECRET }}
+          PORTFOLIO_PASSPHRASE: ${{ secrets.PORTFOLIO_PASSPHRASE }}
+        run: |
+          if [ -n "$KRAKEN_API_KEY" ]; then pip install -q cryptography && python scripts/kraken_sync.py; else echo "Kraken sync skipped: no key"; fi
       - name: Commit
         run: |
           git config user.name "price-bot"

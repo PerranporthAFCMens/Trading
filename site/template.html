@@ -573,8 +573,8 @@ function reviewsView() {
 /* ---------- my real portfolio (encrypted vault, decrypted in this browser only) ---------- */
 const MINE = {data: null, live: {}, liveAt: null, liveErr: null, timer: null, err: '', busy: false};
 const b64u8 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
-async function openVault(pw) {
-  const v = D.vault, te = new TextEncoder();
+async function openVault(pw, v = D.vault) {
+  const te = new TextEncoder();
   const base = await crypto.subtle.importKey('raw', te.encode(pw), 'PBKDF2', false, ['deriveKey']);
   const key = await crypto.subtle.deriveKey({name: 'PBKDF2', salt: b64u8(v.salt), iterations: v.iter, hash: 'SHA-256'}, base, {name: 'AES-GCM', length: 256}, false, ['decrypt']);
   const pt = await crypto.subtle.decrypt({name: 'AES-GCM', iv: b64u8(v.iv)}, key, b64u8(v.ct));
@@ -585,7 +585,7 @@ const store = {get: k => { try { return localStorage.getItem(k) || sessionStorag
   del: k => { try { localStorage.removeItem(k); sessionStorage.removeItem(k); } catch (e) {} }};
 async function tryUnlock(pw, keep) {
   MINE.busy = true; MINE.err = ''; render();
-  try { MINE.data = await openVault(pw); store.set('mine-key', pw, keep); pollLive(); }
+  try { MINE.data = await openVault(pw); store.set('mine-key', pw, keep); await openKraken(pw); pollLive(); }
   catch (e) { MINE.err = 'That passphrase did not open it. Check it and try again.'; store.del('mine-key'); }
   MINE.busy = false; render();
 }
@@ -600,6 +600,19 @@ async function pollLive() {
   } catch (e) { MINE.liveErr = String(e.message || e); }
   if ((location.hash || '').slice(1) === 'mine' && !document.querySelector('#view details[open]')) render();
   MINE.timer = setTimeout(pollLive, MINE.liveErr ? 180000 : 60000);
+}
+const CG = {BTC: 'bitcoin', ETH: 'ethereum', SOL: 'solana', QNT: 'quant-network', LINK: 'chainlink', BABY: 'babylon', ADA: 'cardano', XRP: 'ripple', DOGE: 'dogecoin', DOT: 'polkadot', AVAX: 'avalanche-2', LTC: 'litecoin', ATOM: 'cosmos', NEAR: 'near', SUI: 'sui', ARB: 'arbitrum', OP: 'optimism', IMX: 'immutable-x', UNI: 'uniswap', AAVE: 'aave', TRX: 'tron', XLM: 'stellar', BCH: 'bitcoin-cash'};
+async function openKraken(pw) {
+  MINE.kr = null; if (!D.kvault) return;
+  try { MINE.kr = await openVault(pw, D.kvault); } catch (e) { return; }
+  const acct = MINE.data.accounts.find(a => a.id === 'kraken'); if (!acct) return;
+  const known = {}; MINE.data.accounts.forEach(a => a.positions.forEach(p => { known[p.sym] ||= p; }));
+  acct.positions = Object.entries(MINE.kr.assets).map(([sym, a]) => { const k = known[sym] || {};
+    const stable = ['USDC', 'USDT', 'USDG', 'DAI', 'PYUSD'].includes(sym);
+    return {sym, name: k.name || sym, qty: a.qty, cost_gbp: stable ? null : a.cost_gbp, realised_gbp: a.realised_gbp, snap_gbp: k.snap_gbp != null && k.qty ? k.snap_gbp / k.qty * a.qty : 0,
+      usd_stable: stable || undefined, cg: k.cg || CG[sym], repo: k.repo || (D.prices.crypto?.[sym] ? 'crypto:' + sym : D.prices.watch?.[sym] ? 'watch:' + sym : undefined)}; });
+  acct.cash = Object.entries(MINE.kr.cash || {}).map(([ccy, amount]) => ({ccy, amount}));
+  acct.synced = MINE.kr.as_of;
 }
 function minePrice(p) {
   const fx = D.prices.fx?.GBPUSD || 1.27;
@@ -678,11 +691,23 @@ function mineView() {
     ${kpi('Cash', gbp(V.cash), `${(V.cash / V.total * 100).toFixed(0)}% of the total`)}
     <div class="card c8"><h2>What today's holdings were worth each day</h2><div class="fig" id="mineChart"></div><p class="muted" style="font-size:12px;margin:6px 0 0">Your current quantities valued at each day's closing prices, so it shows market moves, not your past trades or deposits.</p></div>
     <div class="card c4"><h2>Where the money is</h2>${donut(items, V.total, gbp(V.total, 0), 'all accounts')}<h3 style="margin-top:14px">By account</h3>${barsHtml(byAcct, V.total)}</div>
+    ${krCard(V)}
     ${Object.keys(OL).length ? `<div class="card c12"><div class="head"><h2 style="margin:0">What to do with each holding</h2>${safeUrl(M.outlook_url) ? `<a href="${safeUrl(M.outlook_url)}" target="_blank" rel="noopener">Full reasoning</a>` : ''}</div>
       <div class="vl">${Object.values(OL).sort((x, y) => ({add: 0, buy: 0, sell: 1, trim: 1, hold: 2, cleanup: 3}[x.verdict] ?? 2) - ({add: 0, buy: 0, sell: 1, trim: 1, hold: 2, cleanup: 3}[y.verdict] ?? 2)).map(o => `<div class="frow" style="display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line)">${dot(o.symbol)}<div><b>${esc(o.symbol)}</b> <span class="pill ${VERD[o.verdict] || ''}">${esc(o.label || o.verdict)}</span> <span class="muted" style="font-size:12px;white-space:nowrap">12m ${esc(ARW[o.outlook_12m] || '')} ${esc(o.outlook_12m || '')} · ${esc(o.confidence || '')} confidence</span><div class="muted" style="font-size:13px;margin-top:2px">${esc(o.reason)}</div></div></div>`).join('')}</div>
       <p class="muted" style="font-size:12px;margin:8px 0 0">Views as of ${esc(Object.values(OL)[0].date || '')}, for a mid-to-long-term holder. Not financial advice.</p></div>` : ''}
     ${V.accts.map(acct).join('')}
   </div>`;
+}
+function krCard(V) {
+  const K = MINE.kr, a = V.accts.find(x => x.id === 'kraken'); if (!K || !a) return '';
+  const putIn = K.net_deposited_gbp + K.crypto_in_gbp - K.crypto_out_gbp, gain = a.total - putIn, gp = putIn ? gain / putIn * 100 : null;
+  const closed = Object.entries(K.closed_realised_gbp || {}).sort((x, y) => x[1] - y[1]);
+  const row = (k, v, c) => `<div class="ob" style="grid-template-columns:minmax(0,1fr) auto"><span>${k}</span><b class="num ${c || ''}">${esc(v)}</b></div>`;
+  return `<div class="card c12"><div class="head"><h2 style="margin:0">Kraken since ${esc(K.first ? fmtD(Date.parse(K.first)) + ' ' + K.first.slice(0, 4) : 'the start')}: ${esc(gbp(gain, 0))} (${esc(pct(gp, 1))})</h2><span class="pill up">Synced from Kraken · ${esc(fmtDT(K.as_of))}</span></div>
+  <div class="grid"><div class="c6">${row('You put in (deposits − withdrawals' + (K.crypto_in_gbp ? ', plus crypto sent in' : '') + ')', gbp(putIn, 0))}${row('Worth now, including cash', gbp(a.total, 0))}${row('Overall gain or loss', gbp(gain, 0), cls(gain))}</div>
+  <div class="c6">${row('Already banked from sales (realised)', gbp(K.realised_gbp, 0), cls(K.realised_gbp))}${row('Paper gain or loss on what you hold', gbp(a.pnl, 0), cls(a.pnl))}${row('Staking rewards received', gbp(K.rewards_gbp, 0))}${row('Fees paid', gbp(K.fees_gbp, 0))}</div></div>
+  ${closed.length ? `<details style="margin-top:8px"><summary class="muted">Coins you've fully sold (${closed.length})</summary><div>${closed.map(([s, v]) => row(esc(s), gbp(v, 0), cls(v))).join('')}</div></details>` : ''}
+  <p class="muted" style="font-size:12px;margin:8px 0 0">From ${esc(K.entries)} ledger entries. Costs use average-cost pooling in GBP, close to HMRC's method but without its same-day and 30-day rules, so treat it as a good estimate, not a tax figure.${K.warnings?.length ? ` ${K.warnings.length} entries needed a guess.` : ''}</p></div>`;
 }
 function afterMine() {
   const f = $('#unlockF');
@@ -715,6 +740,6 @@ function render() {
 }
 window.addEventListener('hashchange', () => { window.scrollTo(0, 0); render(); if (location.hash === '#mine') pollLive(); });
 render();
-{ const k = store.get('mine-key'); if (k && D.vault && location.hash === '#mine') tryUnlock(k, !!(() => { try { return localStorage.getItem('mine-key'); } catch (e) { return null; } })()); else if (k && D.vault) openVault(k).then(d => { MINE.data = d; }).catch(() => store.del('mine-key')); }
+{ const k = store.get('mine-key'); if (k && D.vault && location.hash === '#mine') tryUnlock(k, !!(() => { try { return localStorage.getItem('mine-key'); } catch (e) { return null; } })()); else if (k && D.vault) openVault(k).then(d => { MINE.data = d; return openKraken(k); }).catch(() => store.del('mine-key')); }
 }
 </script>
