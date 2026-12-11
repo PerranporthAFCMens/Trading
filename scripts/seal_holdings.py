@@ -32,6 +32,13 @@ def seal(plain, pw):
     return {"v": 1, "kdf": "PBKDF2-SHA256", "iter": ITER, "salt": b64(salt), "iv": b64(iv), "ct": b64(ct), "sealed": now_iso()}
 
 
+def unseal(vault, pw):
+    """Decrypt a vault dict made by seal(); returns bytes."""
+    d = base64.b64decode
+    key = PBKDF2HMAC(algorithm=hashes.SHA256(), length=32, salt=d(vault["salt"]), iterations=vault["iter"]).derive(pw.encode())
+    return AESGCM(key).decrypt(d(vault["iv"]), d(vault["ct"]), None)
+
+
 def main():
     if len(sys.argv) != 3:
         sys.exit(__doc__)

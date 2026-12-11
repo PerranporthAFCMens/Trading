@@ -29,13 +29,6 @@ jobs:
           python-version: "3.12"
       - name: Fetch prices and snapshot portfolios
         run: python scripts/update_prices.py
-      - name: Read the real Kraken account (read-only key) and seal it
-        env:
-          KRAKEN_API_KEY: ${{ secrets.KRAKEN_API_KEY }}
-          KRAKEN_API_SECRET: ${{ secrets.KRAKEN_API_SECRET }}
-          PORTFOLIO_PASSPHRASE: ${{ secrets.PORTFOLIO_PASSPHRASE }}
-        run: |
-          if [ -n "$KRAKEN_API_KEY" ]; then pip install -q cryptography && python scripts/kraken_sync.py; else echo "Kraken sync skipped: no key"; fi
       - name: Commit
         run: |
           git config user.name "price-bot"
@@ -49,8 +42,47 @@ jobs:
           done
           exit 1
 
-  website:
+  kraken:
+    # Adam's real Kraken account, read-only key; sealed with the tab passphrase. Separate job so it never blocks prices.
     needs: update
+    if: always() && github.event_name != 'push' && (needs.update.result == 'success' || needs.update.result == 'skipped')
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    continue-on-error: true
+    concurrency:
+      group: kraken
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Read the Kraken account and seal it
+        env:
+          KRAKEN_API_KEY: ${{ secrets.KRAKEN_API_KEY }}
+          KRAKEN_API_SECRET: ${{ secrets.KRAKEN_API_SECRET }}
+          PORTFOLIO_PASSPHRASE: ${{ secrets.PORTFOLIO_PASSPHRASE }}
+        run: |
+          if [ -z "$KRAKEN_API_KEY" ]; then echo "Kraken sync skipped: no key"; exit 0; fi
+          pip install -q cryptography
+          python scripts/kraken_sync.py
+      - name: Commit
+        run: |
+          git config user.name "price-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/kraken_vault.json data/kraken_ledger_cache.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Kraken sync $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
+
+  website:
+    needs: [update, kraken]
     if: always() && (needs.update.result == 'success' || needs.update.result == 'skipped')
     runs-on: ubuntu-latest
     timeout-minutes: 10
