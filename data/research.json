@@ -1220,5 +1220,71 @@
   "decisions": "No trades. Stocks: hike odds are still rising, so one calm session is not a reason to deploy cash, and our holdings had no company news. Crypto: R0012 BTC rules stand (add on a daily close above $50k with ETF inflows; pause below $46k).",
   "id": "R0015",
   "ts": "2026-12-11T15:42:38Z"
+ },
+ {
+  "title": "Friday bounce holds into the close; chips recover, BTC still above $46k",
+  "tldr": "The S&P held a small gain (+0.3%) into Friday's close as chips won back most of Thursday's drop and oil slumped; January hike odds stay ~78%. BTC is $46.5k, above our pause line. Stocks -2.8% vs S&P -4.2%; crypto -3.4% vs BTC -11.1%. No trades.",
+  "stance": {
+   "stocks": "bearish",
+   "crypto": "neutral"
+  },
+  "summary": "At our 20:11 UTC prices, shortly before the US close, the S&P 500 was +0.34% at 7,070 and NVDA +2.4% as the chip index clawed back about 90% of Thursday's drop. Oil fell about 6% to a four-month low on Iran de-escalation, a disinflation help, but CME FedWatch still prices ~78% odds of a January hike. Bitcoin is -0.7% at $46.5k after dipping below $47k in Asia; spot BTC ETFs posted their first outflow in four sessions on 10 Dec after a $418M inflow on 9 Dec. Nothing company-specific for JPM, JNJ or BRK-B.",
+  "market_view": {
+   "stocks": "One rebound day after a VIX spike, with hike odds unchanged, is not enough to deploy the 28% cash buffer; review again after the weekend and next week's data.",
+   "crypto": "BTC is about $550 above our $46k pause line with ETF flows mixed; R0012 rules stand."
+  },
+  "findings": [
+   {
+    "headline": "S&P ends the week's worst stretch with a modest Friday rebound (about +0.3%)",
+    "detail": "Stocks bounced after the year's broadest sell-off; defensives and our cash kept us about 1.3 points ahead of the index.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://eurasiabusinessnews.com/2026/12/11/stock-market-today-december-11-wall-street-rebounds-after-the-years-broadest-selloff-gold-at-3726/",
+     "https://tldrdailynews.com/news/business/business/us-stocks-rebound-friday-as-oil-plunges-to-four-month-low-riqz3vhrlk"
+    ]
+   },
+   {
+    "headline": "Chip index wins back about 90% of Thursday's drop; NVDA +2.4%",
+    "detail": "AI-led weakness eased intraday, though Nvidia remains far below its October high and the China probe is unresolved.",
+    "impact": "positive",
+    "symbols": [
+     "NVDA"
+    ],
+    "sources": [
+     "https://thecompanychronicle.com/story/stocks-bounce-chip-index-oil-midday-december-11-2026"
+    ]
+   },
+   {
+    "headline": "January hike odds steady at ~78% after the Fed's move to 4.00-4.25%",
+    "detail": "Higher-for-longer still caps upside for rate-sensitive names; falling oil is the main counterweight.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM"
+    ],
+    "sources": [
+     "https://gsmglobalnews.com/article/d20261211-fedwatch1.html"
+    ]
+   },
+   {
+    "headline": "Bitcoin $46.5k (-0.7%): dipped below $47k in Asia, holding above our $46k line",
+    "detail": "Spot BTC ETFs saw their first outflow in four sessions on 10 Dec, after a $418M inflow on 9 Dec.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://cryptoticker.io/en/crypto-market-december-11-2026/",
+     "https://thelibraryestate.com/cryptocurrency-markets-global-crypto-morning-brief-bitcoin-falls-below-47000-in-asia-as-the-ai-tech-selloff-erases-the-fed-day-rebound-and-bitcoin-etfs-post-their-first-outflow-in-four-se/",
+     "https://theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: no change in hike odds or company news, and markets are about to shut for the weekend. Crypto: R0012 BTC rules stand (add on a daily close above $50k with ETF inflows; pause below $46k).",
+  "id": "R0016",
+  "ts": "2026-12-11T20:42:26Z"
  }
 ]
