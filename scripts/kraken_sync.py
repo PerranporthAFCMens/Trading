@@ -59,16 +59,42 @@ def private(method, key, secret, **params):
     return js["result"]
 
 
-def all_ledgers(key, secret):
-    out, ofs = {}, 0
+def call(method, key, secret, **params):
+    """private() with patient retries on Kraken's rate limit."""
+    for i in range(8):
+        try:
+            return private(method, key, secret, **params)
+        except RuntimeError as e:
+            if "Rate limit" not in str(e) and "Throttled" not in str(e):
+                raise
+            time.sleep(15 * (i + 1))
+    raise RuntimeError(f"{method}: still rate limited")
+
+
+def fetch_ledgers(key, secret, start=None, end=None, budget_s=1500):
+    """Entries between start and end (unix times), newest first, 50 per page. Stops early if over budget."""
+    out, ofs, t0 = {}, 0, time.time()
     while True:
-        res = private("Ledgers", key, secret, ofs=ofs)
+        params = {"ofs": ofs}
+        if start:
+            params["start"] = int(start)
+        if end:
+            params["end"] = int(end) + 1
+        res = call("Ledgers", key, secret, **params)
         page = res.get("ledger", {})
         out.update(page)
         ofs += len(page)
-        if not page or ofs >= int(res.get("count", 0)):
-            return out
-        time.sleep(3)  # Ledgers costs 2 API points; stay under the counter
+        total = int(res.get("count", 0))
+        if ofs % 1000 < 50:
+            print(f"  ledger page: {ofs}/{total}", flush=True)
+        if not page or ofs >= total:
+            return out, True
+        if time.time() - t0 > budget_s:
+            return out, False
+        time.sleep(6)  # Ledgers costs 2 points; the counter decays ~0.33/s on the starter tier
+
+
+CACHE = "kraken_ledger_cache.json"
 
 
 def day(ts):
@@ -239,13 +265,32 @@ def main():
     if not (key and secret and pw):
         print("Kraken sync skipped: secrets not set")
         return
-    from seal_holdings import seal
+    from seal_holdings import seal, unseal
+    cache, done = {}, True
+    vault = load(CACHE)
+    if vault:
+        try:
+            c = json.loads(unseal(vault, pw))
+            cache, done = c.get("ledger", {}), c.get("complete", True)
+        except Exception as e:  # noqa: BLE001
+            print(f"cache unreadable, starting over: {type(e).__name__}")
     try:
-        balances = private("Balance", key, secret)
-        ledger = all_ledgers(key, secret)
+        balances = call("Balance", key, secret)
+        if cache and done:  # normal hourly run: only the last two days
+            newest = max(float(e["time"]) for e in cache.values())
+            new, ok = fetch_ledgers(key, secret, start=newest - 2 * 86400)
+        else:  # first run, or resuming one that ran out of time: keep paging back from the oldest entry so far
+            oldest = min((float(e["time"]) for e in cache.values()), default=None)
+            new, done = fetch_ledgers(key, secret, end=oldest)
+        cache.update(new)
     except Exception as e:  # noqa: BLE001
         print(f"Kraken sync failed: {e}")  # never print keys or balances
         return
+    save(CACHE, seal(json.dumps({"ledger": cache, "complete": done}, separators=(",", ":")).encode(), pw))
+    if not done:
+        print(f"Kraken history not complete yet ({len(cache)} entries so far); the next run continues")
+        return
+    ledger = cache
     summary = compute(ledger, balances, Pricer(load("price_history.json", {}) or {}))
     save("kraken_vault.json", seal(json.dumps(summary, separators=(",", ":")).encode(), pw))
     print(f"Kraken sync ok: {summary['entries']} ledger entries, {len(summary['assets'])} assets, {len(summary['warnings'])} warnings")
