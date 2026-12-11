@@ -1136,5 +1136,89 @@
   "decisions": "No trades. Stocks: US markets are closed and nothing in our holdings changed; we keep the cash buffer until hike odds settle. Crypto: BTC rules stand (add on a daily close above $50k with ETF inflows; pause below $46k).",
   "id": "R0014",
   "ts": "2026-12-11T07:43:19Z"
+ },
+ {
+  "title": "Friday steadies after the rout; oil slumps, BTC hugs $46k",
+  "tldr": "US stocks are roughly flat to slightly up on Friday after Thursday's -2.9% rout, helped by oil falling to a four-month low; January hike odds are still ~78%. BTC is $46.4k, just above our pause line. Stocks -2.8% vs S&P -4.3%; crypto -3.7% vs BTC -11.7%. No trades.",
+  "stance": {
+   "stocks": "bearish",
+   "crypto": "neutral"
+  },
+  "summary": "After Wednesday's 25bp hike to 4.00-4.25% and Thursday's broad sell-off (S&P -2.91%, VIX 26), US indices opened mixed and steadied, with the S&P about +0.3% at our 15:37 UTC prices. Brent fell over 5% to about $83 on Iran-war de-escalation news, which helps the inflation outlook, but CME FedWatch still shows ~78% odds of a January hike, up from 70% a week ago. Eight of the ten largest US banks are in bear markets. Bitcoin slipped 1.1% to $46.35k; weekly spot ETF flows were -$1.8B last week, though the DoL's final 401(k) safe-harbour rule is a slow-burn positive.",
+  "market_view": {
+   "stocks": "A one-day bounce after a VIX spike is not a signal while hike odds are still rising; keep the 28% cash buffer and the defensive tilt that has us 1.6 points ahead of the S&P.",
+   "crypto": "BTC is $350 above our $46k pause line with ETF demand mixed; no tranche until a daily close above $50k with inflows."
+  },
+  "findings": [
+   {
+    "headline": "S&P steadies (about +0.3%) after Thursday's -2.9% rout; Nasdaq flat-to-up",
+    "detail": "Falling oil offset AI jitters; Nvidia keeps sliding (nearly halved from its October high) while Costco beat on Q1 same-store sales.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "NVDA",
+     "COST"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+    ]
+   },
+   {
+    "headline": "January hike odds climb to 78% after the Fed's 25bp hike to 4.00-4.25%",
+    "detail": "FedWatch odds rose from 70% a week ago; the Fed's projections show two more hikes in 2027 and the 2-year yield is near 4.8%.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://gsmglobalnews.com/article/d20261211-fedwatch1.html"
+    ]
+   },
+   {
+    "headline": "Brent falls over 5% to about $83, a four-month low, on Iran-war de-escalation",
+    "detail": "Lower oil eases headline inflation pressure, which could eventually soften the hike path; negative for XLE/XOM/CVX.",
+    "impact": "positive",
+    "symbols": [
+     "SPY",
+     "XLE",
+     "XOM",
+     "CVX"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+    ]
+   },
+   {
+    "headline": "Eight of the 10 biggest US banks are in bear markets; JPM bounces 1% today",
+    "detail": "GS, BAC and MS are down about 30% from highs; JPM is down about 17% from its January peak, so our position is in the stronger name. No company-specific news for JPM, JNJ or BRK-B.",
+    "impact": "negative",
+    "symbols": [
+     "JPM",
+     "BAC",
+     "GS"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
+     "https://seekingalpha.com/news/4563829-jpmorgan-falls-17-from-its-january-peak-as-the-stock-hits-a-more-than-8-month-low"
+    ]
+   },
+   {
+    "headline": "Bitcoin $46.35k (-1.1%), still above our $46k pause line; ETF flows mixed",
+    "detail": "Spot ETFs shed about $1.8B last week and saw a $41M outflow on 10 Dec; the DoL's new 401(k) safe-harbour for crypto is a longer-term positive.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://cryptodaily.co.uk/2026/12/spot-btc-etfs-shed-1-8b-second-largest-outflow-as-the-401-k-crypto-rule-lands",
+     "https://coinpaper.com/40233/bitcoin-et-fs-snap-inflow-streak-as-btc-price-crashes-below-47-000"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: hike odds are still rising, so one calm session is not a reason to deploy cash, and our holdings had no company news. Crypto: R0012 BTC rules stand (add on a daily close above $50k with ETF inflows; pause below $46k).",
+  "id": "R0015",
+  "ts": "2026-12-11T15:42:38Z"
  }
 ]
