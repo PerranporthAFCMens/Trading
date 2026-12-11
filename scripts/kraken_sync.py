@@ -178,11 +178,12 @@ class Tally:
         self.first = st.get("first")
         self.n = st.get("n", 0)
         self.recent = set(st.get("recent", []))
+        self.diag = st.get("diag", {})
 
     def state(self):
         cut = self.last - 3 * 86400
         return {"pool": {a: p for a, p in self.pool.items() if any(abs(v) > 1e-12 for v in p.values())}, "flows": self.flows,
-                "warn": self.warn[-30:], "unpriced": self.unpriced, "last": self.last, "first": self.first, "n": self.n,
+                "diag": self.diag, "warn": self.warn[-30:], "unpriced": self.unpriced, "last": self.last, "first": self.first, "n": self.n,
                 "recent": sorted(i for i, t in self._recent_t.items() if t >= cut) if hasattr(self, "_recent_t") else sorted(self.recent)}
 
     def note(self, what):
@@ -210,6 +211,13 @@ class Tally:
             if lid in self._recent_t:
                 continue
             groups[e["refid"] or lid].append(dict(e, id=lid, a=norm(e["asset"]), amt=float(e["amount"]), fee=float(e.get("fee", 0) or 0), t=float(e["time"])))
+        for es in groups.values():  # aggregate shape of the history (no single entries), to check the rules below
+            for x in es:
+                k = f'{x["type"]}|{x.get("subtype", "")}|{x["a"]}'
+                g = self.diag.setdefault(k, [0, 0.0, x["t"], x["t"]])
+                g[0] += 1
+                g[1] += x["amt"]
+                g[2], g[3] = min(g[2], x["t"]), max(g[3], x["t"])
         for ref, es in sorted(groups.items(), key=lambda kv: min(x["t"] for x in kv[1])):
             t = min(x["t"] for x in es)
             self.apply(ref, es, day(t), pricer)
@@ -323,6 +331,24 @@ class Tally:
 
 
 STATE = "kraken_state.json"
+VERSION = 2  # bump to rebuild the tally from a fresh export after changing the rules
+
+
+def longer_history(pricer, assets):
+    """Kraken history goes back years; price_history.json only ~1 year. Fill older GBP closes from Yahoo."""
+    from update_prices import yahoo_chart
+    for a in sorted(assets):
+        if a in FIAT or a in ("USDC", "USDT", "USDG", "DAI") or len(pricer.px.get(a, {})) > 500:
+            continue
+        try:
+            series = yahoo_chart(f"{a}-GBP", "max")["series"]
+        except Exception:  # noqa: BLE001
+            continue
+        merged = dict(series)
+        merged.update(pricer.px.get(a, {}))
+        pricer.px[a] = merged
+        Pricer._keys.pop(id(merged), None)
+        time.sleep(0.5)
 
 
 def main():
@@ -343,6 +369,8 @@ def main():
         save(STATE, seal(json.dumps({**st, **extra}, separators=(",", ":")).encode(), pw))
 
     try:
+        if st.get("built") and st.get("v") != VERSION:
+            st = {}  # the rules changed: rebuild from a fresh export
         if not st.get("built"):
             exp = st.get("export_id")
             if not exp:
@@ -359,6 +387,16 @@ def main():
                     keep()
                 return
             ledger = parse_export(private("RetrieveExport", key, secret, raw=True, id=exp))
+            longer_history(pricer, {norm(e["asset"]) for e in ledger.values()})
+            fx = pricer.fx
+            if len(fx) < 500:
+                try:
+                    from update_prices import yahoo_chart
+                    older = dict(yahoo_chart("GBPUSD=X", "max")["series"])
+                    older.update(fx)
+                    pricer.fx = older
+                except Exception:  # noqa: BLE001
+                    pass
             tally = Tally()
             tally.replay(ledger, pricer)
             print(f"Kraken: replayed {tally.n} entries from the export")
@@ -366,7 +404,7 @@ def main():
                 call("RemoveExport", key, secret, id=exp, type="delete")
             except Exception:  # noqa: BLE001
                 pass
-            st = {"built": True}
+            st = {"built": True, "v": VERSION}
         else:
             tally = Tally(st.get("tally"))
         new, _ = fetch_since(key, secret, start=max(tally.last - 2 * 86400, 0))
