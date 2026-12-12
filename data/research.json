@@ -1432,5 +1432,68 @@
   "decisions": "No trades. Stocks: markets are closed and our holdings had no new news (JPM's routine dividend declaration only). Crypto: BTC at $48.1k is inside the R0012 range ($46k pause, $50k add with inflows), and Friday's ETF outflows don't meet the add condition.",
   "id": "R0018",
   "ts": "2026-12-12T15:42:58Z"
+ },
+ {
+  "title": "Quiet Saturday night: BTC $47.7k, still inside our $46k-$50k range",
+  "tldr": "BTC eased to $47.7k from $48.1k this afternoon but sits above the $46.5k weekly open, so Sunday's close can still end the 9-week losing run. US markets are shut. Stocks -2.9% vs S&P -4.1%; crypto -2.4% vs BTC -8.8%. No trades.",
+  "stance": {
+   "stocks": "bearish",
+   "crypto": "neutral"
+  },
+  "summary": "Prices were 5 hours old at the start of this review (last update 15:41 UTC), so the price workflow was triggered by hand and refreshed at 20:42 UTC; those prices are used here. No new market-moving news since the afternoon review: the Saturday rebound was led by derivatives buying (likely short covering) while spot selling and Friday's $197M ETF outflow persist. The $9.5B Christmas Day options expiry has a $45k put wall. Next week: PPI (Tue), retail sales and PMIs (Wed), Micron earnings, triple witching (Fri).",
+  "market_view": {
+   "stocks": "Still bearish while further hikes are priced in; PPI and retail sales next week decide whether the 28% cash goes to work.",
+   "crypto": "Neutral: a short-covering bounce with ETF outflows is not the inflow-backed move above $50k that our add rule needs."
+  },
+  "findings": [
+   {
+    "headline": "Saturday's BTC bounce is derivatives-led: perp buyers +$176M, spot sellers -$40M",
+    "detail": "CoinDesk says short covering is likely driving it; QCP: the rebound 'bought time without resolving either source of uncertainty'.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
+    ]
+   },
+   {
+    "headline": "Key BTC levels: weekly open ~$46.4-46.5k, support $45k, resistance $50.4-51.1k",
+    "detail": "Saturday's high was $48,291 on Coinbase; Fear & Greed still 7 (extreme fear). December ETF flows about -$805M after nine trading days.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://cryptoticker.io/en/bitcoin-price-prediction-etf-outflow-weekend-48000/"
+    ]
+   },
+   {
+    "headline": "$9.5B of BTC options expire Christmas Day; $45k put wall is the level to watch",
+    "detail": "Options imply a $40.6k-$52.9k range by Dec 25; a daily close below $45k could open a path to $40.6k (and is below our $46k pause line).",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://cryptoticker.io/en/bitcoin-options-expiry-christmas-9-5-billion-max-pain/"
+    ]
+   },
+   {
+    "headline": "Next week: PPI Tue, retail sales Wed, Micron earnings, triple witching Fri",
+    "detail": "Also a White House inquiry committee on Fed Governor Cook meets Monday; the data will test the market's priced-in hikes.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "JPM"
+    ],
+    "sources": [
+     "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: markets are closed and nothing new for our holdings. Crypto: BTC at $47.7k is inside the R0012 range ($46k pause, $50k add with ETF inflows), and flows are still negative.",
+  "id": "R0019",
+  "ts": "2026-12-12T20:43:13Z"
  }
 ]
