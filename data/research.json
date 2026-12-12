@@ -1286,5 +1286,80 @@
   "decisions": "No trades. Stocks: no change in hike odds or company news, and markets are about to shut for the weekend. Crypto: R0012 BTC rules stand (add on a daily close above $50k with ETF inflows; pause below $46k).",
   "id": "R0016",
   "ts": "2026-12-11T20:42:26Z"
+ },
+ {
+  "title": "Weekend check: S&P closed +0.3% Friday; BTC firms to $47.6k",
+  "tldr": "Quiet Saturday. The S&P closed Friday +0.3% at 7,066 and BTC is up 1.4% to $47.6k, between our $46k pause and $50k add lines. Next week brings PPI, retail sales and Micron. Stocks -2.9% vs S&P -4.3%; crypto -2.6% vs BTC -9.2%. No trades.",
+  "stance": {
+   "stocks": "bearish",
+   "crypto": "neutral"
+  },
+  "summary": "Prices were 10 hours stale at the start of the review (the hourly job had not run overnight), so I triggered the price workflow manually and got fresh prices at 07:42 UTC. US markets are shut; the S&P's final Friday close was 7,066 (+0.28%), confirming the small rebound after Thursday's rout. Bitcoin is $47.6k (+1.4% over 24h), ETH $1,462. The latest flow data is mixed: three days of spot BTC ETF inflows (~$810M) to 9 Dec, then an outflow on 10 Dec. January hike odds are still high. No company news for JPM, JNJ or BRK-B.",
+  "market_view": {
+   "stocks": "Still bearish while January hike odds stay high; next week's PPI (Tue) and retail sales (Wed) decide whether to put the 28% cash to work.",
+   "crypto": "BTC is drifting up inside our range; R0012 rules stand: add on a daily close above $50k with ETF inflows, pause below $46k."
+  },
+  "findings": [
+   {
+    "headline": "S&P 500 finished Friday +0.3% at 7,066, a small rebound after Thursday's rout",
+    "detail": "The week was still a heavy loss for tech; our cash buffer and defensives kept us about 1.3 points ahead of the index.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+    ]
+   },
+   {
+    "headline": "Next week: PPI Tue, retail sales and flash PMIs Wed, Micron and Nike earnings, triple witching Fri",
+    "detail": "Inflation and consumer data are the next test for January hike odds; Micron is a read-through for the AI chip trade.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+    ]
+   },
+   {
+    "headline": "Markets still lean towards a second Fed hike in January",
+    "detail": "Prediction markets put January hike odds at roughly 67-78% after the December move; higher-for-longer caps upside for rate-sensitive stocks.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://www.interactivebrokers.com/campus/traders-insight/prediction-market/january-rate-hike-odds-at-67-following-decembers-fomc-dec-10-2026/",
+     "https://unusualwhales.com/news/fed-january-hold-odds-fall-kalshi-2026-12-10"
+    ]
+   },
+   {
+    "headline": "BTC firms 1.4% overnight to $47.6k, still $2.4k short of our add trigger",
+    "detail": "Spot BTC ETFs took in ~$810M over three days to 9 Dec before a small outflow on 10 Dec; flows are improving but not yet a clear trend.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://cryptobriefing.com/bitcoin-etfs-three-day-inflows-810-million/",
+     "https://theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566"
+    ]
+   },
+   {
+    "headline": "Price job was 10 hours stale; a manual run fixed it",
+    "detail": "GitHub's hourly cron skipped overnight runs again; prices are fresh as of 07:42 UTC, so this review used current crypto prices.",
+    "impact": "neutral",
+    "symbols": [],
+    "sources": [
+     "https://github.com/PerranporthAFCMens/Trading/actions/workflows/prices.yml"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: US markets are closed and nothing changed for our holdings or hike odds. Crypto: BTC is inside our R0012 range ($46k-$50k), so no rule triggered.",
+  "id": "R0017",
+  "ts": "2026-12-12T07:43:16Z"
  }
 ]
