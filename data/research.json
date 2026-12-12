@@ -1361,5 +1361,76 @@
   "decisions": "No trades. Stocks: US markets are closed and nothing changed for our holdings or hike odds. Crypto: BTC is inside our R0012 range ($46k-$50k), so no rule triggered.",
   "id": "R0017",
   "ts": "2026-12-12T07:43:16Z"
+ },
+ {
+  "title": "BTC ~$48.1k ahead of a weekly close that could end a 9-week losing run",
+  "tldr": "BTC is $48.1k, above its $46.4k weekly open, so Sunday's close may end a record-tying 9-week losing run, though ETFs saw $197M of outflows on Friday and sentiment sits at Extreme Fear. US markets are shut. Stocks -2.9% vs S&P -4.3%; crypto -2.1% vs BTC -8.2%. No trades.",
+  "stance": {
+   "stocks": "bearish",
+   "crypto": "neutral"
+  },
+  "summary": "Price data was 4.4 hours old when this review started (last update 11:15 UTC), so the price workflow was triggered by hand and refreshed at 15:41 UTC; that is the data used here. Crypto is rebounding on a quiet Saturday, but flows are mixed: Friday's spot BTC ETF outflow of $197M left December about -$800M month to date. Next week brings PPI (Tue), retail sales and PMIs (Wed) and triple witching (Fri) after last week's Fed hike to 4.00-4.25%.",
+  "market_view": {
+   "stocks": "Still bearish: further hikes are priced in, and PPI and retail sales next week will test that. Cash stays at 28% until the data improves.",
+   "crypto": "Neutral: a weekly close above $46.4k would end the losing streak, but ETF outflows and Extreme Fear argue against chasing before the $50k add line."
+  },
+  "findings": [
+   {
+    "headline": "BTC $47.5-48k Saturday: a close above $46,390 would end nine straight losing weeks",
+    "detail": "Only one other run this long since 2016 (2022). BTC is down 46% since early October; the Fear & Greed index reads 7.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://cryptoticker.io/en/bitcoin-nine-losing-weeks-weekly-close-47500/"
+    ]
+   },
+   {
+    "headline": "Spot BTC ETFs saw $197M of outflows on Friday Dec 11; December is about -$800M so far",
+    "detail": "FBTC -$121M and IBIT -$76M, after an inflow week of $571M. Our $50k add rule needs inflows, and this argues against it.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.kucoin.com/news/insight/BTC/6b1d41cdfe7b0a0007ed0d9e"
+    ]
+   },
+   {
+    "headline": "Ledger Taproot flaw and TD Cowen's 35% forecast cut weigh on sentiment",
+    "detail": "Ledger BTC app versions below 2.6.0 can expose Taproot keys (about 1,200 BTC exposed, about 1 BTC drained so far). TD Cowen cut its end-2027 BTC target to about $104k.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.kucoin.com/news/insight/BTC/6b1d41cdfe7b0a0007ed0d9e"
+    ]
+   },
+   {
+    "headline": "Next week: PPI Tue, retail sales and PMIs Wed, triple witching Fri",
+    "detail": "These are the first big data releases since the Fed's hike to 4.00-4.25%. Hot PPI or retail sales would firm up the case for a January hike.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+    ]
+   },
+   {
+    "headline": "Price feed was 4.4h stale at the start of the review; a manual workflow run refreshed it",
+    "detail": "The hourly cron is still throttled. The 15:41 UTC prices are used here, and stock trades would not have filled at new prices anyway because US markets are shut.",
+    "impact": "neutral",
+    "symbols": [],
+    "sources": [
+     "https://github.com/PerranporthAFCMens/Trading/actions/workflows/prices.yml"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: markets are closed and our holdings had no new news (JPM's routine dividend declaration only). Crypto: BTC at $48.1k is inside the R0012 range ($46k pause, $50k add with inflows), and Friday's ETF outflows don't meet the add condition.",
+  "id": "R0018",
+  "ts": "2026-12-12T15:42:58Z"
  }
 ]
