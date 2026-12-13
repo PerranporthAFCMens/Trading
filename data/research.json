@@ -1560,5 +1560,83 @@
   "decisions": "No trades. Stocks: markets are closed and our holdings have no new news. Crypto: BTC at $48.6k is inside the R0012 range ($46k pause, $50k add with ETF inflows) and the latest flows were negative.",
   "id": "R0020",
   "ts": "2026-12-13T07:42:49Z"
+ },
+ {
+  "title": "BTC holds $47.9k into weekly close; Fed hiked, tech earnings next",
+  "tldr": "BTC is $47.9k, above the $46.5k weekly open, so tonight's close should end the 9-week losing run; ETFs took $571M net last week but sold $238M on Thu-Fri. Stocks face Oracle and Micron earnings after the Fed's hike. Stocks -2.9% vs S&P -4.1%; crypto -2.2% vs BTC -8.5%. No trades.",
+  "stance": {
+   "stocks": "bearish",
+   "crypto": "neutral"
+  },
+  "summary": "Sunday afternoon, US markets shut. The Fed raised rates 25bp last week and hinted at more hikes in 2027; the S&P 500 is 9.6% off its October high. This week brings Oracle (Mon), retail sales (Wed) and Micron (Thu), which will test the AI trade we have avoided. Bitcoin ETFs ended a six-week outflow streak with $571M of net inflows, but the last two days were outflows, so the R0012 add condition (sustained inflows near $50k) is not met.",
+  "market_view": {
+   "stocks": "Defensive tilt stays: our holdings are steady and the risk this week sits in AI and chip earnings we don't own.",
+   "crypto": "BTC is likely to post its first green week in ten, but late-week ETF outflows keep us waiting for $50k with inflows before adding."
+  },
+  "findings": [
+   {
+    "headline": "Spot BTC ETFs took $571M last week, ending a six-week outflow streak",
+    "detail": "Mon-Wed brought $809M in; Thursday (-$41M) and Friday (-$197M) were outflows, led by FBTC and IBIT (SoSoValue, 13 Dec).",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://thecurrencyanalytics.com/bitcoin/bitcoin-etfs-snap-outflow-streak-571-million-314287"
+    ]
+   },
+   {
+    "headline": "BTC near $48k into Sunday's close, set to end a record-tying 9-week losing run",
+    "detail": "Repo price $47.9k vs a ~$46.5k weekly open; analysts note the 2022 streak's bottom came months later (13 Dec).",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://thelibraryestate.com/cryptocurrency-markets-global-crypto-morning-brief-bitcoin-holds-near-48000-ahead-of-sundays-weekly-close-and-a-test-of-its-nine-week-losing-streak-dec-13-2026/",
+     "https://247wallst.com/investing/cryptocurrency/2026/12/12/bitcoin-has-fallen-9-weeks-in-a-row-can-btc-avoid-a-record-10/"
+    ]
+   },
+   {
+    "headline": "Fed hiked 25bp and signalled more in 2027; S&P 500 9.6% below its October high",
+    "detail": "Reuters week-ahead (13 Dec): indexes extended a two-month slide; YTD gain cut to 3.2%.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://www.business-standard.com/markets/news/wall-st-week-ahead-investors-look-to-tech-earnings-after-bruising-week-126121300190_1.html"
+    ]
+   },
+   {
+    "headline": "Oracle (Mon) and Micron (Thu) earnings will test the AI trade this week",
+    "detail": "Also retail sales Wednesday, PPI and housing data, plus Nike, General Mills and Lennar results. We hold no AI or chip names.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://www.business-standard.com/markets/news/wall-st-week-ahead-investors-look-to-tech-earnings-after-bruising-week-126121300190_1.html"
+    ]
+   },
+   {
+    "headline": "No fresh news for BRK-B, JPM or JNJ this weekend",
+    "detail": "Searches returned only older stories; holdings moved under 0.5% on Friday.",
+    "impact": "neutral",
+    "symbols": [
+     "BRK-B",
+     "JPM",
+     "JNJ"
+    ],
+    "sources": [
+     "https://www.business-standard.com/markets/news/wall-st-week-ahead-investors-look-to-tech-earnings-after-bruising-week-126121300190_1.html"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: markets shut and nothing new on our holdings; we keep cash ahead of Oracle and Micron. Crypto: BTC at $47.9k is inside the R0012 range ($46k pause, $50k add with inflows) and the last two ETF days were outflows.",
+  "id": "R0021",
+  "ts": "2026-12-13T15:43:29Z"
  }
 ]
