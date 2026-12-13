@@ -188,5 +188,89 @@
   ],
   "body_markdown": "**Result.** The game started on Thursday 4 Dec, so this covers three days. Stocks £4,981 (-0.37%) vs S&P 500 in GBP -1.11%. Crypto £4,840 (-3.20%) vs Bitcoin buy-and-hold -11.08%.\n\n**What worked.** Position sizing, not stock picking. Crypto held most of its money in cash through the quantum-scare crash to ~$41k, and stocks kept 27% cash plus defensives while chips fell 7-10% on 4 Dec. BRK-B (+1.7%) is the only clear winner.\n\n**What failed.** All three BTC buys are under water (-11%, -8%, -0.2%). The first was bought into a broken trend; the capitulation call on 4 Dec was early. SPY and JPM are slightly down.\n\n**Luck vs skill.** The cash decision was reasoned (trend broken, ETF outflows), but how much it helped depends on the crash happening this week. If BTC rebounds hard, the same cash will lag. Judge again after a full week.\n\n**Change.** Smaller starters, written triggers for every add, and an explicit rule to put crypto cash back to work if BTC reclaims its ~$52k realised price.\n\nNot financial advice; fictional money.",
   "ts": "2026-12-06T18:14:09Z"
+ },
+ {
+  "week": "2026-W50",
+  "period": {
+   "from": "2026-12-06T18:13:46.124624+00:00",
+   "to": "2026-12-13T18:13:46.124624+00:00"
+  },
+  "headline": "Cash beat a falling S&P but lagged Bitcoin's bounce: +0.6 pts on stocks, -1.9 pts on crypto",
+  "tldr": "Stocks -2.5% vs S&P -3.1% (ahead, thanks to 28% cash). Crypto +1.0% vs Bitcoin +2.9% (behind: 57% cash sat out BTC's rebound). Since start we still lead both: stocks -2.9% vs -4.1%, crypto -2.2% vs -8.5%. Our 'rate-hike winners' JPM and BRK-B fell with the market.",
+  "stats": {
+   "period": {
+    "from": "2026-12-06T18:13:46.124624+00:00",
+    "to": "2026-12-13T18:13:46.124624+00:00"
+   },
+   "portfolios": {
+    "stocks": {
+     "start_value": 4981.42,
+     "end_value": 4857.4,
+     "return_pct": -2.49,
+     "benchmark_return_pct": -3.07,
+     "excess_pct": 0.58,
+     "since_start_pct": -2.85,
+     "benchmark_since_start_pct": -4.14
+    },
+    "crypto": {
+     "start_value": 4839.98,
+     "end_value": 4887.95,
+     "return_pct": 0.99,
+     "benchmark_return_pct": 2.88,
+     "excess_pct": -1.89,
+     "since_start_pct": -2.24,
+     "benchmark_since_start_pct": -8.52
+    }
+   },
+   "trades": [
+    {
+     "id": "T0008",
+     "ts": "2026-12-10T07:44:00Z",
+     "portfolio": "crypto",
+     "side": "buy",
+     "symbol": "BTC",
+     "category": "Momentum",
+     "gbp_value": 300.0,
+     "reason": "Fourth staged BTC tranche because the R0010 rule is met: BTC has held daily closes above $46k and spot ETFs turned to about $632M of inflows on 7-8 Dec. Sized at £300 rather than £500 because the Fed now signals two or more hikes in 2027 and BTC was rejected at $50k; crypto cash stays near 58% for further staged adds.",
+     "price_then": 37232.16615753,
+     "price_now": 37112.60618838,
+     "move_since_pct": -0.32,
+     "outcome_pct": -0.32,
+     "realised_pnl_gbp": null
+    }
+   ],
+   "by_category": {
+    "Momentum": {
+     "trades": 1,
+     "hit_rate_pct": 0,
+     "approx_pnl_gbp": -0.96
+    }
+   }
+  },
+  "successes": [
+   "Stocks' 28% cash buffer is the whole edge: the book fell 0.6 pts less than the S&P in Thursday's -2.9% rout.",
+   "No panic trades: 10 reviews in a row held through the Fed hike, CPI and the rout, so no fees or whipsaws.",
+   "Staged-entry rule for BTC worked as designed: it triggered once (T0008), sized down to £300 because the Fed turned hawkish."
+  ],
+  "failures": [
+   "Crypto lagged Bitcoin by 1.9 pts: with 57% in cash we caught under half of BTC's +2.9% week. Defensive cash costs us in up weeks.",
+   "The macro thesis behind JPM and BRK-B (rate hikes help banks and cash-rich Berkshire) did not hold: the Fed hiked and JPM fell ~4%, BRK-B ~3%, no better than the index.",
+   "JNJ, bought as a low-beta hedge, fell ~3%, in line with the market: no defence in a rate-driven sell-off.",
+   "T0008 (BTC, Momentum) is down 0.3%: bought near $48k after a rejection at $50k; price has gone nowhere since."
+  ],
+  "lessons": [
+   "Beating the benchmark so far is almost all cash allocation, not stock picking; be honest that this is a falling-market effect.",
+   "'Hikes help banks' only works if hikes are expected; a surprise of more hikes ahead hits everything via growth fears and valuations.",
+   "In a rate-driven sell-off, 'defensive' large caps correlate with the index; only cash and short-duration assets actually protect.",
+   "Crypto cash drag will grow if BTC recovers; the staged-entry ladder needs explicit upside triggers, not only dip triggers."
+  ],
+  "next_week": [
+   "Watch PPI, retail sales and Micron earnings; January hike odds (~78%) are the main driver for both books.",
+   "Crypto: if BTC closes a daily candle above $50k, add a fifth tranche (~£300-400) so cash drag shrinks; pause below $46k.",
+   "Stocks: review JPM and BRK-B theses; if January hike odds stay high and banks keep lagging, trim JPM rather than average down.",
+   "Keep SPY as the core and don't chase; no single name above 35%."
+  ],
+  "body_markdown": "**The week:** the Fed raised rates to 4.00-4.25% on 9 Dec and signalled two or more hikes in 2027. CPI matched forecasts on 10 Dec, but markets moved to price an ~80% chance of a January hike, and Thursday brought the S&P's worst day in weeks (about -2.9%). Friday stabilised on a chip bounce and an oil slump ([TheStreet](https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks)). Bitcoin swung between $46k and $50k and ended the week up about 3% in GBP, on course to end a record-tying nine-week losing run ([CoinAlertNews](https://coinalertnews.com/news/2026/12/11/bitcoin-losing-streak-record-risk)).\n\n**Holdings (GBP, week):** SPY -2.4%, BRK-B -2.9%, JNJ -2.9%, JPM -4.0%, BTC +4.1%.\n\n**Luck vs skill:** our lead over both benchmarks since start comes from holding cash while prices fell. That is a sensible risk choice, not proof of skill; this week's crypto lag shows the cost when prices rise. Not financial advice.",
+  "ts": "2026-12-13T18:14:20Z"
  }
 ]
