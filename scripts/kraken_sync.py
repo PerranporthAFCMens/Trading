@@ -164,7 +164,7 @@ class Tally:
     """Average-cost pools per asset plus money in and out, built by replaying ledger entries in time order."""
 
     POOL = ("qty", "cost_gbp", "realised_gbp", "fees_gbp", "rewards_qty", "bought_gbp", "sold_gbp")
-    FLOWS = ("deposits_gbp", "withdrawals_gbp", "crypto_in_gbp", "crypto_out_gbp", "fees_gbp", "rewards_gbp")
+    FLOWS = ("deposits_gbp", "withdrawals_gbp", "crypto_in_gbp", "crypto_out_gbp", "fees_gbp", "rewards_gbp", "margin_pnl_gbp")
 
     def __init__(self, st=None):
         st = st or {}
@@ -290,12 +290,23 @@ class Tally:
                     else:
                         F["crypto_out_gbp"] += g
                         self.remove(a, -net, None)
-            elif t in ("staking", "earn", "dividend", "reward", "airdrop") and x["amt"] > 0 and a not in FIAT and x.get("subtype", "") not in ("allocation", "deallocation", "migration", "spottostaking", "stakingfromspot", "spotfromstaking", "stakingtospot"):
+            elif t == "margin":
+                # a margin position's profit or loss, settled in this asset (2023-24 history)
+                g = self.gbp(pricer, a, abs(x["amt"]), d) or 0
+                F["margin_pnl_gbp"] += g if x["amt"] > 0 else -g
+                if a not in FIAT and x["amt"]:
+                    if x["amt"] > 0:
+                        self.add(a, x["amt"], g)  # a profit paid in coins: those coins cost their market value
+                    else:
+                        self.remove(a, -x["amt"], g)  # paying a loss in coins also disposes of them at market value
+                if a not in FIAT and x["fee"]:
+                    self.remove(a, x["fee"], None)
+            elif x["amt"] > 0 and a not in FIAT and (x.get("subtype") == "reward" or t in ("staking", "dividend", "airdrop", "reward")) and x.get("subtype", "") not in ("allocation", "deallocation", "autoallocation", "migration", "spottostaking", "stakingfromspot", "spotfromstaking", "stakingtospot"):
                 g = self.gbp(pricer, a, net, d) or 0
                 F["rewards_gbp"] += g
                 P[a]["rewards_qty"] += net
                 self.add(a, net, g)
-            elif t in ("transfer", "staking", "earn", "margin", "rollover", "settled", "adjustment", "credit", "sale", "conversion", "nfttrade", "custodytransfer", "invite bonus"):
+            elif t in ("transfer", "staking", "earn", "rollover", "settled", "adjustment", "credit", "sale", "conversion", "nfttrade", "custodytransfer", "invite bonus"):
                 if a not in FIAT:
                     moved[a] += net
             else:
@@ -325,13 +336,14 @@ class Tally:
                 "first": datetime.fromtimestamp(self.first, timezone.utc).strftime("%Y-%m-%d") if self.first else None,
                 "cash": {c: round(bal.get(c, 0.0), 2) for c in FIAT if abs(bal.get(c, 0.0)) >= 0.005},
                 "assets": assets, "closed_realised_gbp": closed,
-                "realised_gbp": round(sum(p["realised_gbp"] for p in self.pool.values()), 2),
+                "realised_gbp": round(sum(p["realised_gbp"] for p in self.pool.values()) + self.flows["margin_pnl_gbp"], 2),
+                "spot_realised_gbp": round(sum(p["realised_gbp"] for p in self.pool.values()), 2),
                 **{k: round(v, 2) for k, v in self.flows.items()},
                 "net_deposited_gbp": round(self.flows["deposits_gbp"] - self.flows["withdrawals_gbp"], 2), "warnings": warn}
 
 
 STATE = "kraken_state.json"
-VERSION = 2  # bump to rebuild the tally from a fresh export after changing the rules
+VERSION = 3  # bump to rebuild the tally from a fresh export after changing the rules
 
 
 def longer_history(pricer, assets):
