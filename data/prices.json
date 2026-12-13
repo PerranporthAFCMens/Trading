@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-13T12:58:55Z",
+ "updated": "2026-12-13T13:17:38Z",
  "fx": {
-  "GBPUSD": 1.28888,
-  "EURGBP": 0.83611
+  "GBPUSD": 1.28868,
+  "EURGBP": 0.83612
  },
  "stocks": {
   "AAPL": {
    "price": 338.65,
    "currency": "USD",
-   "price_gbp": 262.747502,
+   "price_gbp": 262.788279,
    "prev_close": 341.42999267578125,
    "change_pct": -0.814,
    "market_time": "2026-12-11T21:00:01Z",
@@ -17,7 +17,7 @@
   "MSFT": {
    "price": 439.91,
    "currency": "USD",
-   "price_gbp": 341.311837,
+   "price_gbp": 341.364807,
    "prev_close": 441.6000061035156,
    "change_pct": -0.383,
    "market_time": "2026-12-11T21:00:01Z",
@@ -26,7 +26,7 @@
   "NVDA": {
    "price": 127.53,
    "currency": "USD",
-   "price_gbp": 98.946372,
+   "price_gbp": 98.961728,
    "prev_close": 125.56999969482422,
    "change_pct": 1.561,
    "market_time": "2026-12-11T21:00:00Z",
@@ -35,7 +35,7 @@
   "AMZN": {
    "price": 252.39,
    "currency": "USD",
-   "price_gbp": 195.821178,
+   "price_gbp": 195.851569,
    "prev_close": 249.88999938964844,
    "change_pct": 1.0,
    "market_time": "2026-12-11T21:00:01Z",
@@ -44,7 +44,7 @@
   "GOOGL": {
    "price": 268.85,
    "currency": "USD",
-   "price_gbp": 208.591956,
+   "price_gbp": 208.624329,
    "prev_close": 271.9800109863281,
    "change_pct": -1.151,
    "market_time": "2026-12-11T21:00:00Z",
@@ -53,7 +53,7 @@
   "META": {
    "price": 687.34,
    "currency": "USD",
-   "price_gbp": 533.284712,
+   "price_gbp": 533.367477,
    "prev_close": 649.3400268554688,
    "change_pct": 5.852,
    "market_time": "2026-12-11T21:00:01Z",
@@ -62,7 +62,7 @@
   "TSLA": {
    "price": 349.17,
    "currency": "USD",
-   "price_gbp": 270.909627,
+   "price_gbp": 270.951671,
    "prev_close": 347.8699951171875,
    "change_pct": 0.374,
    "market_time": "2026-12-11T21:00:01Z",
@@ -71,7 +71,7 @@
   "AVGO": {
    "price": 350.8,
    "currency": "USD",
-   "price_gbp": 272.174291,
+   "price_gbp": 272.216532,
    "prev_close": 322.6600036621094,
    "change_pct": 8.721,
    "market_time": "2026-12-11T21:00:01Z",
@@ -80,7 +80,7 @@
   "AMD": {
    "price": 420.28,
    "currency": "USD",
-   "price_gbp": 326.081559,
+   "price_gbp": 326.132166,
    "prev_close": 407.45001220703125,
    "change_pct": 3.149,
    "market_time": "2026-12-11T21:00:01Z",
@@ -89,7 +89,7 @@
   "TSM": {
    "price": 330.97,
    "currency": "USD",
-   "price_gbp": 256.78884,
+   "price_gbp": 256.828693,
    "prev_close": 324.260009765625,
    "change_pct": 2.069,
    "market_time": "2026-12-11T21:00:02Z",
@@ -98,7 +98,7 @@
   "ASML": {
    "price": 1313.11,
    "currency": "USD",
-   "price_gbp": 1018.799268,
+   "price_gbp": 1018.957383,
    "prev_close": 1247.010009765625,
    "change_pct": 5.301,
    "market_time": "2026-12-11T21:00:01Z",
@@ -107,7 +107,7 @@
   "ARM": {
    "price": 156.95,
    "currency": "USD",
-   "price_gbp": 121.772392,
+   "price_gbp": 121.79129,
    "prev_close": 152.1199951171875,
    "change_pct": 3.175,
    "market_time": "2026-12-11T21:00:00Z",
@@ -116,7 +116,7 @@
   "INTC": {
    "price": 54.65,
    "currency": "USD",
-   "price_gbp": 42.401154,
+   "price_gbp": 42.407735,
    "prev_close": 53.279998779296875,
    "change_pct": 2.571,
    "market_time": "2026-12-11T21:00:02Z",
@@ -125,7 +125,7 @@
   "QCOM": {
    "price": 155.65,
    "currency": "USD",
-   "price_gbp": 120.763764,
+   "price_gbp": 120.782506,
    "prev_close": 151.9600067138672,
    "change_pct": 2.428,
    "market_time": "2026-12-11T21:00:00Z",
@@ -134,7 +134,7 @@
   "ORCL": {
    "price": 97.18,
    "currency": "USD",
-   "price_gbp": 75.398796,
+   "price_gbp": 75.410498,
    "prev_close": 96.76000213623047,
    "change_pct": 0.434,
    "market_time": "2026-12-11T21:03:34Z",
@@ -143,7 +143,7 @@
   "CRM": {
    "price": 164.55,
    "currency": "USD",
-   "price_gbp": 127.668984,
+   "price_gbp": 127.688798,
    "prev_close": 169.4199981689453,
    "change_pct": -2.875,
    "market_time": "2026-12-11T21:00:03Z",
@@ -152,7 +152,7 @@
   "ADBE": {
    "price": 207.89,
    "currency": "USD",
-   "price_gbp": 161.295078,
+   "price_gbp": 161.320111,
    "prev_close": 204.02000427246094,
    "change_pct": 1.897,
    "market_time": "2026-12-11T21:00:01Z",
@@ -161,7 +161,7 @@
   "PLTR": {
    "price": 179.83,
    "currency": "USD",
-   "price_gbp": 139.524238,
+   "price_gbp": 139.545892,
    "prev_close": 180.8699951171875,
    "change_pct": -0.575,
    "market_time": "2026-12-11T21:00:01Z",
@@ -170,7 +170,7 @@
   "NFLX": {
    "price": 61.89,
    "currency": "USD",
-   "price_gbp": 48.018435,
+   "price_gbp": 48.025887,
    "prev_close": 59.9900016784668,
    "change_pct": 3.167,
    "market_time": "2026-12-11T21:00:00Z",
@@ -179,7 +179,7 @@
   "UBER": {
    "price": 60.37,
    "currency": "USD",
-   "price_gbp": 46.839116,
+   "price_gbp": 46.846385,
    "prev_close": 60.54999923706055,
    "change_pct": -0.297,
    "market_time": "2026-12-11T21:00:03Z",
@@ -188,7 +188,7 @@
   "SHOP": {
    "price": 161.28,
    "currency": "USD",
-   "price_gbp": 125.131897,
+   "price_gbp": 125.151318,
    "prev_close": 146.1999969482422,
    "change_pct": 10.315,
    "market_time": "2026-12-11T21:00:00Z",
@@ -197,7 +197,7 @@
   "COIN": {
    "price": 97.53,
    "currency": "USD",
-   "price_gbp": 75.670349,
+   "price_gbp": 75.682093,
    "prev_close": 100.58999633789062,
    "change_pct": -3.042,
    "market_time": "2026-12-11T21:00:01Z",
@@ -206,7 +206,7 @@
   "HOOD": {
    "price": 67.13,
    "currency": "USD",
-   "price_gbp": 52.08398,
+   "price_gbp": 52.092063,
    "prev_close": 69.19999694824219,
    "change_pct": -2.991,
    "market_time": "2026-12-11T21:00:01Z",
@@ -215,7 +215,7 @@
   "MSTR": {
    "price": 60.16,
    "currency": "USD",
-   "price_gbp": 46.676184,
+   "price_gbp": 46.683428,
    "prev_close": 64.33000183105469,
    "change_pct": -6.482,
    "market_time": "2026-12-11T21:00:02Z",
@@ -224,7 +224,7 @@
   "JPM": {
    "price": 302.9,
    "currency": "USD",
-   "price_gbp": 235.010241,
+   "price_gbp": 235.046714,
    "prev_close": 303.17999267578125,
    "change_pct": -0.092,
    "market_time": "2026-12-11T21:00:02Z",
@@ -233,7 +233,7 @@
   "BAC": {
    "price": 45.33,
    "currency": "USD",
-   "price_gbp": 35.17007,
+   "price_gbp": 35.175528,
    "prev_close": 45.31999969482422,
    "change_pct": 0.022,
    "market_time": "2026-12-11T21:00:03Z",
@@ -242,7 +242,7 @@
   "GS": {
    "price": 792.53,
    "currency": "USD",
-   "price_gbp": 614.898206,
+   "price_gbp": 614.993637,
    "prev_close": 790.6400146484375,
    "change_pct": 0.239,
    "market_time": "2026-12-11T21:00:03Z",
@@ -251,7 +251,7 @@
   "V": {
    "price": 429.4,
    "currency": "USD",
-   "price_gbp": 333.15747,
+   "price_gbp": 333.209175,
    "prev_close": 430.510009765625,
    "change_pct": -0.258,
    "market_time": "2026-12-11T21:00:03Z",
@@ -260,7 +260,7 @@
   "MA": {
    "price": 661.33,
    "currency": "USD",
-   "price_gbp": 513.104401,
+   "price_gbp": 513.184033,
    "prev_close": 663.3400268554688,
    "change_pct": -0.303,
    "market_time": "2026-12-11T21:00:02Z",
@@ -269,7 +269,7 @@
   "BRK-B": {
    "price": 560.72,
    "currency": "USD",
-   "price_gbp": 435.04438,
+   "price_gbp": 435.111897,
    "prev_close": 563.5499877929688,
    "change_pct": -0.502,
    "market_time": "2026-12-11T21:00:02Z",
@@ -278,7 +278,7 @@
   "LLY": {
    "price": 1374.86,
    "currency": "USD",
-   "price_gbp": 1066.709081,
+   "price_gbp": 1066.874631,
    "prev_close": 1369.97998046875,
    "change_pct": 0.356,
    "market_time": "2026-12-11T21:02:00Z",
@@ -287,7 +287,7 @@
   "UNH": {
    "price": 341.69,
    "currency": "USD",
-   "price_gbp": 265.106139,
+   "price_gbp": 265.147282,
    "prev_close": 346.0199890136719,
    "change_pct": -1.251,
    "market_time": "2026-12-11T21:00:03Z",
@@ -296,7 +296,7 @@
   "JNJ": {
    "price": 258.48,
    "currency": "USD",
-   "price_gbp": 200.546211,
+   "price_gbp": 200.577335,
    "prev_close": 257.19000244140625,
    "change_pct": 0.502,
    "market_time": "2026-12-11T21:00:02Z",
@@ -305,7 +305,7 @@
   "ABBV": {
    "price": 290.78,
    "currency": "USD",
-   "price_gbp": 225.606728,
+   "price_gbp": 225.641742,
    "prev_close": 293.0400085449219,
    "change_pct": -0.771,
    "market_time": "2026-12-11T21:02:23Z",
@@ -314,7 +314,7 @@
   "MRK": {
    "price": 139.17,
    "currency": "USD",
-   "price_gbp": 107.977469,
+   "price_gbp": 107.994227,
    "prev_close": 139.47999572753906,
    "change_pct": -0.222,
    "market_time": "2026-12-11T21:02:04Z",
@@ -323,7 +323,7 @@
   "PFE": {
    "price": 27.82,
    "currency": "USD",
-   "price_gbp": 21.584632,
+   "price_gbp": 21.587982,
    "prev_close": 28.049999237060547,
    "change_pct": -0.82,
    "market_time": "2026-12-11T21:01:23Z",
@@ -332,7 +332,7 @@
   "PG": {
    "price": 173.06,
    "currency": "USD",
-   "price_gbp": 134.271616,
+   "price_gbp": 134.292454,
    "prev_close": 173.72999572753906,
    "change_pct": -0.386,
    "market_time": "2026-12-11T21:02:08Z",
@@ -341,7 +341,7 @@
   "KO": {
    "price": 94.18,
    "currency": "USD",
-   "price_gbp": 73.071194,
+   "price_gbp": 73.082534,
    "prev_close": 95.18000030517578,
    "change_pct": -1.051,
    "market_time": "2026-12-11T21:00:03Z",
@@ -350,7 +350,7 @@
   "PEP": {
    "price": 133.97,
    "currency": "USD",
-   "price_gbp": 103.942958,
+   "price_gbp": 103.95909,
    "prev_close": 134.1699981689453,
    "change_pct": -0.149,
    "market_time": "2026-12-11T21:00:00Z",
@@ -359,7 +359,7 @@
   "COST": {
    "price": 1048.88,
    "currency": "USD",
-   "price_gbp": 813.791819,
+   "price_gbp": 813.918118,
    "prev_close": 1066.3199462890625,
    "change_pct": -1.636,
    "market_time": "2026-12-11T21:00:01Z",
@@ -368,7 +368,7 @@
   "WMT": {
    "price": 124.17,
    "currency": "USD",
-   "price_gbp": 96.339458,
+   "price_gbp": 96.354409,
    "prev_close": 124.62000274658203,
    "change_pct": -0.361,
    "market_time": "2026-12-11T21:00:00Z",
@@ -377,7 +377,7 @@
   "MCD": {
    "price": 283.78,
    "currency": "USD",
-   "price_gbp": 220.175656,
+   "price_gbp": 220.209827,
    "prev_close": 283.32000732421875,
    "change_pct": 0.162,
    "market_time": "2026-12-11T21:00:02Z",
@@ -386,7 +386,7 @@
   "NKE": {
    "price": 34.16,
    "currency": "USD",
-   "price_gbp": 26.503631,
+   "price_gbp": 26.507744,
    "prev_close": 34.09000015258789,
    "change_pct": 0.205,
    "market_time": "2026-12-11T21:00:02Z",
@@ -395,7 +395,7 @@
   "HD": {
    "price": 346.02,
    "currency": "USD",
-   "price_gbp": 268.465645,
+   "price_gbp": 268.50731,
    "prev_close": 345.1499938964844,
    "change_pct": 0.252,
    "market_time": "2026-12-11T21:00:03Z",
@@ -404,7 +404,7 @@
   "DIS": {
    "price": 131.7,
    "currency": "USD",
-   "price_gbp": 102.181739,
+   "price_gbp": 102.197598,
    "prev_close": 132.41000366210938,
    "change_pct": -0.536,
    "market_time": "2026-12-11T21:02:45Z",
@@ -413,7 +413,7 @@
   "XOM": {
    "price": 152.54,
    "currency": "USD",
-   "price_gbp": 118.350816,
+   "price_gbp": 118.369184,
    "prev_close": 161.00999450683594,
    "change_pct": -5.261,
    "market_time": "2026-12-11T21:02:57Z",
@@ -422,7 +422,7 @@
   "CVX": {
    "price": 198.47,
    "currency": "USD",
-   "price_gbp": 153.986407,
+   "price_gbp": 154.010305,
    "prev_close": 210.0800018310547,
    "change_pct": -5.526,
    "market_time": "2026-12-11T21:02:53Z",
@@ -431,7 +431,7 @@
   "NEE": {
    "price": 80.04,
    "currency": "USD",
-   "price_gbp": 62.100428,
+   "price_gbp": 62.110066,
    "prev_close": 82.43000030517578,
    "change_pct": -2.899,
    "market_time": "2026-12-11T21:00:03Z",
@@ -440,7 +440,7 @@
   "CEG": {
    "price": 225.93,
    "currency": "USD",
-   "price_gbp": 175.291726,
+   "price_gbp": 175.318931,
    "prev_close": 233.16000366210938,
    "change_pct": -3.101,
    "market_time": "2026-12-11T21:00:01Z",
@@ -449,7 +449,7 @@
   "CAT": {
    "price": 530.0,
    "currency": "USD",
-   "price_gbp": 411.209732,
+   "price_gbp": 411.273551,
    "prev_close": 530.2000122070312,
    "change_pct": -0.038,
    "market_time": "2026-12-11T21:00:03Z",
@@ -458,7 +458,7 @@
   "GE": {
    "price": 346.19,
    "currency": "USD",
-   "price_gbp": 268.597542,
+   "price_gbp": 268.639228,
    "prev_close": 335.0,
    "change_pct": 3.34,
    "market_time": "2026-12-11T21:00:03Z",
@@ -467,7 +467,7 @@
   "BA": {
    "price": 159.87,
    "currency": "USD",
-   "price_gbp": 124.037924,
+   "price_gbp": 124.057175,
    "prev_close": 158.0399932861328,
    "change_pct": 1.158,
    "market_time": "2026-12-11T21:00:02Z",
@@ -476,7 +476,7 @@
   "LMT": {
    "price": 610.34,
    "currency": "USD",
-   "price_gbp": 473.542921,
+   "price_gbp": 473.616414,
    "prev_close": 618.3499755859375,
    "change_pct": -1.295,
    "market_time": "2026-12-11T21:00:02Z",
@@ -485,7 +485,7 @@
   "RTX": {
    "price": 206.04,
    "currency": "USD",
-   "price_gbp": 159.859723,
+   "price_gbp": 159.884533,
    "prev_close": 204.72000122070312,
    "change_pct": 0.645,
    "market_time": "2026-12-11T21:00:02Z",
@@ -494,7 +494,7 @@
   "SPY": {
    "price": 705.29,
    "currency": "USD",
-   "price_gbp": 547.211532,
+   "price_gbp": 547.296458,
    "prev_close": 703.5,
    "change_pct": 0.254,
    "market_time": "2026-12-11T21:00:00Z",
@@ -503,7 +503,7 @@
   "QQQ": {
    "price": 640.57,
    "currency": "USD",
-   "price_gbp": 496.997393,
+   "price_gbp": 497.074526,
    "prev_close": 632.5999755859375,
    "change_pct": 1.26,
    "market_time": "2026-12-11T21:00:00Z",
@@ -512,7 +512,7 @@
   "IWM": {
    "price": 263.25,
    "currency": "USD",
-   "price_gbp": 204.247098,
+   "price_gbp": 204.278797,
    "prev_close": 264.1300048828125,
    "change_pct": -0.333,
    "market_time": "2026-12-11T21:00:00Z",
@@ -521,7 +521,7 @@
   "GLD": {
    "price": 340.79,
    "currency": "USD",
-   "price_gbp": 264.407858,
+   "price_gbp": 264.448893,
    "prev_close": 338.1400146484375,
    "change_pct": 0.784,
    "market_time": "2026-12-11T21:00:00Z",
@@ -530,7 +530,7 @@
   "TLT": {
    "price": 81.78,
    "currency": "USD",
-   "price_gbp": 63.450438,
+   "price_gbp": 63.460285,
    "prev_close": 81.55000305175781,
    "change_pct": 0.282,
    "market_time": "2026-12-11T21:00:00Z",
@@ -539,7 +539,7 @@
   "XLE": {
    "price": 58.82,
    "currency": "USD",
-   "price_gbp": 45.636522,
+   "price_gbp": 45.643604,
    "prev_close": 61.790000915527344,
    "change_pct": -4.807,
    "market_time": "2026-12-11T21:00:00Z",
@@ -548,7 +548,7 @@
   "PANW": {
    "price": 439.82,
    "currency": "USD",
-   "price_gbp": 341.242009,
+   "price_gbp": 341.294968,
    "prev_close": 439.1199951171875,
    "change_pct": 0.159,
    "market_time": "2026-12-11T21:00:01Z",
@@ -557,7 +557,7 @@
   "CRWD": {
    "price": 231.4,
    "currency": "USD",
-   "price_gbp": 179.535721,
+   "price_gbp": 179.563584,
    "prev_close": 234.57000732421875,
    "change_pct": -1.351,
    "market_time": "2026-12-11T21:00:01Z",
@@ -566,7 +566,7 @@
   "ZS": {
    "price": 257.98,
    "currency": "USD",
-   "price_gbp": 200.158277,
+   "price_gbp": 200.189341,
    "prev_close": 262.3299865722656,
    "change_pct": -1.658,
    "market_time": "2026-12-11T21:00:01Z",
@@ -575,7 +575,7 @@
   "NET": {
    "price": 309.43,
    "currency": "USD",
-   "price_gbp": 240.076656,
+   "price_gbp": 240.113915,
    "prev_close": 330.8699951171875,
    "change_pct": -6.48,
    "market_time": "2026-12-11T21:02:11Z",
@@ -584,7 +584,7 @@
   "IBM": {
    "price": 275.3,
    "currency": "USD",
-   "price_gbp": 213.596301,
+   "price_gbp": 213.62945,
    "prev_close": 278.3800048828125,
    "change_pct": -1.106,
    "market_time": "2026-12-11T21:00:03Z",
@@ -593,7 +593,7 @@
   "IONQ": {
    "price": 29.0,
    "currency": "USD",
-   "price_gbp": 22.500155,
+   "price_gbp": 22.503647,
    "prev_close": 30.020000457763672,
    "change_pct": -3.398,
    "market_time": "2026-12-11T21:00:03Z",
@@ -602,192 +602,192 @@
  },
  "crypto": {
   "BTC": {
-   "price": 47728.9,
+   "price": 47731.0,
    "currency": "USD",
-   "price_gbp": 37031.29849171,
+   "price_gbp": 37038.67523357,
    "prev_close": 47602.7,
-   "change_pct": 0.265,
-   "market_time": "2026-12-13T12:59:00Z",
+   "change_pct": 0.27,
+   "market_time": "2026-12-13T13:17:43Z",
    "source": "kraken"
   },
   "ETH": {
-   "price": 1472.1,
+   "price": 1472.31,
    "currency": "USD",
-   "price_gbp": 1142.15442865,
+   "price_gbp": 1142.49464568,
    "prev_close": 1457.51,
-   "change_pct": 1.001,
-   "market_time": "2026-12-13T12:59:01Z",
+   "change_pct": 1.015,
+   "market_time": "2026-12-13T13:17:43Z",
    "source": "kraken"
   },
   "SOL": {
-   "price": 57.51,
+   "price": 57.38,
    "currency": "USD",
-   "price_gbp": 44.62013531,
+   "price_gbp": 44.52618183,
    "prev_close": 57.09,
-   "change_pct": 0.736,
-   "market_time": "2026-12-13T12:59:01Z",
+   "change_pct": 0.508,
+   "market_time": "2026-12-13T13:17:44Z",
    "source": "kraken"
   },
   "XRP": {
-   "price": 0.78249,
+   "price": 0.78216,
    "currency": "USD",
-   "price_gbp": 0.6071085,
+   "price_gbp": 0.60694664,
    "prev_close": 0.77718,
-   "change_pct": 0.683,
-   "market_time": "2026-12-13T12:59:02Z",
+   "change_pct": 0.641,
+   "market_time": "2026-12-13T13:17:44Z",
    "source": "kraken"
   },
   "ADA": {
-   "price": 0.123442,
+   "price": 0.123484,
    "currency": "USD",
-   "price_gbp": 0.09577463,
+   "price_gbp": 0.09582208,
    "prev_close": 0.123445,
-   "change_pct": -0.002,
-   "market_time": "2026-12-13T12:59:02Z",
+   "change_pct": 0.032,
+   "market_time": "2026-12-13T13:17:44Z",
    "source": "kraken"
   },
   "DOGE": {
-   "price": 0.0479046,
+   "price": 0.0478169,
    "currency": "USD",
-   "price_gbp": 0.03716762,
+   "price_gbp": 0.03710533,
    "prev_close": 0.0475589,
-   "change_pct": 0.727,
-   "market_time": "2026-12-13T12:59:02Z",
+   "change_pct": 0.542,
+   "market_time": "2026-12-13T13:17:45Z",
    "source": "kraken"
   },
   "LINK": {
-   "price": 7.20073,
+   "price": 7.20097,
    "currency": "USD",
-   "price_gbp": 5.58681181,
+   "price_gbp": 5.5878651,
    "prev_close": 7.12676,
-   "change_pct": 1.038,
-   "market_time": "2026-12-13T12:59:03Z",
+   "change_pct": 1.041,
+   "market_time": "2026-12-13T13:17:45Z",
    "source": "kraken"
   },
   "AVAX": {
-   "price": 5.796,
+   "price": 5.795,
    "currency": "USD",
-   "price_gbp": 4.49692757,
+   "price_gbp": 4.49684949,
    "prev_close": 5.717,
-   "change_pct": 1.382,
-   "market_time": "2026-12-13T12:59:03Z",
+   "change_pct": 1.364,
+   "market_time": "2026-12-13T13:17:46Z",
    "source": "kraken"
   },
   "DOT": {
-   "price": 0.5511,
+   "price": 0.5494,
    "currency": "USD",
-   "price_gbp": 0.42758054,
+   "price_gbp": 0.42632772,
    "prev_close": 0.5381,
-   "change_pct": 2.416,
-   "market_time": "2026-12-13T12:59:04Z",
+   "change_pct": 2.1,
+   "market_time": "2026-12-13T13:17:46Z",
    "source": "kraken"
   },
   "LTC": {
-   "price": 40.24,
+   "price": 39.86,
    "currency": "USD",
-   "price_gbp": 31.22090497,
+   "price_gbp": 30.930875,
    "prev_close": 39.84,
-   "change_pct": 1.004,
-   "market_time": "2026-12-13T12:59:04Z",
+   "change_pct": 0.05,
+   "market_time": "2026-12-13T13:17:47Z",
    "source": "kraken"
   },
   "BCH": {
-   "price": 184.82,
+   "price": 184.64,
    "currency": "USD",
-   "price_gbp": 143.39581652,
+   "price_gbp": 143.27839339,
    "prev_close": 185.8,
-   "change_pct": -0.527,
-   "market_time": "2026-12-13T12:59:05Z",
+   "change_pct": -0.624,
+   "market_time": "2026-12-13T13:17:47Z",
    "source": "kraken"
   },
   "XLM": {
-   "price": 0.12456,
+   "price": 0.124618,
    "currency": "USD",
-   "price_gbp": 0.09664205,
+   "price_gbp": 0.09670205,
    "prev_close": 0.122913,
-   "change_pct": 1.34,
-   "market_time": "2026-12-13T12:59:05Z",
+   "change_pct": 1.387,
+   "market_time": "2026-12-13T13:17:48Z",
    "source": "kraken"
   },
   "TRX": {
-   "price": 0.275156,
+   "price": 0.275102,
    "currency": "USD",
-   "price_gbp": 0.21348458,
+   "price_gbp": 0.2134758,
    "prev_close": 0.272743,
-   "change_pct": 0.885,
-   "market_time": "2026-12-13T12:59:06Z",
+   "change_pct": 0.865,
+   "market_time": "2026-12-13T13:17:48Z",
    "source": "kraken"
   },
   "UNI": {
-   "price": 3.9222,
+   "price": 3.9173,
    "currency": "USD",
-   "price_gbp": 3.04310719,
+   "price_gbp": 3.03977714,
    "prev_close": 3.7865,
-   "change_pct": 3.584,
-   "market_time": "2026-12-13T12:59:06Z",
+   "change_pct": 3.454,
+   "market_time": "2026-12-13T13:17:49Z",
    "source": "kraken"
   },
   "AAVE": {
-   "price": 89.98,
+   "price": 89.88,
    "currency": "USD",
-   "price_gbp": 69.81255043,
+   "price_gbp": 69.74578639,
    "prev_close": 89.12,
-   "change_pct": 0.965,
-   "market_time": "2026-12-13T12:59:07Z",
+   "change_pct": 0.853,
+   "market_time": "2026-12-13T13:17:49Z",
    "source": "kraken"
   },
   "ATOM": {
-   "price": 0.9811,
+   "price": 0.9782,
    "currency": "USD",
-   "price_gbp": 0.76120353,
+   "price_gbp": 0.7590713,
    "prev_close": 0.9982,
-   "change_pct": -1.713,
-   "market_time": "2026-12-13T12:59:07Z",
+   "change_pct": -2.004,
+   "market_time": "2026-12-13T13:17:50Z",
    "source": "kraken"
   },
   "NEAR": {
-   "price": 2.5071,
+   "price": 2.5086,
    "currency": "USD",
-   "price_gbp": 1.94517721,
+   "price_gbp": 1.94664308,
    "prev_close": 2.4732,
-   "change_pct": 1.371,
-   "market_time": "2026-12-13T12:59:08Z",
+   "change_pct": 1.431,
+   "market_time": "2026-12-13T13:17:50Z",
    "source": "kraken"
   },
   "SUI": {
-   "price": 0.5815,
+   "price": 0.5805,
    "currency": "USD",
-   "price_gbp": 0.4511669,
+   "price_gbp": 0.45046094,
    "prev_close": 0.5784,
-   "change_pct": 0.536,
-   "market_time": "2026-12-13T12:59:08Z",
+   "change_pct": 0.363,
+   "market_time": "2026-12-13T13:17:51Z",
    "source": "kraken"
   },
   "ARB": {
-   "price": 0.0999,
+   "price": 0.1,
    "currency": "USD",
-   "price_gbp": 0.07750916,
+   "price_gbp": 0.07759878,
    "prev_close": 0.0974,
-   "change_pct": 2.567,
-   "market_time": "2026-12-13T12:59:08Z",
+   "change_pct": 2.669,
+   "market_time": "2026-12-13T13:17:51Z",
    "source": "kraken"
   },
   "OP": {
-   "price": 0.06178,
+   "price": 0.06163,
    "currency": "USD",
-   "price_gbp": 0.04793309,
+   "price_gbp": 0.04782413,
    "prev_close": 0.06096,
-   "change_pct": 1.345,
-   "market_time": "2026-12-13T12:59:09Z",
+   "change_pct": 1.099,
+   "market_time": "2026-12-13T13:17:52Z",
    "source": "kraken"
   },
   "USDC": {
-   "price": 0.9999,
+   "price": 0.9998,
    "currency": "USD",
-   "price_gbp": 0.77578983,
+   "price_gbp": 0.77583263,
    "prev_close": 0.9998,
-   "change_pct": 0.01,
-   "market_time": "2026-12-13T12:59:09Z",
+   "change_pct": 0.0,
+   "market_time": "2026-12-13T13:17:52Z",
    "source": "kraken"
   }
  },
@@ -795,7 +795,7 @@
   "^GSPC": {
    "price": 7066.17,
    "currency": "USD",
-   "price_gbp": 5482.411086,
+   "price_gbp": 5483.261942,
    "prev_close": 7046.56982421875,
    "change_pct": 0.278,
    "market_time": "2026-12-11T21:39:52Z",
@@ -806,7 +806,7 @@
   "FVRR": {
    "price": 7.32,
    "currency": "USD",
-   "price_gbp": 5.67935,
+   "price_gbp": 5.680231,
    "prev_close": 7.150000095367432,
    "change_pct": 2.378,
    "market_time": "2026-12-11T21:00:03Z",
@@ -824,28 +824,28 @@
   "2B7F.DE": {
    "price": 10.988,
    "currency": "EUR",
-   "price_gbp": 9.187177,
+   "price_gbp": 9.187287,
    "prev_close": 11.076000213623047,
    "change_pct": -0.795,
    "market_time": "2026-12-11T16:36:08Z",
    "source": "yahoo"
   },
   "QNT": {
-   "price": 118.06,
+   "price": 117.89,
    "currency": "USD",
-   "price_gbp": 91.59890758,
+   "price_gbp": 91.48120557,
    "prev_close": 123.24,
-   "change_pct": -4.203,
-   "market_time": "2026-12-13T12:59:10Z",
+   "change_pct": -4.341,
+   "market_time": "2026-12-13T13:17:53Z",
    "source": "kraken"
   },
   "BABY": {
    "price": 0.004944,
    "currency": "USD",
-   "price_gbp": 0.00383589,
+   "price_gbp": 0.00383648,
    "prev_close": 0.005344,
    "change_pct": -7.485,
-   "market_time": "2026-12-13T12:59:11Z",
+   "market_time": "2026-12-13T13:17:53Z",
    "source": "kraken"
   }
  },
