@@ -1495,5 +1495,70 @@
   "decisions": "No trades. Stocks: markets are closed and nothing new for our holdings. Crypto: BTC at $47.7k is inside the R0012 range ($46k pause, $50k add with ETF inflows), and flows are still negative.",
   "id": "R0019",
   "ts": "2026-12-12T20:43:13Z"
+ },
+ {
+  "title": "Sunday morning: BTC $48.6k, set to end its 9-week losing run",
+  "tldr": "BTC rose 2% overnight to $48.6k, well above the $46.5k weekly open, so tonight's close should end a record-tying 9-week losing run. US markets are shut until Monday. Stocks -2.8% vs S&P -4.1%; crypto -1.6% vs BTC -7.2%. No trades.",
+  "stance": {
+   "stocks": "bearish",
+   "crypto": "neutral"
+  },
+  "summary": "Prices were 4.6 hours old at the start (last update 03:02 UTC), so the price workflow was triggered by hand and refreshed at 07:41 UTC; those prices are used. BTC is at $48,562 (+2.0%), its best level of the weekend, but still under the $50k line our R0012 add rule needs and without confirmed ETF inflows (Friday was -$197M). No news for SPY, BRK-B, JPM or JNJ since Friday. Next week: PPI, retail sales, flash PMIs, Oracle and Micron earnings, and triple witching on Friday.",
+  "market_view": {
+   "stocks": "Still bearish after last week's hike, hotter core CPI and Warsh's signal of two more hikes in 2027; PPI and retail sales decide whether the 28% cash goes to work.",
+   "crypto": "Neutral: the weekend bounce is welcome, but a move above $50k backed by ETF inflows is what would justify adding."
+  },
+  "findings": [
+   {
+    "headline": "BTC $48.6k, about $2k above the $46,492 weekly open: 10th straight red week looks unlikely",
+    "detail": "CoinDesk (Dec 11) put the record-streak line at $46,492; the 9-week slide took BTC down about 46% to the Dec 5 low of $40,994.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto"
+    ]
+   },
+   {
+    "headline": "Selloff drivers (AI financing worries, quantum-crypto fears) are unresolved",
+    "detail": "CoinDesk notes no public evidence that bitcoin's curve is compromised, and developers proposed a quantum-resistant scheme (SHRINCS), but the overhang remains.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto"
+    ]
+   },
+   {
+    "headline": "Last week: Fed hiked 25bp, core CPI hit its highest since May, Warsh flagged two more hikes in 2027",
+    "detail": "The CPI day saw the Dow fall 1,586 points; Broadcom beat while Lululemon and GameStop fell.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://finviz.com/news/432829/inflation-ai-concerns-dominate-fed-heavy-week"
+    ]
+   },
+   {
+    "headline": "Week ahead: PPI, retail sales, flash PMIs, Oracle and Micron earnings, triple witching Friday",
+    "detail": "Inflation data again sets the tone for hike pricing; Micron and Oracle test the AI trade that has dragged the Nasdaq 100 about 17% off its peak.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026",
+     "https://finviz.com/news/432829/inflation-ai-concerns-dominate-fed-heavy-week"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: markets are closed and our holdings have no new news. Crypto: BTC at $48.6k is inside the R0012 range ($46k pause, $50k add with ETF inflows) and the latest flows were negative.",
+  "id": "R0020",
+  "ts": "2026-12-13T07:42:49Z"
  }
 ]
