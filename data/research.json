@@ -1638,5 +1638,79 @@
   "decisions": "No trades. Stocks: markets shut and nothing new on our holdings; we keep cash ahead of Oracle and Micron. Crypto: BTC at $47.9k is inside the R0012 range ($46k pause, $50k add with inflows) and the last two ETF days were outflows.",
   "id": "R0021",
   "ts": "2026-12-13T15:43:29Z"
+ },
+ {
+  "title": "BTC steady at $47.9k into the weekly close; Oracle opens a heavy week",
+  "tldr": "BTC is $47.9k, above the $46.5k weekly open, so tonight's close should end the 9-week losing run, but leveraged funds tripled CME shorts. Oracle reports Monday and core CPI is running hot. Stocks -2.9% vs S&P -4.1%; crypto -2.2% vs BTC -8.5%. No trades.",
+  "stance": {
+   "stocks": "bearish",
+   "crypto": "neutral"
+  },
+  "summary": "Sunday evening, US markets shut; prices last updated 18:02 UTC. Nothing new for our holdings since the afternoon note. Thursday's sell-off followed November core CPI at its highest since May, a week after the Fed's 25bp hike. This week: Oracle (Mon), retail sales (Wed), Micron (Thu), Lutnick's export-control testimony (Thu) and triple witching (Fri). In crypto, Friday's $197M ETF outflow and a jump in leveraged-fund CME shorts keep the R0012 add condition unmet.",
+  "market_view": {
+   "stocks": "Defensive tilt stays; the risk this week is AI and chip earnings we don't own, and hot core inflation argues against adding beta.",
+   "crypto": "A first green week in ten looks likely, but we still want $50k with ETF inflows before adding; the short build-up cuts both ways."
+  },
+  "findings": [
+   {
+    "headline": "Leveraged funds tripled net CME bitcoin shorts to 2,688 contracts",
+    "detail": "CFTC data as of 8 Dec, up from 868 a week earlier; Friday 11 Dec ETFs lost $197M (FBTC -$121M, IBIT -$76M) (published 13 Dec).",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://startupfortune.com/bitcoin-etfs-lose-197-million-as-the-price-sits-under-50000/"
+    ]
+   },
+   {
+    "headline": "BTC swung $41k to $51k and back this week; one close from ending the losing streak",
+    "detail": "Coinotag (11 Dec) put BTC near $46.8k on Friday; repo price is $47.9k vs a ~$46.5k weekly open.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://en.coinotag.com/bitcoin-btc-ends-fed-hike-week-record-10th-red-candle"
+    ]
+   },
+   {
+    "headline": "Core CPI hit its highest since May, triggering Thursday's 1,586-point Dow drop",
+    "detail": "Comes after the Fed's 9 Dec hike with Chair Warsh signalling two more in 2027; retail sales and flash PMIs due this week (Schaeffer's, 11 Dec).",
+    "impact": "negative",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://finviz.com/news/432829/inflation-ai-concerns-dominate-fed-heavy-week"
+    ]
+   },
+   {
+    "headline": "Oracle (Mon) and Micron (Thu) earnings will test the AI trade",
+    "detail": "S&P 500 is nearly 10% below its 6 Oct high; Lutnick testifies on export controls 17 Dec after the Nvidia scandal (Reuters via Devdiscourse, 11 Dec).",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "ORCL"
+    ],
+    "sources": [
+     "https://www.devdiscourse.com/article/international/4019979-wall-st-week-ahead-investors-seek-balm-in-tech-earnings-after-rocky-week"
+    ]
+   },
+   {
+    "headline": "JPM held up in the Fed-day sell-off, but 2027 costs guided above estimates",
+    "detail": "CFO Barnum guided $116-117B of 2027 expenses; higher rates still help net interest income, so the R0003 thesis holds (10 Dec).",
+    "impact": "neutral",
+    "symbols": [
+     "JPM"
+    ],
+    "sources": [
+     "https://aktiencheck.de/artikel/jpmorgan-aktie-dow-jones-gewinner-nachmittag-2026-12-10"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: markets shut and nothing new changes our holdings' theses; we keep £1,350 cash through Oracle and Micron. Crypto: BTC $47.9k sits inside the R0012 range ($46k pause, $50k add with inflows) and Friday's flows were negative.",
+  "id": "R0022",
+  "ts": "2026-12-13T20:42:28Z"
  }
 ]
