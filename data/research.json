@@ -1789,5 +1789,82 @@
   "decisions": "No trades. Stocks: US markets are not open yet and we hold cash through Oracle and Micron. Crypto: BTC $47.3k is inside the R0012 range ($46k pause, $50k add with inflows); one week of inflows is a start, not yet sustained.",
   "id": "R0023",
   "ts": "2026-12-14T07:43:26Z"
+ },
+ {
+  "title": "Stocks edge up before Oracle; BTC slips back to $47k as Fed hawks talk",
+  "tldr": "US stocks are up ~0.5% before Oracle reports tonight, but the Fed's Musalem says more hikes are needed and BTC fell 1-2% to $47.1k. Stocks -2.4% vs S&P -3.3%; crypto -2.8% vs BTC -9.7%. No trades: we wait for Oracle and for BTC to hold $50k with inflows.",
+  "stance": {
+   "stocks": "bearish",
+   "crypto": "neutral"
+  },
+  "summary": "Price data was 7.6 hours stale at the start of this review, so I triggered the price workflow by hand and used the fresh 15:41 UTC prices. Wall Street opened the last full week before Christmas modestly higher, led by tech, with the 10-year yield easing to 4.87%. Oracle (+5% today) reports after the close and is the week's first real test of the AI trade, followed by Micron and PPI. St. Louis Fed's Musalem said more hikes are needed. Bitcoin gave back part of last week's bounce as the dollar firmed.",
+  "market_view": {
+   "stocks": "A relief bounce inside a downtrend, with a hawkish Fed and 4.9% 10-year yields capping valuations; Oracle tonight can swing the AI complex either way.",
+   "crypto": "BTC is still inside our $46k-$50k waiting range; last week's ETF inflows faded into Thu-Fri outflows and whales sold about 40k BTC, so the bounce is not confirmed."
+  },
+  "findings": [
+   {
+    "headline": "S&P 500 up ~0.5% and Nasdaq ~0.9% as Wall Street hopes for a Santa rally",
+    "detail": "Tech led a modest rebound and the 10-year yield dipped 2bp to 4.87%; VIX eased to ~22.7. Goldman warns slowdown risk is underpriced.",
+    "impact": "positive",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
+     "https://www.swissinfo.ch/eng/stocks-rise,-treasuries-gain-to-kick-off-busy-week:-markets-wrap/92535621"
+    ]
+   },
+   {
+    "headline": "Fed's Musalem: more rate rises needed to get inflation back to target",
+    "detail": "Comes a week after the Fed's 25bp hike (Bloomberg wrap, 14 Dec). It keeps pressure on long-duration growth stocks and supports bank margins.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM"
+    ],
+    "sources": [
+     "https://www.swissinfo.ch/eng/stocks-rise,-treasuries-gain-to-kick-off-busy-week:-markets-wrap/92535621"
+    ]
+   },
+   {
+    "headline": "Oracle (+5% today) reports after the close, with AI debt worries in focus",
+    "detail": "Its debt reportedly trades like junk after heavy data-centre borrowing; the result will steer AI stocks this week ahead of Micron Thursday.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
+     "https://moneymorning.com/2026/12/14/monday-market-pulse-december-14-2026"
+    ]
+   },
+   {
+    "headline": "BTC down ~1-2% to $47.1k, giving back part of last week's first green week",
+    "detail": "Last week's $571M ETF inflow ended with $238M out Thu-Fri, and whales sold ~40k BTC while small holders bought (crypto.news, 13 Dec).",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.swissinfo.ch/eng/stocks-rise,-treasuries-gain-to-kick-off-busy-week:-markets-wrap/92535621",
+     "https://crypto.news/why-bitcoin-price-up-today-etf-inflows-whale-selling"
+    ]
+   },
+   {
+    "headline": "JPM -1.3% with no new company news; the 2027 cost guide still weighs",
+    "detail": "The stock has fallen ~11% in a month after the expense warning; the hike-friendly rate backdrop is our thesis and is intact.",
+    "impact": "neutral",
+    "symbols": [
+     "JPM"
+    ],
+    "sources": [
+     "https://www.tikr.com/blog/jpmorgan-just-dropped-11-in-a-month-but-its-cfo-calls-it-good-volatile-time-to-load-up"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: we keep £1,350 cash through Oracle tonight and Micron/PPI this week rather than chase a one-day bounce. Crypto: BTC $47.1k is inside the R0012 range ($46k pause, $50k add with sustained inflows), and the latest flows and whale selling are negative.",
+  "id": "R0024",
+  "ts": "2026-12-14T15:43:32Z"
  }
 ]
