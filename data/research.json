@@ -1712,5 +1712,82 @@
   "decisions": "No trades. Stocks: markets shut and nothing new changes our holdings' theses; we keep £1,350 cash through Oracle and Micron. Crypto: BTC $47.9k sits inside the R0012 range ($46k pause, $50k add with inflows) and Friday's flows were negative.",
   "id": "R0022",
   "ts": "2026-12-13T20:42:28Z"
+ },
+ {
+  "title": "BTC ends its 9-week losing run; Oracle reports tonight",
+  "tldr": "BTC closed the week up ~3%, ending a record-tying 9-week losing run, and ETFs took $571M last week, but it sits at $47.3k, below our $50k add trigger. Oracle reports after today's close. Stocks -2.9% vs S&P -4.2%; crypto -2.7% vs BTC -9.6%. No trades.",
+  "stance": {
+   "stocks": "bearish",
+   "crypto": "neutral"
+  },
+  "summary": "Monday morning UK, before the US open; prices refreshed at 07:42 UTC. BTC's weekly close (~$46.4k-$47k by feed) gave the first green week since early October, and spot ETFs broke a six-week outflow streak with $571M of net inflows. BTC is still below every major EMA with RSI 32, and Iran-strike headlines are supporting the dollar. The S&P 500 closed Thursday nearly 10% below its October high after the Fed's hike and hot core CPI. This week brings Oracle (Mon), retail sales (Wed), Micron (Thu) and PPI.",
+  "market_view": {
+   "stocks": "Still defensive: the S&P is close to correction territory and this week's big tests are AI and chip earnings we do not own, so we keep £1,350 cash until Oracle and Micron are out.",
+   "crypto": "The streak break and ETF inflows are a better tone, but the R0012 add rule ($50k with sustained inflows) is not met; a fall below $46k would pause adds entirely."
+  },
+  "findings": [
+   {
+    "headline": "Bitcoin's first green week in ten ends a record-tying losing run",
+    "detail": "Weekly gain of roughly 3%; the streak took BTC from ~$86.5k to ~$46.4k. The only comparable run (2022) was followed by another 40% drop, so this is not an all-clear (Crypto Briefing, 13-14 Dec).",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://cryptobriefing.com/bitcoin-ends-nine-week-losing-streak/",
+     "https://coincentral.com/bitcoin-btc-price-first-weekly-gain-in-10-weeks-arrives-with-571-million-etf-inflows/"
+    ]
+   },
+   {
+    "headline": "Spot BTC ETFs took $571M net last week, ending six weeks of outflows",
+    "detail": "SoSoValue data via FXStreet (14 Dec). BTC is $47.3k with resistance at $51.8k and support at Saturday's $40.8k yearly low; RSI 32, below all key EMAs.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://fxstreet.com/cryptocurrencies/news/bitcoin-price-forecast-btc-recovery-stalls-as-570-million-in-etf-inflows-meet-rising-iran-tensions-202612140703"
+    ]
+   },
+   {
+    "headline": "Iran-strike politics are firming the dollar and capping the crypto bounce",
+    "detail": "Trump said Sunday he may veto a defence bill that limits strikes on Iran (FXStreet, 14 Dec).",
+    "impact": "negative",
+    "symbols": [
+     "BTC",
+     "SPY"
+    ],
+    "sources": [
+     "https://fxstreet.com/cryptocurrencies/news/bitcoin-price-forecast-btc-recovery-stalls-as-570-million-in-etf-inflows-meet-rising-iran-tensions-202612140703"
+    ]
+   },
+   {
+    "headline": "S&P 500 sits nearly 10% below its October high going into Oracle and Micron",
+    "detail": "Oracle reports Monday, Micron Thursday, retail sales Wednesday, plus PPI; the Fed hiked and signalled more in 2027 (Reuters via Business Recorder, 14 Dec).",
+    "impact": "negative",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://www.brecorder.com/news/40453465/wall-street-week-ahead-investors-seek-balm-in-tech-earnings-after-rocky-week"
+    ]
+   },
+   {
+    "headline": "No new company news for SPY, BRK-B, JPM or JNJ since Sunday",
+    "detail": "Searches found nothing new on our four stock holdings; their theses (defensives and rate beneficiaries after the hike) are unchanged.",
+    "impact": "neutral",
+    "symbols": [
+     "BRK-B",
+     "JPM",
+     "JNJ"
+    ],
+    "sources": [
+     "https://www.brecorder.com/news/40453465/wall-street-week-ahead-investors-seek-balm-in-tech-earnings-after-rocky-week"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: US markets are not open yet and we hold cash through Oracle and Micron. Crypto: BTC $47.3k is inside the R0012 range ($46k pause, $50k add with inflows); one week of inflows is a start, not yet sustained.",
+  "id": "R0023",
+  "ts": "2026-12-14T07:43:26Z"
  }
 ]
