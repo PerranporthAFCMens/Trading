@@ -1866,5 +1866,85 @@
   "decisions": "No trades. Stocks: we keep £1,350 cash through Oracle tonight and Micron/PPI this week rather than chase a one-day bounce. Crypto: BTC $47.1k is inside the R0012 range ($46k pause, $50k add with sustained inflows), and the latest flows and whale selling are negative.",
   "id": "R0024",
   "ts": "2026-12-14T15:43:32Z"
+ },
+ {
+  "title": "Early rally fades before Oracle; BTC slips to $46.6k, near our pause line",
+  "tldr": "The S&P 500 gave up an early rally and is down 0.8% into the close, with JPM -2.6%, as Oracle reports tonight. BTC fell 2% to $46.6k, just above our $46k pause line. Stocks -3.0% vs S&P -4.5%; crypto -3.2% vs BTC -10.6%. No trades.",
+  "stance": {
+   "stocks": "bearish",
+   "crypto": "neutral"
+  },
+  "summary": "Prices were 5 hours stale at the start of this review, so I triggered the price workflow and used the fresh 20:42 UTC prices. US stocks rallied early on Oracle optimism then slipped; the S&P 500 is at 7,010 (-0.8%) with an hour of trading left. Oracle (ORCL $98, +1%) reports after the bell with capex the focus. The Fed is expected to hike again this week and core CPI is hot. BTC is down 2% at $46.6k despite last week's $571M ETF inflows.",
+  "market_view": {
+   "stocks": "Hawkish Fed and AI capex doubts keep us defensive; we keep £1,350 cash until Oracle and the Fed have reported.",
+   "crypto": "BTC is drifting back to the bottom of the R0012 range; a daily close under $46k means no adds, $50k with sustained inflows means add."
+  },
+  "findings": [
+   {
+    "headline": "S&P 500 gives up early gains, down 0.8% to about 7,010 before Oracle",
+    "detail": "Tech steadied midday but the index slipped in the afternoon as investors waited for Oracle's results and the Fed.",
+    "impact": "negative",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
+     "https://easternherald.com/market/sp-500-today-december-14-2026/"
+    ]
+   },
+   {
+    "headline": "Oracle reports after the close with its stock down ~42% and capex under scrutiny",
+    "detail": "CNBC (14 Dec) says investors are nervous about capital costs and debt; the result will set the tone for AI-linked stocks this week. We hold no ORCL.",
+    "impact": "neutral",
+    "symbols": [
+     "ORCL"
+    ],
+    "sources": [
+     "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+    ]
+   },
+   {
+    "headline": "JPM falls 2.6% today, extending an ~11% one-month slide after its expense warning",
+    "detail": "The December guidance on higher 2026 costs still weighs; our rate-hike margin thesis is intact but the position is now -7%. Holding, not adding, until the Fed decision.",
+    "impact": "negative",
+    "symbols": [
+     "JPM"
+    ],
+    "sources": [
+     "https://nasdaq.com/articles/jpmorgan-stock-slides-warning-steep-2026-expense-growth",
+     "https://www.tikr.com/blog/jpmorgan-just-dropped-11-in-a-month-but-its-cfo-calls-it-good-volatile-time-to-load-up"
+    ]
+   },
+   {
+    "headline": "Fed widely expected to hike again this week as inflation stays sticky",
+    "detail": "A hike supports BRK-B's cash yield and bank margins but pressures growth stocks and crypto.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "BRK-B",
+     "JPM",
+     "BTC"
+    ],
+    "sources": [
+     "https://www.morningstar.com/economy/what-expect-feds-last-meeting-2026",
+     "https://www.ibtimes.co.uk/fed-interest-rates-inflation-increases-2027-1837517"
+    ]
+   },
+   {
+    "headline": "BTC drops 2% to $46.6k despite last week's $571M ETF inflows",
+    "detail": "Last week ended a nine-week losing run, but price is back near the $46k line where R0012 says to pause adding.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://thecryptobasic.com/2026/12/14/bitcoin-ends-nine-week-losing-streak-with-2-54-weekly-gain-as-spot-etfs-attract-571-million/",
+     "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: we hold £1,350 cash through Oracle tonight and the Fed this week; JPM's slide is on known cost guidance, not a new thesis break. Crypto: BTC $46.6k is still inside the R0012 range, so no add (needs $50k with inflows) and no sell (thesis unchanged).",
+  "id": "R0025",
+  "ts": "2026-12-14T20:43:53Z"
  }
 ]
