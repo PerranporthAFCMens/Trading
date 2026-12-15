@@ -2036,5 +2036,94 @@
   "decisions": "No trades. Crypto: BTC's daily break below $46k triggers the R0012 pause, so no add, and we will not sell into a liquidation flush with 59% cash already held. Stocks: US markets are closed, and we keep £1,350 cash through PPI today rather than react to one Oracle beat.",
   "id": "R0026",
   "ts": "2026-12-15T07:42:59Z"
+ },
+ {
+  "title": "Core PPI runs hot; Oracle +9%; BTC ETFs bleed for a third day",
+  "tldr": "November core PPI rose 0.4% (0.2% expected), keeping a January Fed hike likely, while Oracle's +9% props up tech. BTC is about $44.9k after a third day of ETF outflows. Stocks -3.6% vs S&P -5.0%; crypto -4.6% vs BTC -13.7%. No trades.",
+  "stance": {
+   "stocks": "bearish",
+   "crypto": "bearish"
+  },
+  "summary": "November PPI fell 0.1% on the month and slowed to 5.7% a year, but core rose 0.4%, double the forecast, so sticky inflation keeps futures at ~83% odds of a January hike. The S&P 500 is about -0.3% midday as Oracle's beat (+9%) lifts the Nasdaq while banks and defensives slip; all four of our stocks are down 0.3-1.5%. Spot BTC ETFs lost $289M on Dec 14, their third outflow day, and over $660M of crypto positions were liquidated in 24 hours as the dollar hit a 21-month high.",
+  "market_view": {
+   "stocks": "Hot core inflation and a likely January hike keep us defensive; we hold 28% cash and our 1.5-point lead over the S&P rather than chase Oracle's rally.",
+   "crypto": "BTC is still below the $46k pause line from R0012 with ETF outflows running, so no adds; we keep 59% cash and hold BTC rather than sell into a liquidation flush."
+  },
+  "findings": [
+   {
+    "headline": "November core PPI +0.4%, double forecasts, even as headline fell 0.1%",
+    "detail": "Annual PPI slowed to 5.7% (6% expected), but core prices are still climbing, which supports more Fed hikes.",
+    "impact": "negative",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://stocktwits.com/news-articles/markets/equity/us-stocks-rise-as-november-ppi-report-shows-cooling-wholesale-inflation-economists-warn-price-pressures-persist/cN5y3r5Rabh"
+    ]
+   },
+   {
+    "headline": "Futures price ~83% odds of a 25bp Fed hike in January",
+    "detail": "Markets also see a possible March hike after the Dec 9 move to 4.00-4.25%; BoE and ECB decide this week.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM"
+    ],
+    "sources": [
+     "https://www.goodreturns.in/news/us-stock-market-crash-ppi-data-dow-jones-nasdaq-sp-500-futures-drops-wall-street-tuesday-december-15-1553901.html",
+     "https://www.tipranks.com/news/stock-market-today-dec-15-markets-gain-ahead-of-november-ppi-report"
+    ]
+   },
+   {
+    "headline": "Oracle jumps ~9% after its beat, leading the S&P 500",
+    "detail": "Cloud infrastructure revenue doubled to $10B vs $9.06B expected; the rally lifts the Nasdaq but not banks or defensives.",
+    "impact": "positive",
+    "symbols": [
+     "ORCL"
+    ],
+    "sources": [
+     "https://stocktwits.com/news-articles/markets/equity/us-stocks-rise-as-november-ppi-report-shows-cooling-wholesale-inflation-economists-warn-price-pressures-persist/cN5y3r5Rabh"
+    ]
+   },
+   {
+    "headline": "Spot BTC ETFs lose $289M on Dec 14, a third straight outflow day",
+    "detail": "IBIT (-$154M) and FBTC (-$115M) led; spot ETH ETFs lost $46.5M. The 'sustained inflows' condition for our $50k add is clearly not met.",
+    "impact": "negative",
+    "symbols": [
+     "BTC",
+     "ETH"
+    ],
+    "sources": [
+     "https://coinalertnews.com/news/2026/12/15/bitcoin-etfs-289m-outflows"
+    ]
+   },
+   {
+    "headline": "BTC dipped to $43.65k with $660M+ liquidated, now back near $44.9k",
+    "detail": "A failed push above $50k, the strong dollar and the tech selloff drove the flush; BTC is ~11% below its December high of $50.8k.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://mudrex.com/learn/bitcoin-down-today/"
+    ]
+   },
+   {
+    "headline": "No new company news for JPM, BRK-B or JNJ; all slip 0.9-1.5% today",
+    "detail": "JPM is down more than 10% from its August high on its expense guide, which we already knew; no thesis change.",
+    "impact": "neutral",
+    "symbols": [
+     "JPM",
+     "BRK-B",
+     "JNJ"
+    ],
+    "sources": [
+     "https://247wallst.com/investing/2026/12/13/jpmorgan-is-down-more-than-10-from-its-august-high-but-1000-from-five-years-ago-is-worth-more-than-2000/"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: hot core PPI backs our defensive stance, and nothing in our holdings' theses changed. Crypto: BTC is below the R0012 $46k pause line with ETF outflows, so no add, and we will not sell into a liquidation flush with 59% cash.",
+  "id": "R0027",
+  "ts": "2026-12-15T15:42:51Z"
  }
 ]
