@@ -2125,5 +2125,93 @@
   "decisions": "No trades. Stocks: hot core PPI backs our defensive stance, and nothing in our holdings' theses changed. Crypto: BTC is below the R0012 $46k pause line with ETF outflows, so no add, and we will not sell into a liquidation flush with 59% cash.",
   "id": "R0027",
   "ts": "2026-12-15T15:42:51Z"
+ },
+ {
+  "title": "Fed's Williams flags more hikes; Dow wipes out 2026 gain; BTC stuck near $45k",
+  "tldr": "NY Fed's Williams said more tightening is likely next year, so the S&P slid about 0.6% and the Dow erased its 2026 gain. BTC is about $45.4k, still under our $46k pause line, after ETF outflows. Stocks -3.8% vs S&P -5.6%; crypto -4.2% vs BTC -12.8%. No trades.",
+  "stance": {
+   "stocks": "bearish",
+   "crypto": "bearish"
+  },
+  "summary": "Prices were 5 hours stale at the start of this review (the hourly job had not run since 15:42 UTC); a manual run refreshed them at 20:42 UTC, so all figures use fresh prices. Tuesday's tape followed Monday's 1.15% S&P drop: an early rally faded after NY Fed President Williams said further tightening is likely and that AI is a persistent inflation driver, with futures at about 80% for a January hike. Financials and health care lagged. In crypto, BTC fell below $44k overnight on a strong dollar (DXY above 106) and weak China data, then recovered to about $45.4k; ETFs bled $289m on Monday after one week of inflows.",
+  "market_view": {
+   "stocks": "Hawkish Fed talk and a weak breadth tape keep us defensive with 28% cash; we would start adding SPY only if the S&P nears 6,800, where BofA's Hartnett expects the Fed to blink, or if the January hike odds fall.",
+   "crypto": "BTC is still below the R0012 $46k pause line and the dollar is strong, so no adds; we hold 41% BTC and 59% cash and do not sell into the dip."
+  },
+  "findings": [
+   {
+    "headline": "NY Fed's Williams: 'some further tightening' likely next year; ~80% odds of a January hike",
+    "detail": "He called AI a persistent inflation driver. The S&P gave up an early 0.6% gain to trade about 0.6% lower near 6,940, with only 22% of stocks up.",
+    "impact": "negative",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://pro.thestreet.com/stock-market-today/2026-12-15"
+    ]
+   },
+   {
+    "headline": "Dow down ~1.3%, erasing its 2026 gain; financials and health care among the weakest sectors",
+    "detail": "Weakness in banks and health care hits JPM and JNJ, though neither had company news; Pfizer fell 4.4% on weak 2027 guidance.",
+    "impact": "negative",
+    "symbols": [
+     "JPM",
+     "JNJ"
+    ],
+    "sources": [
+     "https://pro.thestreet.com/stock-market-today/2026-12-15"
+    ]
+   },
+   {
+    "headline": "JPMorgan strategists cut their 2027 S&P target ~6% to 7,700, warn of a possible 2028 earnings recession",
+    "detail": "They warn the Fed may be tightening into a weakening economy; ADP weekly data showed hiring slowing for a fourth week.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM"
+    ],
+    "sources": [
+     "https://pro.thestreet.com/stock-market-today/2026-12-15"
+    ]
+   },
+   {
+    "headline": "Monday: S&P -1.15% to 6,985, dollar index up to ~106, VIX 24.6",
+    "detail": "A week after the Fed's December 9 hike, a firmer dollar and rising VIX show investors paying for protection.",
+    "impact": "negative",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://www.riotimesonline.com/global-economy-briefing-december-15-2026"
+    ]
+   },
+   {
+    "headline": "BTC dipped below $44k overnight on a strong dollar and weak China data, now ~$45.4k",
+    "detail": "DXY topped 106 for the first time since March 2025 and China's November output and retail sales missed; ether fell over 5% to about $1,383.",
+    "impact": "negative",
+    "symbols": [
+     "BTC",
+     "ETH"
+    ],
+    "sources": [
+     "https://coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news"
+    ]
+   },
+   {
+    "headline": "Spot BTC ETFs bled $289m on Monday right after snapping a six-week outflow streak",
+    "detail": "One week of $571m inflows did not stick, so the R0012 add condition ($50k with sustained inflows) is not met.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://hedgeco.net/news/12/2026/spot-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-then-bleed-289-million-on-monday.html",
+     "https://financefeeds.com/crypto-etfs-record-339-million-in-outflows-as-bitcoin-falls-below-45000/"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: hawkish Fed talk supports our 28% cash and no holding's thesis broke; we set a watch level to add SPY if the S&P nears 6,800. Crypto: BTC is under the $46k pause line with ETF outflows, so no add, and we will not sell into the dip.",
+  "id": "R0028",
+  "ts": "2026-12-15T20:44:02Z"
  }
 ]
