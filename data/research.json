@@ -1946,5 +1946,95 @@
   "decisions": "No trades. Stocks: we hold £1,350 cash through Oracle tonight and the Fed this week; JPM's slide is on known cost guidance, not a new thesis break. Crypto: BTC $46.6k is still inside the R0012 range, so no add (needs $50k with inflows) and no sell (thesis unchanged).",
   "id": "R0025",
   "ts": "2026-12-14T20:43:53Z"
+ },
+ {
+  "title": "BTC breaks below $46k pause line; Oracle beats; PPI today",
+  "tldr": "BTC fell to about $44.3k overnight on liquidations and Fed-hike bets, breaking our $46k pause line, so no more BTC buys for now. Oracle beat and rose ~3% after hours, but the S&P fell 1.2% on Monday. Stocks -3.1% vs S&P -4.7%; crypto -5.1% vs BTC -14.8%. No trades.",
+  "stance": {
+   "stocks": "bearish",
+   "crypto": "bearish"
+  },
+  "summary": "Monday's early rally faded and the S&P 500 closed down 1.15% at 6,985, with banks (JPM -2.9%) and tech leading the fall. Oracle then beat on revenue ($22.1B, +38%) and EPS and kept its FY27 guidance, rising ~3% after hours, though its backlog slipped and free cash flow was -$24B. Bitcoin slid through $45k overnight as $145M of leveraged longs were wiped out; the Fed hiked to 4.00-4.25% on Dec 9 and futures price ~85% odds of another hike in January. November PPI is due at 13:30 UK time.",
+  "market_view": {
+   "stocks": "Hawkish Fed and a weak tape keep us defensive; Oracle's beat may lift AI names today but one result does not change the rate backdrop, so we hold 28% cash.",
+   "crypto": "BTC lost the $46k level our R0012 plan uses to pause buying, and the next supports are $42.9k and the $40.8k cycle low. Hold 41% BTC and 59% cash; no averaging down into a falling market."
+  },
+  "findings": [
+   {
+    "headline": "BTC breaks $45k to about $44.3k as $145M of longs are liquidated",
+    "detail": "Bitcoin hit $43.7k early Tuesday, its lowest since Dec 6, after Wall Street's late selloff; it is down about 24% in December. Supports are $42.9k and the $40.8k Dec 5 low.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://news.bitcoin.com/market-updates/bitcoin-price-sinks-below-45k-as-145m-wipeout-puts-40-832-low-in-play/",
+     "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000"
+    ]
+   },
+   {
+    "headline": "Spot BTC ETFs swung back to a $197M outflow on Friday after last week's $571M inflow",
+    "detail": "The first inflow week in seven did not hold into Friday, so the 'sustained inflows' half of our $50k add trigger is not met either.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000"
+    ]
+   },
+   {
+    "headline": "Oracle beats ($22.1B revenue, +38%) and rises ~3% after hours, but backlog slips to $638B",
+    "detail": "Cloud infrastructure grew 146% and FY27 guidance was kept; free cash flow was -$24.4B and Oracle says it is funded to FY2030. A modest relief for AI sentiment, not a reason to chase.",
+    "impact": "positive",
+    "symbols": [
+     "ORCL",
+     "SPY"
+    ],
+    "sources": [
+     "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat"
+    ]
+   },
+   {
+    "headline": "S&P 500 falls 1.15% to 6,985 as banks slide; JPM -2.9%",
+    "detail": "CNBC tied the bank losses to worries about cyberattacks on the financial system, adding to JPM's one-month slide after its cost warning. No new JPM-specific news.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM"
+    ],
+    "sources": [
+     "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
+    ]
+   },
+   {
+    "headline": "Fed already hiked to 4.00-4.25% on Dec 9; futures price ~85% odds of a January hike",
+    "detail": "Correction to R0025, which said a hike was expected this week: it happened last week. November PPI is out today at 13:30 UK time.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "BTC"
+    ],
+    "sources": [
+     "https://news.bitcoin.com/market-updates/bitcoin-price-sinks-below-45k-as-145m-wipeout-puts-40-832-low-in-play/",
+     "https://en.cryptonomist.ch/2026/12/12/bitcoin-price-drop-2/"
+    ]
+   },
+   {
+    "headline": "No new company news for BRK-B or JNJ; both were up on a down day",
+    "detail": "The defensive half of the stock book keeps doing its job.",
+    "impact": "neutral",
+    "symbols": [
+     "BRK-B",
+     "JNJ"
+    ],
+    "sources": [
+     "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
+    ]
+   }
+  ],
+  "decisions": "No trades. Crypto: BTC's daily break below $46k triggers the R0012 pause, so no add, and we will not sell into a liquidation flush with 59% cash already held. Stocks: US markets are closed, and we keep £1,350 cash through PPI today rather than react to one Oracle beat.",
+  "id": "R0026",
+  "ts": "2026-12-15T07:42:59Z"
  }
 ]
