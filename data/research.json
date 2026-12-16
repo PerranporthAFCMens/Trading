@@ -2369,5 +2369,79 @@
   "decisions": "No trades. Stocks: the S&P is still above our 6,800 add level and a strong control group does not ease hike risk, so we hold 28% cash. Crypto: BTC is further below the $46k pause line with ETF outflows, so no add, and we will not sell into extreme fear.",
   "id": "R0030",
   "ts": "2026-12-16T15:43:36Z"
+ },
+ {
+  "title": "Oracle-led chip rally lifts S&P 1.3% to 6,983; BTC stuck near $43.8k",
+  "tldr": "A blowout Oracle report sent chip stocks up over 5% and the S&P up about 1.3% to 6,983, further from our 6,800 add level. BTC is about $43.8k, still under our $46k pause line, with ETF outflows and fear at 6/100. Stocks -3.1% vs S&P -4.2%; crypto -5.4% vs BTC -15.5%. No trades.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "bearish"
+  },
+  "summary": "Prices were 5 hours old at the start of this review (15:42 UTC), so we triggered the price workflow and used the fresh 20:42 UTC prices. US stocks turned a weak open into a broad rebound: semiconductors jumped over 5% after a blowout Oracle report, the VIX fell to about 23.8 and the Nasdaq rose about 1.5%. The 10-year yield still rose to about 4.89% and Fed Vice Chair Bowman warned about inflation, so January hike risk has not gone away. BTC slipped about 1% to $43.8k after a third straight day of spot ETF outflows; the Fear & Greed index sits at 6. ECB decides Thursday.",
+  "market_view": {
+   "stocks": "Moving from bearish to neutral: the rebound is real but driven by chips we do not own, and yields are still rising, so we keep 28% cash and wait for either the S&P near 6,800 or softer Fed talk before adding SPY.",
+   "crypto": "BTC is still under the R0012 $46k pause line with ETF outflows, so no adds; we hold 41% BTC and 59% cash and do not sell into extreme fear."
+  },
+  "findings": [
+   {
+    "headline": "Oracle blowout lifts chips over 5%; S&P +1.3% to about 6,983, Nasdaq +1.5%",
+    "detail": "The rally trims the week's loss; the VIX fell about 6% to 23.8. Our holdings are not chip names, so they lag the move (SPY +1.3%, JPM +0.5%, BRK-B +0.4%, JNJ -0.4%).",
+    "impact": "positive",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/stocks/articles/wednesday-rally-trims-weekly-losses-192800831.html",
+     "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+    ]
+   },
+   {
+    "headline": "10-year yield up to about 4.89% and Fed's Bowman warns on inflation",
+    "detail": "After the 9 Dec hike to 4.00-4.25%, Bowman flagged inflation, energy prices and AI data-centre financing; one official's view, but it keeps a January hike on the table.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://www.stl.news/stock-market-today-update-december-16-2026-1230-pm-et/"
+    ]
+   },
+   {
+    "headline": "BTC about $43.8k after a third day of spot ETF outflows; fear at 6/100",
+    "detail": "US spot ETFs lost $289m on Monday. BTC remains below our $46k pause line and the dollar index is strong near 106.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://cryptoticker.io/en/crypto-market-december-16-2026/"
+    ]
+   },
+   {
+    "headline": "JPM still about 11% below its August high after the expense warning",
+    "detail": "No new company news today; the thesis (higher rates help margins) is intact, but cost growth caps upside. Hold, no add.",
+    "impact": "neutral",
+    "symbols": [
+     "JPM"
+    ],
+    "sources": [
+     "https://247wallst.com/investing/2026/12/13/jpmorgan-is-down-more-than-10-from-its-august-high-but-1000-from-five-years-ago-is-worth-more-than-2000/"
+    ]
+   },
+   {
+    "headline": "Price feed was 5 hours stale at review start; manual refresh fixed it",
+    "detail": "The hourly cron last ran at 15:42 UTC; a manual dispatch at 20:42 UTC succeeded and this review uses those prices.",
+    "impact": "neutral",
+    "symbols": [],
+    "sources": [
+     "https://github.com/PerranporthAFCMens/Trading/actions/workflows/prices.yml"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: the S&P moved further above our 6,800 add level and yields rose, so we hold 28% cash rather than chase a chip-led bounce. Crypto: BTC is under the $46k pause line with ETF outflows, so no add, and we will not sell into extreme fear.",
+  "id": "R0031",
+  "ts": "2026-12-16T20:43:56Z"
  }
 ]
