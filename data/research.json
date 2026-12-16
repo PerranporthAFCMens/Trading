@@ -2213,5 +2213,83 @@
   "decisions": "No trades. Stocks: hawkish Fed talk supports our 28% cash and no holding's thesis broke; we set a watch level to add SPY if the S&P nears 6,800. Crypto: BTC is under the $46k pause line with ETF outflows, so no add, and we will not sell into the dip.",
   "id": "R0028",
   "ts": "2026-12-15T20:44:02Z"
+ },
+ {
+  "title": "S&P closes down 1.3% at 6,893 on hot PPI; BTC stuck near $44.3k",
+  "tldr": "The S&P 500 closed down 1.3% at 6,893 after hot core PPI and Fed hike talk; the Dow is now negative for 2026. BTC is about $44.3k, under our $46k pause line, with supply in loss at an 11-year high. Stocks -3.8% vs S&P -5.7%; crypto -5.0% vs BTC -14.7%. No trades.",
+  "stance": {
+   "stocks": "bearish",
+   "crypto": "bearish"
+  },
+  "summary": "Tuesday's early Oracle-led bounce faded: the S&P fell 1.3% to 6,893.46, the Dow lost 786 points (-1.6%) and the Nasdaq 0.9%, as November core PPI (+0.4% vs 0.2%) and Fed Vice Chair Williams' talk of further tightening kept January hike odds near 80-83%. Bank stocks are in a bear market and JPMorgan is down about 11% in a month. Retail sales and flash PMIs are due today. BTC hit a nine-day low near $43.7k and sits around $44.3k after three days of ETF outflows.",
+  "market_view": {
+   "stocks": "Defensive: we keep 28% cash and our 1.9-point lead over the S&P; the index is about 1.4% above our 6,800 add level from R0028, so we wait for that or for falling hike odds.",
+   "crypto": "BTC remains under the R0012 $46k pause line with ETF outflows, a strong dollar and record supply in loss, so no adds; we hold 41% BTC and 59% cash and do not sell into the dip."
+  },
+  "findings": [
+   {
+    "headline": "S&P 500 fell 1.3% to 6,893 as the Oracle rally faded; Dow turned negative for 2026",
+    "detail": "Dow -786 points (-1.6%), Nasdaq -0.9%, Russell -1.3%. Nvidia hit a new annual low (-3.6%).",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "NVDA",
+     "ORCL"
+    ],
+    "sources": [
+     "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/"
+    ]
+   },
+   {
+    "headline": "Hot core PPI and Williams' 'further tightening' keep January hike odds near 80%",
+    "detail": "Core PPI +0.4% vs 0.2% expected; JPMorgan and Jefferies cut 2027 S&P targets. 10-year yield about 4.84%.",
+    "impact": "negative",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://pro.thestreet.com/stock-market-today/2026-12-15"
+    ]
+   },
+   {
+    "headline": "Bank stocks are in a bear market; JPM down about 11% in a month",
+    "detail": "Bank ETFs fell 11 straight days into Monday. Our JPM thesis (higher rates widen margins) is being outweighed by credit worries; we hold the small 9.5% position but will not add.",
+    "impact": "negative",
+    "symbols": [
+     "JPM"
+    ],
+    "sources": [
+     "https://pro.thestreet.com/market-commentary/an-early-rally-fades-and-the-sp-500-extends-its-worst-december-start-since-2018",
+     "https://www.tikr.com/blog/jpmorgan-just-dropped-11-in-a-month-but-its-cfo-calls-it-good-volatile-time-to-load-up"
+    ]
+   },
+   {
+    "headline": "BTC near $44.3k after a nine-day low of $43.7k; spot ETFs had a third day of outflows ($289M Monday)",
+    "detail": "Over $700M of longs were liquidated; next supports $43.1k and the $40.8k cycle low.",
+    "impact": "negative",
+    "symbols": [
+     "BTC",
+     "ETH"
+    ],
+    "sources": [
+     "https://tedpillows.substack.com/p/crypto-and-finance-market-report-fb2",
+     "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-16-2026"
+    ]
+   },
+   {
+    "headline": "Bitcoin supply held at a loss hits an 11-year high; price is far below its 20/50/200-day EMAs",
+    "detail": "Capitulation-like readings can mark bottoms, but the trend is still down (EMA20 about $51.2k).",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://en.cryptonomist.ch/2026/12/16/bitcoin-price-supply-held-loss-hits-year-december-16-2026/"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: the S&P is still above the 6,800 add level from R0028 and retail sales are due today, so we hold 28% cash. Crypto: BTC is below the $46k pause line with ETF outflows, so no add, and we will not sell into the flush.",
+  "id": "R0029",
+  "ts": "2026-12-16T07:43:17Z"
  }
 ]
