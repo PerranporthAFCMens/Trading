@@ -2609,5 +2609,86 @@
   "decisions": "No trades. Stocks: the S&P is 5% above our 6,800 add level and yields are rising, so we hold 28% cash rather than chase. Crypto: BTC is still under the $46k pause line with ETF outflows, so no add, and we will not sell into extreme fear.",
   "id": "R0033",
   "ts": "2026-12-17T15:43:54Z"
+ },
+ {
+  "title": "S&P +3% to 7,185 on chip rally; BTC tags $46k but ETF outflows continue",
+  "tldr": "The S&P rose 3% to about 7,185 as chips surged for a second day, with Micron reporting after the close. BTC climbed 5% to $46.1k, just over our $46k pause line, but ETFs have had five days of outflows. Stocks -1.75%, level with the S&P; crypto -3.5% vs BTC -11.2%. No trades.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "bearish"
+  },
+  "summary": "Prices were 4 hours old at the start, so we triggered the price workflow and used fresh 20:42 UTC prices. The chip rally extended into the US afternoon (S&P +3.0%, Nvidia up about 10%) after Lutnick told senators Nvidia chips were unlikely to have gone straight to China. Producer prices ran hot and jobless claims hit a 57-year low, pointing to more hikes in 2027. BTC bounced with tech and a weaker dollar, and ETH jumped almost 10%, yet spot BTC ETFs shed $1.06bn over five days and fear sits in single digits. Our stock lead over the S&P is now gone.",
+  "market_view": {
+   "stocks": "Neutral: a two-day 5% jump led by chips into rising yields and hot producer prices is not where we add; we keep 28% cash and wait for Micron's numbers and a calmer entry.",
+   "crypto": "Bearish but improving: BTC touched $46k on one day's bounce, which is not a hold, and ETF flows are still negative; we add only after daily closes above $46k with flows turning positive."
+  },
+  "findings": [
+   {
+    "headline": "S&P +3.0% to about 7,185 and Nvidia up about 10% as the chip rally extends",
+    "detail": "Lutnick told the Senate Banking Committee Nvidia chips were unlikely to have gone directly to China, and Bessent capped AI chip sales at H200 level, easing export fears.",
+    "impact": "positive",
+    "symbols": [
+     "SPY",
+     "NVDA"
+    ],
+    "sources": [
+     "https://www.kitco.com/news/off-the-wire/2026-12-17/sp-500-nasdaq-jump-2-chips-extend-rally-lutnick-testimony-focus",
+     "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    ]
+   },
+   {
+    "headline": "Hot producer prices and a 57-year low in jobless claims point to more rate hikes in 2027",
+    "detail": "Strong labour and sticky inflation keep yields high, the main risk to the rally and a support for our JPM and BRK-B cash-earning picks.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://www.kitco.com/news/off-the-wire/2026-12-17/sp-500-nasdaq-jump-2-chips-extend-rally-lutnick-testimony-focus"
+    ]
+   },
+   {
+    "headline": "Micron reports after the close against $62bn revenue expectations, the next test of AI demand",
+    "detail": "Shares ran about 8% into the print; the result was not out at review time, so we wait rather than trade on it.",
+    "impact": "neutral",
+    "symbols": [
+     "MU",
+     "NVDA"
+    ],
+    "sources": [
+     "https://247wallst.com/investing/2026/12/17/live-microns-q1-2027-earnings-tonight-could-determine-whether-the-ai-stock-rally-has-legs/"
+    ]
+   },
+   {
+    "headline": "BTC up about 5% to $46.1k with tech and a weaker dollar; ETH +9.7% to $1,491",
+    "detail": "The move tracks the Nasdaq rather than new crypto buying; large holders added about 46k BTC over five days.",
+    "impact": "positive",
+    "symbols": [
+     "BTC",
+     "ETH"
+    ],
+    "sources": [
+     "https://fool.com/investing/2026/12/17/why-bitcoin-is-up-today",
+     "https://crypto.news/bitcoin-price-45000-etf-outflows-40000-risk/"
+    ]
+   },
+   {
+    "headline": "Spot BTC ETFs had a fifth straight day of outflows ($282m on 16 Dec, $1.06bn since 10 Dec)",
+    "detail": "Institutional demand is still leaving, and Polymarket gave a 38% chance of BTC dipping to $40k this month.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://crypto.news/bitcoin-price-45000-etf-outflows-40000-risk/",
+     "https://www.tradingpedia.com/2026/12/17/cryptos-tick-higher-as-etf-outflows-top-1b-in-5-days/"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: we will not chase a 5% two-day chip rally before Micron's numbers, so we hold 28% cash. Crypto: BTC is only just over $46k on one day's bounce with ETF outflows, so we wait for daily closes above it and positive flows before adding.",
+  "id": "R0034",
+  "ts": "2026-12-17T20:43:05Z"
  }
 ]
