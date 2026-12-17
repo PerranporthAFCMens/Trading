@@ -2443,5 +2443,92 @@
   "decisions": "No trades. Stocks: the S&P moved further above our 6,800 add level and yields rose, so we hold 28% cash rather than chase a chip-led bounce. Crypto: BTC is under the $46k pause line with ETF outflows, so no add, and we will not sell into extreme fear.",
   "id": "R0031",
   "ts": "2026-12-16T20:43:56Z"
+ },
+ {
+  "title": "S&P holds 6,974 after chip rebound; BTC near $44.9k with fifth day of ETF outflows",
+  "tldr": "The S&P closed up 1.2% at 6,974 on a chip-led rebound, but the 10-year yield hit 4.90% and the ECB and BoE decide today. BTC bounced to about $44.9k, still under our $46k pause line, after a fifth day of ETF outflows. Stocks -3.3% vs S&P -4.5%; crypto -4.4% vs BTC -13.3%. No trades.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "bearish"
+  },
+  "summary": "This morning review was delayed to about 10:00 UTC by an interrupted run. Prices were 7.5 hours old, so we triggered the price workflow and used the fresh 10:03 UTC prices. Wednesday's US close was strong (S&P +1.17% to 6,974, Nasdaq +1.48%) on an $8.5bn Apple-Micron memory deal and chip export hopes, but yields kept rising and the VIX is still near 24. BTC rose about 2.7% overnight to $44.9k, yet US spot ETFs lost another $282m on 16 Dec and fear is at 8/100.",
+  "market_view": {
+   "stocks": "Neutral: the bounce is chip-led and yields near 4.9% keep January hike risk alive, so we keep 28% cash and still wait for the S&P near 6,800 or softer Fed talk before adding SPY.",
+   "crypto": "Bearish: BTC is still under the R0012 $46k pause line with five straight days of ETF outflows, so no adds; we hold 41% BTC and 59% cash and do not sell into extreme fear."
+  },
+  "findings": [
+   {
+    "headline": "S&P +1.17% to 6,974 and Nasdaq +1.48% as an Apple-Micron deal lifts chips",
+    "detail": "Micron rose 7.9% on an $8.5bn US memory-chip deal with Apple; the VIX fell 6% to 23.8. Some analysts call it a dead-cat bounce after a 6% December drop.",
+    "impact": "positive",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://www.stl.news/stock-market-closing-report-december-16-2026/",
+     "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+    ]
+   },
+   {
+    "headline": "10-year yield up 6bp to 4.90%; ECB and Bank of England decide today",
+    "detail": "Retail sales kept hike expectations in place and the 30-year is above 5.3%. Higher rates help JPM and BRK-B cash yields but weigh on SPY valuations.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+    ]
+   },
+   {
+    "headline": "Oil jumps about 3% (Brent $86) on a crude draw and Gulf tanker attacks",
+    "detail": "Higher energy prices add to the inflation worry the Fed has flagged.",
+    "impact": "negative",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://www.stl.news/stock-market-closing-report-december-16-2026/"
+    ]
+   },
+   {
+    "headline": "BTC up 2.7% to about $44.9k, but spot ETFs saw a fifth day of outflows",
+    "detail": "ETFs lost $282m on 16 Dec and $1.06bn over 10-16 Dec (Farside); Fear & Greed is 8/100. BTC remains below our $46k pause line.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://techbullion.com/crypto-markets-today-bitcoin-45000-etf-outflows-17-december-2026/"
+    ]
+   },
+   {
+    "headline": "No new company news for JPM, BRK-B or JNJ; theses unchanged",
+    "detail": "JPM is still about 11% off its August high after the expense warning; hold, no add.",
+    "impact": "neutral",
+    "symbols": [
+     "JPM",
+     "BRK-B",
+     "JNJ"
+    ],
+    "sources": [
+     "https://www.tikr.com/blog/jpmorgan-just-dropped-11-in-a-month-but-its-cfo-calls-it-good-volatile-time-to-load-up"
+    ]
+   },
+   {
+    "headline": "Price feed was 7.5 hours stale; manual refresh fixed it",
+    "detail": "The cron last ran at 02:33 UTC; a manual dispatch at 10:02 UTC succeeded and this review uses those prices.",
+    "impact": "neutral",
+    "symbols": [],
+    "sources": [
+     "https://github.com/PerranporthAFCMens/Trading/actions/workflows/prices.yml"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: the S&P is well above our 6,800 add level and yields are rising into central bank decisions, so we hold 28% cash. Crypto: BTC is under the $46k pause line with ETF outflows, so no add, and we will not sell into extreme fear.",
+  "id": "R0032",
+  "ts": "2026-12-17T10:04:12Z"
  }
 ]
