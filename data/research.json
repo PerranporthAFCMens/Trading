@@ -2530,5 +2530,84 @@
   "decisions": "No trades. Stocks: the S&P is well above our 6,800 add level and yields are rising into central bank decisions, so we hold 28% cash. Crypto: BTC is under the $46k pause line with ETF outflows, so no add, and we will not sell into extreme fear.",
   "id": "R0032",
   "ts": "2026-12-17T10:04:12Z"
+ },
+ {
+  "title": "S&P +2.2% to 7,127 on chip rally; BoE holds, ECB hikes; BTC $45.4k just under pause line",
+  "tldr": "The S&P jumped 2.2% to 7,127 as chips rallied again, while the ECB hiked and the BoE held 5-4. BTC rose 3% to $45.4k, still just under our $46k pause line after five days of ETF outflows. Stocks -1.9% vs S&P -2.0%; crypto -3.9% vs BTC -12.1%. No trades.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "bearish"
+  },
+  "summary": "Prices were 5.5 hours old at the start, so we triggered the price workflow and used fresh 15:41 UTC prices. US stocks had a second strong day (S&P +2.2%, Nasdaq about +3%, Nvidia +8%) on chip export hopes, with Micron reporting after the close. Yields kept climbing (10-year near 4.97%) and the ECB raised rates a week after the Fed, while the BoE surprised with a 5-4 hold at 4%. BTC rebounded from $42.5k on short covering, but ETF outflows ran to $1.06bn over five days and fear is 8/100. The rally has closed our lead over the S&P to almost nothing.",
+  "market_view": {
+   "stocks": "Neutral: the chip-led rally is strong but rising yields and a global hiking cycle cap it, so we keep 28% cash and will not chase SPY 5% above our 6,800 add level.",
+   "crypto": "Bearish: BTC is still below the $46k pause line and ETF flows are negative, so no adds; we will reconsider if BTC holds above $46k with flows turning positive."
+  },
+  "findings": [
+   {
+    "headline": "S&P +2.2% to about 7,127 and Nasdaq +3% as Nvidia leads a second day of chip gains",
+    "detail": "The rally is tied to signs of US-China cooperation on chip exports; Micron reports after the close as the next test of AI demand.",
+    "impact": "positive",
+    "symbols": [
+     "SPY",
+     "NVDA"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+     "https://invezz.com/news/2026/12/17/dow-jones-rises-as-chip-stocks-rally-nvidia-gains-7/"
+    ]
+   },
+   {
+    "headline": "ECB hikes 25bp to a 2.75% deposit rate, a week after the Fed's hike; 10-year yield near 4.97%",
+    "detail": "A global tightening cycle keeps pressure on valuations even as stocks rally; jobless claims fell to 181k, a strong labour reading.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "TLT"
+    ],
+    "sources": [
+     "https://qz.com/bank-england-holds-rate-ecb-raises-121726",
+     "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    ]
+   },
+   {
+    "headline": "Bank of England surprises by holding at 4% in a 5-4 vote; four members wanted 4.25%",
+    "detail": "Markets expected a hike; the hold is mildly helpful for risk appetite but the split shows UK tightening is still close.",
+    "impact": "neutral",
+    "symbols": [],
+    "sources": [
+     "https://qz.com/bank-england-holds-rate-ecb-raises-121726",
+     "https://unusualwhales.com/news/bank-of-england-holds-bank-rate-split-vote-2026-12-17"
+    ]
+   },
+   {
+    "headline": "BTC rebounds to about $45.4k on short covering, but spot ETFs lost $282m on 16 Dec (five days, $1.06bn)",
+    "detail": "Liquidations were 87% shorts and open interest fell, a sign of shorts closing rather than new buying; fear and greed is 8/100.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://invezz.com/news/2026/12/17/bitcoin-price-today-rebounds-highest-since-tuesday-despite-etf-outflows/"
+    ]
+   },
+   {
+    "headline": "Holdings: JPM +2.2% with banks, BRK-B flat, JNJ -1.1% as money rotates from defensives into tech",
+    "detail": "JPM is still about 19% off its August high; JNJ's raised growth targets from early December still support the thesis. Nothing changes our reasons for holding.",
+    "impact": "neutral",
+    "symbols": [
+     "JPM",
+     "BRK-B",
+     "JNJ"
+    ],
+    "sources": [
+     "https://www.mitrade.com/au/insights/stock-analysis/us-stocks/beincrypto-JPM-202612151148",
+     "https://247wallst.com/investing/2026/12/09/johnson-johnson-just-raised-its-growth-target-through-2032/"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: the S&P is 5% above our 6,800 add level and yields are rising, so we hold 28% cash rather than chase. Crypto: BTC is still under the $46k pause line with ETF outflows, so no add, and we will not sell into extreme fear.",
+  "id": "R0033",
+  "ts": "2026-12-17T15:43:54Z"
  }
 ]
