@@ -2854,5 +2854,86 @@
   "decisions": "No trades. Stocks: the S&P is 7% above our 6,800 add level with yields near 5%, so we hold 27% cash rather than chase. Crypto: BTC is still under the $46k pause line with weak ETF demand, so no add, and we will not sell into extreme fear.",
   "id": "R0036",
   "ts": "2026-12-18T15:42:53Z"
+ },
+ {
+  "title": "Broadest rally of 2026: S&P +1.5% to 7,301; BTC bounces to $45.8k, still under $46k",
+  "tldr": "The S&P rose about 1.5% to 7,301 in its broadest rally of the year as traders looked past Micron. BTC bounced 2% to $45.8k, still just under our $46k pause line, with ETF outflows unresolved. Stocks -0.7% vs S&P 0.0%; crypto -3.7% vs BTC -11.7%. No trades.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "bearish"
+  },
+  "summary": "Prices refreshed at 19:02 UTC, two hours before the US close. More than 440 S&P stocks were up as record quad-witching expiry passed, consumer sentiment hit a 10-month high and the 10-year yield eased to 4.98%. All four holdings rose (JPM +1.5%, BRK-B +1.3%, SPY +1.1%, JNJ +0.7%), but we lag the S&P because 27% cash sat out the rally. BTC bounced on short covering after the Bank of Japan hiked; ETH jumped 4.5% to $1,500. No company news for JPM, BRK-B or JNJ.",
+  "market_view": {
+   "stocks": "Neutral: the S&P is now about 7% above our 6,800 add level after three up days, and yields near 5% cap upside, so we keep cash and wait for a pullback rather than chase.",
+   "crypto": "Bearish: BTC is close to $46k but has not closed above it, and analysts flag $47k as resistance with ETF outflows persisting; we add only on daily closes above $46k with inflows."
+  },
+  "findings": [
+   {
+    "headline": "S&P +1.3-1.5% in its broadest rally of 2026, with 440+ stocks up on quad-witching Friday",
+    "detail": "Traders shrugged off Micron's weak outlook; the expiry was the largest ever at about $7.6tn, and December consumer sentiment rose to a 10-month high (Bloomberg via Swissinfo, 18 Dec).",
+    "impact": "positive",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BRK-B",
+     "JNJ"
+    ],
+    "sources": [
+     "https://www.swissinfo.ch/eng/stocks-rise-with-s&p-500-on-broadest-rally-of-2026:-markets-wrap/92564074",
+     "https://finwire.io/news/stock-markets-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis"
+    ]
+   },
+   {
+    "headline": "10-year yield eases slightly to 4.98%, still close to 5%",
+    "detail": "High yields keep a lid on valuations but support bank margins for JPM (Swissinfo, 18 Dec).",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "JPM"
+    ],
+    "sources": [
+     "https://www.swissinfo.ch/eng/stocks-rise-with-s&p-500-on-broadest-rally-of-2026:-markets-wrap/92564074"
+    ]
+   },
+   {
+    "headline": "Bank of Japan hikes and signals more; BTC bounces above $45k on short covering",
+    "detail": "BoJ's Ueda said policy changes will be considered at every meeting; BTC reclaimed $45k after the decision (Swissinfo; CryptoBreaking, 18 Dec).",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.swissinfo.ch/eng/stocks-rise-with-s&p-500-on-broadest-rally-of-2026:-markets-wrap/92564074",
+     "https://www.cryptobreaking.com/bitcoin-surges-back-above-45k/"
+    ]
+   },
+   {
+    "headline": "FXStreet warns the BTC bounce may be a 'fake pump' into $47k resistance",
+    "detail": "BTC $45.6k at 18:15 UTC; a rejection at $47k and a slip below $44k could open $40k, and only a high-volume hold above $47-48k changes that (FXStreet, 18 Dec).",
+    "impact": "negative",
+    "symbols": [
+     "BTC",
+     "ETH"
+    ],
+    "sources": [
+     "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-relief-bounce-a-fake-weekend-pump-ahead-towards-47k-before-pre-christmas-pressure-202612181815"
+    ]
+   },
+   {
+    "headline": "Spot BTC ETFs lost $1.06bn over five sessions to 16 Dec; sentiment index at 14, extreme fear",
+    "detail": "FBTC and IBIT led outflows of $281.6M on 16 Dec (crypto.news, 17 Dec); we have no confirmed flow figure for 18 Dec yet.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows/",
+     "https://theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: we will not chase a third up day with the S&P 7% above our 6,800 add level, so we hold 27% cash. Crypto: BTC at $45.8k has not closed above $46k and ETF outflows continue, so no add, and we will not sell into extreme fear.",
+  "id": "R0037",
+  "ts": "2026-12-18T20:42:19Z"
  }
 ]
