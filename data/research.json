@@ -2772,5 +2772,87 @@
   "decisions": "No trades. Stocks: we will not chase a 4% two-day jump into a soft Micron reaction and rising yields, so we hold 27% cash. Crypto: BTC is back under the $46k pause line with six days of ETF outflows, so no add, and we will not sell into extreme fear.",
   "id": "R0035",
   "ts": "2026-12-18T07:42:39Z"
+ },
+ {
+  "title": "Quad-witching Friday: S&P edges to 7,254 despite Micron slide; BTC stuck near $44.8k",
+  "tldr": "The S&P is up 0.8% to about 7,254 on quad-witching Friday even as Micron fell ~10% on soft guidance and the 10-year yield neared 5%. BTC is flat at $44.8k, under our $46k pause line. Stocks -1.0% vs S&P -0.6%; crypto -4.5% vs BTC -13.5%. No trades.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "bearish"
+  },
+  "summary": "Prices were refreshed at 15:42 UTC, about an hour into US trading. Futures were slightly lower before the open as Micron and Nike fell after results, but the S&P turned higher, led by energy and staples while chips lagged. The 10-year Treasury yield rose to nearly 5%, which keeps pressure on growth stocks and supports banks. BTC remains in a $43.8k-45.5k range with no clear support and extreme fear; ETH bounced 2.4% to $1,469. No company news for JPM, BRK-B or JNJ.",
+  "market_view": {
+   "stocks": "Neutral: the S&P is about 7% above our 6,800 add level after a sharp rally, and near-5% yields cap upside, so we keep 27% cash and wait for a pullback.",
+   "crypto": "Bearish: BTC failed at $45.5k again and sits under the $46k pause line with ETF demand weak; we add only on daily closes above $46k with inflows, and we will not sell into extreme fear."
+  },
+  "findings": [
+   {
+    "headline": "S&P +0.8% to about 7,254 on quad-witching Friday after Thursday's biggest gain since 23 Nov",
+    "detail": "Energy and staples led while tech lagged; options expiry may add volatility into the close (247 Wall St, 18 Dec 10:09 ET).",
+    "impact": "positive",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://247wallst.com/investing/2026/12/18/sp-500-today-what-investors-need-to-know-at-the-stock-markets-open/"
+    ]
+   },
+   {
+    "headline": "Micron falls about 10% on cautious guidance; Nike drops on a China sales slump",
+    "detail": "Micron flagged export controls, weaker China consumer demand and stricter data-centre rules; Nike missed revenue estimates (Reuters via WHBL, 18 Dec).",
+    "impact": "negative",
+    "symbols": [
+     "MU",
+     "NKE",
+     "NVDA"
+    ],
+    "sources": [
+     "https://whbl.com/2026/12/18/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results/"
+    ]
+   },
+   {
+    "headline": "10-year Treasury yield nears 5%, and November inflation keeps Fed hike bets alive",
+    "detail": "Higher yields weigh on chips but help bank margins (JPM); the VIX fell to about 20 from a November peak near 36.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM"
+    ],
+    "sources": [
+     "https://247wallst.com/investing/2026/12/18/sp-500-today-what-investors-need-to-know-at-the-stock-markets-open/",
+     "https://whbl.com/2026/12/18/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results/"
+    ]
+   },
+   {
+    "headline": "BTC stalls under $45.5k and dipped to $43.8k overnight; sentiment is in extreme fear",
+    "detail": "FXStreet sees no firm daily support and resistance near $48k; ETH is holding about $1,400-1,470 (18 Dec).",
+    "impact": "negative",
+    "symbols": [
+     "BTC",
+     "ETH"
+    ],
+    "sources": [
+     "https://fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-and-xrp-recovery-stalls-amid-sticky-risk-off-sentiment-202612181110",
+     "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron",
+     "https://www.cryptotimes.io/2026/12/18/bitcoin-price-today-btc-drops-below-45k-amid-extreme-fear-in-the-crypto-market/"
+    ]
+   },
+   {
+    "headline": "Holdings: BRK-B +1.3%, JPM +1.0%, JNJ +0.2%; no company news",
+    "detail": "Theses unchanged: rate-sensitive financials benefit from high yields and JNJ stays our defensive ballast; BRK-B is now in profit.",
+    "impact": "neutral",
+    "symbols": [
+     "JPM",
+     "BRK-B",
+     "JNJ"
+    ],
+    "sources": [
+     "https://247wallst.com/investing/2026/12/18/sp-500-today-what-investors-need-to-know-at-the-stock-markets-open/"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: the S&P is 7% above our 6,800 add level with yields near 5%, so we hold 27% cash rather than chase. Crypto: BTC is still under the $46k pause line with weak ETF demand, so no add, and we will not sell into extreme fear.",
+  "id": "R0036",
+  "ts": "2026-12-18T15:42:53Z"
  }
 ]
