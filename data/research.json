@@ -2935,5 +2935,85 @@
   "decisions": "No trades. Stocks: we will not chase a third up day with the S&P 7% above our 6,800 add level, so we hold 27% cash. Crypto: BTC at $45.8k has not closed above $46k and ETF outflows continue, so no add, and we will not sell into extreme fear.",
   "id": "R0037",
   "ts": "2026-12-18T20:42:19Z"
+ },
+ {
+  "title": "BTC pops above $47k on thin weekend trade; S&P ended week +3% at 7,301",
+  "tldr": "BTC is up 3% to $47.1k on Saturday, above our $46k pause line for the first time in days, but on record leverage, thin weekend volume and only a tiny ETF inflow. US markets are shut after a 3%+ week. No trades: we want a daily close above $46k first.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Prices refreshed at 07:42 UTC. The S&P closed Friday at 7,301 (+1.46%), with the Dow at 49,575 and the Nasdaq +1.9%, for a 3%+ weekly gain; VIX fell to 17.4 and the 10-year finished at 4.98%. Overnight BTC reached $47.2k and ETH $1,562. Futures open interest is in the 97th percentile of its one-year range, so the move could be a short squeeze that reverses. There was no company news for JPM, BRK-B or JNJ. Next week is holiday-shortened.",
+  "market_view": {
+   "stocks": "Neutral: the S&P is about 7% above our 6,800 add level after a strong week, and yields near 5% cap upside, so we keep 27% cash and wait for a pullback.",
+   "crypto": "Neutral (up from bearish): BTC has reclaimed $46k, but the move is leveraged and happening at the weekend; a daily close above $46k with ETF inflows would trigger the next staged add."
+  },
+  "findings": [
+   {
+    "headline": "S&P closed the week at 7,301 (+1.46% Fri), up 3%+ on the week; VIX down to 17.4",
+    "detail": "Dow 49,575, Nasdaq 24,888 (+1.9%) on record quad-witching expiry; 10-year yield closed at 4.98% (Vista Partners weekly summary, 18 Dec).",
+    "impact": "positive",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BRK-B",
+     "JNJ"
+    ],
+    "sources": [
+     "https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p/",
+     "https://www.swissinfo.ch/eng/stocks-rise-with-s&p-500-on-broadest-rally-of-2026:-markets-wrap/92564074"
+    ]
+   },
+   {
+    "headline": "Fed under Warsh weighs overhauling or scrapping the dot plot; changes expected in 2027",
+    "detail": "Bowman called the dots a distraction; task forces report from the January FOMC. No rate implication yet (Vista Partners, 18 Dec).",
+    "impact": "neutral",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p/"
+    ]
+   },
+   {
+    "headline": "BTC jumps 3% to about $47.1k on Saturday, intraday high $47.2k; resistance at $47.8-48k",
+    "detail": "A daily close above $48k would open $50k; support is $44k then $42.5k (The Coin Republic, 19 Dec, 07:30 UTC).",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://thecoinrepublic.com/2026/12/19/bitcoin-price-jumps-above-47k-as-leverage-soars-is-50k-next",
+     "https://www.investing.com/news/cryptocurrency-news/bitcoin-rebounds-above-47k-as-miner-distress-and-capital-outflows-weigh-5083282"
+    ]
+   },
+   {
+    "headline": "Leverage is extreme: BTC futures open interest is in the 97th percentile, near 3% of market cap",
+    "detail": "Glassnode and CoinGlass data; a leveraged weekend move can reverse sharply via long liquidations (The Coin Republic, 19 Dec).",
+    "impact": "negative",
+    "symbols": [
+     "BTC",
+     "ETH"
+    ],
+    "sources": [
+     "https://thecoinrepublic.com/2026/12/19/bitcoin-price-jumps-above-47k-as-leverage-soars-is-50k-next"
+    ]
+   },
+   {
+    "headline": "Spot BTC ETFs show a preliminary $12.6M inflow on 18 Dec after six outflow days",
+    "detail": "Led by BlackRock (~$18.6M), not yet confirmed by Farside; about $1.15bn left in the six sessions to 17 Dec.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://thecoinrepublic.com/2026/12/19/bitcoin-price-jumps-above-47k-as-leverage-soars-is-50k-next",
+     "https://theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: markets are closed and nothing changed since Friday, so we keep 27% cash. Crypto: BTC is above $46k intraday but has not yet closed a day there and ETF inflows are tiny, so the next staged add waits for a daily close above $46k and confirmed inflows.",
+  "id": "R0038",
+  "ts": "2026-12-19T07:42:58Z"
  }
 ]
