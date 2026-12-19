@@ -3015,5 +3015,69 @@
   "decisions": "No trades. Stocks: markets are closed and nothing changed since Friday, so we keep 27% cash. Crypto: BTC is above $46k intraday but has not yet closed a day there and ETF inflows are tiny, so the next staged add waits for a daily close above $46k and confirmed inflows.",
   "id": "R0038",
   "ts": "2026-12-19T07:42:58Z"
+ },
+ {
+  "title": "BTC holds $47k after a short squeeze; ETF outflow streak ends with a trickle",
+  "tldr": "BTC is holding about $47.3k after a 6% squeeze that wiped out $313m of shorts, and spot ETFs took a small $12.6m inflow, ending six days of outflows. Friday still closed under $46k, so our add rule is not met. No trades; next week brings PCE inflation and a Christmas-short session.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Prices refreshed at 14:21 UTC. BTC $47,255 (+3.4% on Kraken's day) and ETH $1,561 (+3.1%). CoinDesk says the move was short covering: $171.6m of BTC and $141.8m of ETH shorts liquidated and BTC open interest down 1.7%. Spot BTC ETFs still lost about $902m on the week despite Friday's inflow. US markets are shut; next week has Wednesday's PCE (core seen 3.3% y/y), revised Q3 GDP and a Christmas Day closure, after the Fed's second 2026 hike. No fresh company news for JPM, BRK-B or JNJ.",
+  "market_view": {
+   "stocks": "Neutral: the S&P is about 7% above our 6,800 add level and still 8% below its October high, with a hot PCE print able to push 2027 hike bets higher, so we keep 27% cash.",
+   "crypto": "Neutral: a squeeze-driven move that cleared leverage is healthier than one built on it, but demand is still thin; we add only after a daily close above $46k plus real ETF inflows."
+  },
+  "findings": [
+   {
+    "headline": "BTC tops $47k as $313m of BTC and ETH shorts are liquidated",
+    "detail": "Up more than 6% in 24 hours with open interest falling, which points to short covering rather than new longs (CoinDesk, 19 Dec 12:39 UTC).",
+    "impact": "positive",
+    "symbols": [
+     "BTC",
+     "ETH"
+    ],
+    "sources": [
+     "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+    ]
+   },
+   {
+    "headline": "Spot BTC ETFs end a six-day outflow run with only $12.6m in, still -$902m on the week",
+    "detail": "Friday's inflow was led by Fidelity's FBTC; Thursday saw -$89m. Demand has stopped bleeding but has not returned (CryptoTicker citing SoSoValue/Farside, 19 Dec).",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://cryptoticker.io/en/bitcoin-price-tops-47000-as-etf-outflows-end-and-shorts-liquidated/"
+    ]
+   },
+   {
+    "headline": "Friday's daily close was about $45.7k, below our $46k add line",
+    "detail": "The move above $46k came overnight Saturday on thin weekend volume; our R0010 rule needs a full daily close above $46k with inflows.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://cryptoticker.io/en/bitcoin-price-tops-47000-as-etf-outflows-end-and-shorts-liquidated/"
+    ]
+   },
+   {
+    "headline": "Christmas week: PCE inflation Wednesday (core seen 3.3%), market shut Friday",
+    "detail": "The Fed hiked in December for the second time in 2026 and markets price about two more hikes in 2027; firm PCE could lift that and hit stocks in thin holiday volume (Reuters via Kitco, 18 Dec).",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM"
+    ],
+    "sources": [
+     "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: markets are closed and nothing changed since Friday, so we keep 27% cash ahead of PCE. Crypto: BTC is above $46k but has not closed a day there and ETF inflows are a trickle, so the staged add waits for a daily close above $46k with real inflows.",
+  "id": "R0039",
+  "ts": "2026-12-19T15:42:31Z"
  }
 ]
