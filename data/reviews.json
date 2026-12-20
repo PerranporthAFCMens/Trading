@@ -272,5 +272,69 @@
   ],
   "body_markdown": "**The week:** the Fed raised rates to 4.00-4.25% on 9 Dec and signalled two or more hikes in 2027. CPI matched forecasts on 10 Dec, but markets moved to price an ~80% chance of a January hike, and Thursday brought the S&P's worst day in weeks (about -2.9%). Friday stabilised on a chip bounce and an oil slump ([TheStreet](https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks)). Bitcoin swung between $46k and $50k and ended the week up about 3% in GBP, on course to end a record-tying nine-week losing run ([CoinAlertNews](https://coinalertnews.com/news/2026/12/11/bitcoin-losing-streak-record-risk)).\n\n**Holdings (GBP, week):** SPY -2.4%, BRK-B -2.9%, JNJ -2.9%, JPM -4.0%, BTC +4.1%.\n\n**Luck vs skill:** our lead over both benchmarks since start comes from holding cash while prices fell. That is a sensible risk choice, not proof of skill; this week's crypto lag shows the cost when prices rise. Not financial advice.",
   "ts": "2026-12-13T18:14:20Z"
+ },
+ {
+  "week": "2026-W51",
+  "period": {
+   "from": "2026-12-13T18:13:36.132786+00:00",
+   "to": "2026-12-20T18:13:36.132786+00:00"
+  },
+  "headline": "Cash cost us the stock rally: stocks -2.1 pts vs the S&P, crypto +1.3 pts vs Bitcoin",
+  "tldr": "Stocks +2.3% vs S&P +4.4%: 27% cash and a lagging JNJ missed the chip-led rally, and we now trail the index since start (-0.6% vs 0.0%). Crypto -0.9% vs Bitcoin -2.2%, ahead only because 58% is cash. No trades all week.",
+  "stats": {
+   "period": {
+    "from": "2026-12-13T18:13:36.132786+00:00",
+    "to": "2026-12-20T18:13:36.132786+00:00"
+   },
+   "portfolios": {
+    "stocks": {
+     "start_value": 4857.4,
+     "end_value": 4969.09,
+     "return_pct": 2.3,
+     "benchmark_return_pct": 4.36,
+     "excess_pct": -2.06,
+     "since_start_pct": -0.62,
+     "benchmark_since_start_pct": 0.04
+    },
+    "crypto": {
+     "start_value": 4887.95,
+     "end_value": 4841.94,
+     "return_pct": -0.94,
+     "benchmark_return_pct": -2.2,
+     "excess_pct": 1.26,
+     "since_start_pct": -3.16,
+     "benchmark_since_start_pct": -10.53
+    }
+   },
+   "trades": [],
+   "by_category": {}
+  },
+  "successes": [
+   "Crypto beat Bitcoin by 1.3 pts: 58% cash cushioned BTC's slide to $42.6k mid-week.",
+   "Since start crypto still leads BTC by 7.4 pts (-3.2% vs -10.5%).",
+   "Not trimming JPM (last week's plan) was right in hindsight: it bounced ~5% off Tuesday's low, though that was luck, not analysis.",
+   "Zero fees and no whipsaw trades while BTC swung $42.6k-$47.3k around our $46k line."
+  ],
+  "failures": [
+   "Stocks lagged the S&P by 2.1 pts: £1,350 cash (27%) sat out a 4.3% rally, the biggest up week since we started.",
+   "We lost the since-start lead on stocks: -0.6% vs S&P 0.0%; last week we led by 1.3 pts.",
+   "Our 6,800 S&P add level was dip-only; the index went 6,893 to 7,301 and we never had an upside trigger.",
+   "JNJ (-0.8%) failed as a hedge for a second week: money rotated out of defensives into chips.",
+   "The BTC ladder paused below $46k, so we bought nothing at $42.6k, then waited for confirmation above it. It bought neither the dip nor the bounce."
+  ],
+  "lessons": [
+   "Cash is a position, not a default: in a rising market it is an underweight bet against the index and needs its own reason and exit.",
+   "Every entry rule needs both a dip trigger and an upside or time trigger, or the book drifts by doing nothing.",
+   "Our edge on both books is almost entirely cash timing in a falling market; stock picks (JPM, BRK-B, JNJ) have added nothing vs SPY.",
+   "Mixing value and momentum in one BTC rule ('buy dips' but 'pause below $46k') leaves it unable to act in a choppy range."
+  ],
+  "next_week": [
+   "Stocks: if PCE (Wed) core is 3.3% or lower and the S&P holds 7,200, move about £700 of cash into SPY; else deploy it by 31 Dec unless the S&P falls under 7,000.",
+   "Stocks: JNJ gets one more week; sell it into SPY if it lags the S&P again, since the hedge thesis has not worked.",
+   "Crypto: keep the £300 add on a weekday close above $48k with ETF inflows, and add a £300 value tranche on a close below $41k.",
+   "Christmas-short week with thin volume: no new single-stock bets."
+  ],
+  "body_markdown": "**Stocks.** The S&P rose 4.3% in sterling terms, led by a two-day chip rally after Oracle's blowout (16-17 Dec) and the broadest rally of 2026 on Friday. We made 2.3%. SPY (+4.1%) and BRK-B (+3.7%) kept pace, JPM (+1.4%) lagged, JNJ (-0.8%) fell as money left defensives, and 27% cash earned nothing. We now trail the index since start.\n\n**Crypto.** BTC fell 1.9% (in GBP) after six straight days of spot ETF outflows (about $1.15bn), hitting $42.6k before a short squeeze to $47k. With 58% cash we lost 0.9% vs Bitcoin's 2.2%.\n\n**Honest read.** No trades in 25 reviews. Patience saved fees, but it also means our relative results are a cash-weight bet, not skill. Next week adds explicit deploy rules so cash stops being the default.\n\nSources: [Kitco week ahead](https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week), [FXStreet PCE preview](https://www.fxstreet.com/analysis/week-ahead-could-the-us-pce-report-fuel-a-last-minute-santa-rally-202612180934), [Swissinfo markets wrap](https://www.swissinfo.ch/eng/stocks-rise-with-s&p-500-on-broadest-rally-of-2026:-markets-wrap/92564074), [CoinDesk BTC squeeze](https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts).",
+  "ts": "2026-12-20T18:14:26Z"
  }
 ]
