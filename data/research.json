@@ -3141,5 +3141,71 @@
   "decisions": "No trades. Stocks: closed market, nothing new, keep 27% cash. Crypto: BTC is above $46k but slipping and ETF demand is unconfirmed, so the staged add waits for a weekday close above $46k with Monday's flows.",
   "id": "R0040",
   "ts": "2026-12-19T20:42:22Z"
+ },
+ {
+  "title": "Sunday morning: BTC eases to $46.6k, PCE and a short Christmas week ahead",
+  "tldr": "BTC drifted 1% lower overnight to $46.6k, still above our $46k line, with no fresh ETF or macro news over the weekend. US markets reopen Monday into PCE inflation on Wednesday and a Christmas-shortened week. No trades: we wait for a weekday close above $46k plus Monday's ETF flows.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Prices are fresh (06:37 UTC). BTC is $46,598, down 0.9% in 24h after the weekend squeeze to $47.3k; alts are 1-2% lower. Stocks are priced at Friday's close after a 3%+ week, with the S&P 500 at 7,301, still about 8% below its October high. Next week brings PCE (core expected 3.3% y/y), revised Q3 GDP, consumer confidence and a market holiday on Friday. With the Fed having hiked twice this year and about two more 2027 hikes priced, a hot PCE is the main risk to both books.",
+  "market_view": {
+   "stocks": "Neutral: the S&P is well above our 6,800 add level and a hot PCE could lift 2027 hike bets, so we keep 27% cash and wait for a pullback or a soft print.",
+   "crypto": "Neutral: BTC is holding above $46k but fading on thin weekend volume; the next staged add needs a weekday close above $46k with real ETF inflows."
+  },
+  "findings": [
+   {
+    "headline": "BTC slips 0.9% to $46.6k overnight, still above our $46k line",
+    "detail": "The weekend short squeeze is fading on thin volume; no new catalyst was reported Saturday night or Sunday morning.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
+     "https://blockchain.news/news/20261217-price-prediction-btc-bitcoin-holds-4510998-as-etf-inflows"
+    ]
+   },
+   {
+    "headline": "PCE inflation on Wednesday is the week's big test; core seen at 3.3%",
+    "detail": "Reuters says firmer inflation could push the market toward more than the two 2027 hikes already priced; markets shut Friday for Christmas.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week",
+     "https://www.fxstreet.com/analysis/week-ahead-could-the-us-pce-report-fuel-a-last-minute-santa-rally-202612180934"
+    ]
+   },
+   {
+    "headline": "Santa Claus rally window opens Thursday, but the S&P is still 8% off its high",
+    "detail": "Seasonals are mildly supportive into early January; thin holiday volume can exaggerate moves either way.",
+    "impact": "positive",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
+    ]
+   },
+   {
+    "headline": "5% Treasury yields keep competing with crypto for money",
+    "detail": "Risk-free yields near 5% remain a headwind for BTC demand and explain why ETF inflows are still a trickle.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://cryptobriefing.com/bitcoin-demand-reportedly-wanes-amid-5-risk-free-us-treasury-yields/"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: markets are closed and nothing changed since Friday, so we keep 27% cash into PCE. Crypto: BTC is above $46k but drifting lower at the weekend; the staged add waits for a weekday close above $46k plus Monday's ETF flows.",
+  "id": "R0041",
+  "ts": "2026-12-20T07:43:01Z"
  }
 ]
