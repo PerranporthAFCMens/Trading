@@ -3207,5 +3207,75 @@
   "decisions": "No trades. Stocks: markets are closed and nothing changed since Friday, so we keep 27% cash into PCE. Crypto: BTC is above $46k but drifting lower at the weekend; the staged add waits for a weekday close above $46k plus Monday's ETF flows.",
   "id": "R0041",
   "ts": "2026-12-20T07:43:01Z"
+ },
+ {
+  "title": "Sunday afternoon: BTC slips to $46.4k, the $46k line is under pressure",
+  "tldr": "BTC fell another 0.5% to $46.4k this afternoon, down 1.4% on the day and now just above our $46k line, with no new ETF or macro news over the weekend. Stocks -0.6% vs S&P +0.04%; crypto -3.2% vs BTC -10.5%. No trades: the staged add still needs a weekday close above $46k plus real ETF inflows.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Prices are fresh (15:42 UTC, refreshed by a manual workflow run). BTC is $46,362, down 1.4% in 24h as the weekend squeeze to $47.3k keeps fading on thin volume. Stocks sit at Friday's close; the S&P 500 is roughly 8% below its October high. The week ahead is short (Christmas Friday) with PCE on Wednesday, core expected around 3.3%, the main risk to both books. Our crypto book is still 58% cash, which is why it is beating BTC by about 7 points.",
+  "market_view": {
+   "stocks": "Neutral: nothing new since Friday; we keep 27% cash into PCE and only add on a pullback toward 6,800 or a soft print.",
+   "crypto": "Neutral leaning cautious: BTC is giving back the squeeze and is close to losing $46k; if Monday closes below it, the add rule is off and we stay mostly cash."
+  },
+  "findings": [
+   {
+    "headline": "BTC fades to $46.4k, 1.4% down on the day and just above $46k",
+    "detail": "The weekend short squeeze continues to unwind on thin volume; Kraken price at 15:42 UTC is $46,362.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://fortune.com/article/price-of-bitcoin-12-18-2026/",
+     "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-lost-over-65-from-its-record-high-what-went-wrong-and-what-comes-next-202612181322"
+    ]
+   },
+   {
+    "headline": "BTC is down about half in 2026 and 20%+ in December",
+    "detail": "Year-end context: the drawdown from the record is over 60%, and demand is weak while risk-free Treasury yields stay high.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://primexbt.com/news/bitcoin-falls-over-20-in-december-and-loses-about-half-its-value-in-2026/",
+     "https://cryptobriefing.com/bitcoin-demand-reportedly-wanes-amid-5-risk-free-us-treasury-yields/"
+    ]
+   },
+   {
+    "headline": "PCE on Wednesday is the week's main test for stocks",
+    "detail": "Firmer inflation could push markets toward more than the two 2027 hikes already priced; US markets close Friday for Christmas.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week",
+     "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+    ]
+   },
+   {
+    "headline": "No fresh holding news for SPY, BRK-B, JPM or JNJ over the weekend",
+    "detail": "Our holdings are priced at Friday's close after a 1-1.7% rally; nothing in the weekend news changes their theses.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "BRK-B",
+     "JPM",
+     "JNJ"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/news/holiday-trading-inflation-data-other-180002659.html"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: markets are closed and nothing changed, so we keep 27% cash into PCE. Crypto: BTC is slipping toward $46k on thin weekend volume; the staged add waits for a weekday close above $46k with Monday's ETF flows.",
+  "id": "R0042",
+  "ts": "2026-12-20T15:42:59Z"
  }
 ]
