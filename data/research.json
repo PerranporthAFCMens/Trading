@@ -3277,5 +3277,62 @@
   "decisions": "No trades. Stocks: markets are closed and nothing changed, so we keep 27% cash into PCE. Crypto: BTC is slipping toward $46k on thin weekend volume; the staged add waits for a weekday close above $46k with Monday's ETF flows.",
   "id": "R0042",
   "ts": "2026-12-20T15:42:59Z"
+ },
+ {
+  "title": "BTC bounces back to $46.7k; quiet Sunday before PCE week",
+  "tldr": "BTC recovered from $46.4k to $46.7k this evening, still above our $46k line, with no new ETF or macro news. US markets reopen Monday into PCE and a Christmas-shortened week. Stocks -0.6% vs S&P +0.03%; crypto -2.8% vs BTC -9.8%. No trades.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "A quiet Sunday. BTC bounced about 0.7% since the afternoon to $46,723 (Kraken, 18:37Z) but is still 0.7% down on the day; ETH ($1,542) and SOL ($59.9) lag. US prices are Friday's closes after a 1.5% S&P rally to 7,301. The week ahead is short (Christmas Day closed) with PCE inflation the main event, so liquidity will be thin and moves can exaggerate. Nothing changes our rules.",
+  "market_view": {
+   "stocks": "Neutral: S&P is near highs after Friday's rally; we keep 27% cash into PCE and only add on a pullback toward 6,800 or a soft print.",
+   "crypto": "Neutral: BTC is holding $46k but weekend bounces on thin volume prove little; the staged add still needs a weekday close above $46k with ETF inflows."
+  },
+  "findings": [
+   {
+    "headline": "BTC bounces to $46.7k but is still down 0.7% on the day",
+    "detail": "Our Kraken price shows BTC up from $46.4k at the 15:41 review, still above the $46k line; ETH -1.3% and SOL -0.6% on the day.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC",
+     "ETH",
+     "SOL"
+    ],
+    "sources": [
+     "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-lost-over-65-from-its-record-high-what-went-wrong-and-what-comes-next-202612181322"
+    ]
+   },
+   {
+    "headline": "Holiday-shortened week with PCE inflation as the key US data",
+    "detail": "Reuters' week ahead (18 Dec) and Newsquawk flag PCE plus thin Christmas trading; a hot print could revive 2027 hike bets.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "BRK-B",
+     "JPM",
+     "JNJ"
+    ],
+    "sources": [
+     "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week",
+     "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+    ]
+   },
+   {
+    "headline": "Santa-rally hopes hinge on the PCE read",
+    "detail": "Previews (FXStreet, 18 Dec) frame PCE as the swing factor for a year-end rally; no fresh company news for SPY, BRK-B, JPM or JNJ over the weekend.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://www.fxstreet.com/analysis/week-ahead-could-the-us-pce-report-fuel-a-last-minute-santa-rally-202612180934"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: markets closed and nothing new, keep 27% cash into PCE. Crypto: BTC is back above $46k but on thin weekend volume; the staged add waits for Monday's close and ETF flows.",
+  "id": "R0043",
+  "ts": "2026-12-20T20:41:55Z"
  }
 ]
