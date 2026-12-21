@@ -3412,5 +3412,98 @@
   "decisions": "No trades. Stocks: US markets are not open yet and nothing changed, so we keep 27% cash into PCE. Crypto: BTC is exactly on $46k and ETF flows were negative, so the staged add rule (close above $46k plus inflows) is not met.",
   "id": "R0044",
   "ts": "2026-12-21T07:44:48Z"
+ },
+ {
+  "title": "BTC breaks below $46k to $45.1k; stocks edge up as 10-year tops 5%",
+  "tldr": "BTC fell 2.8% to $45.1k, below our $46k line, after $902m of ETF outflows last week; stocks rose 0.6% while the 10-year yield went back above 5% ahead of Wednesday's PCE. Stocks -0.4% vs S&P +0.6%; crypto -4.3% vs BTC -13.0%. No trades.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Prices were 6.5 hours stale at the start of this review (the hourly cron last ran 09:14 UTC), so I triggered the price workflow by hand and used the fresh 15:42 UTC prices. The S&P 500 is up about 0.6% into a Christmas-shortened week, but the 10-year Treasury yield is back above 5% and PCE on Wednesday could firm up hike expectations. Bitcoin slid through $46k to about $45.1k with sentiment in Extreme Fear (14) and $9.5bn of options expiring on Christmas Day.",
+  "market_view": {
+   "stocks": "Mild risk-on but rates are the headwind; we stay underweight the index with 27% cash until PCE shows the inflation path.",
+   "crypto": "BTC lost the $46k line we set for the staged add, so the add is off; $45k is the next support and a break would put the 2026 low back in play."
+  },
+  "findings": [
+   {
+    "headline": "S&P 500 up ~0.6% to start the Christmas week, led by Oracle and Nvidia",
+    "detail": "Dow +0.3%, Nasdaq +0.3% mid-morning; Oracle gained on AI optimism. Our SPY is up 0.5% today, BRK-B and JNJ slightly lower.",
+    "impact": "positive",
+    "symbols": [
+     "SPY",
+     "ORCL",
+     "NVDA"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+    ]
+   },
+   {
+    "headline": "10-year Treasury yield back above 5% before Wednesday's PCE and Q3 GDP",
+    "detail": "The 10-year hit 5.03% and the 30-year 5.40%; a hot PCE could cement two more hikes next year, which caps stock multiples but helps bank margins (JPM).",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "TLT"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+     "https://www.goodreturns.in/news/us-stock-market-today-live-december-21-us-stock-futures-live-dow-jones-live-nasdaq-s-p-500-monday-1555629.html"
+    ]
+   },
+   {
+    "headline": "Senate passes tighter chip export controls on China; House expected to act fast",
+    "detail": "Chip equipment suppliers fell on the news. We hold no chip stocks, so no direct impact.",
+    "impact": "neutral",
+    "symbols": [
+     "NVDA",
+     "ASML",
+     "AMD"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+     "https://aktiencheck.de/en/artikel/wall-street-heute-21-12-2026"
+    ]
+   },
+   {
+    "headline": "BTC falls through $46k to ~$45.1k after $902m of spot ETF outflows last week",
+    "detail": "Friday's small $12.6m inflow ended a six-day outflow run, but the weekend and Monday slide took BTC below our add trigger. Fear & Greed is 14 (Extreme Fear).",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026",
+     "https://financefeeds.com/bitcoin-price-45900-monday-worst-year-since-2022-etf-outflows-902-million-bull-51000-bear-42500/"
+    ]
+   },
+   {
+    "headline": "Ether ETFs end an 11-week outflow streak with $47.8m of inflows",
+    "detail": "A small positive, but ETH still fell about 4% today to ~$1,477; not enough to start a position.",
+    "impact": "neutral",
+    "symbols": [
+     "ETH"
+    ],
+    "sources": [
+     "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
+    ]
+   },
+   {
+    "headline": "$9.5bn of BTC options expire on Christmas Day, adding volatility risk",
+    "detail": "Large expiries in thin holiday trading can push price around; another reason to wait rather than add now.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: nothing changed in our holdings' stories and PCE is Wednesday, so we keep 27% cash. Crypto: BTC closed the staged-add condition by falling below $46k on outflows, so we hold 58% cash and wait for a reclaim of $46k with inflows, or signs of a bottom near the 2026 low.",
+  "id": "R0045",
+  "ts": "2026-12-21T15:44:24Z"
  }
 ]
