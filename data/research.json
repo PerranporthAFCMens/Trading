@@ -3505,5 +3505,88 @@
   "decisions": "No trades. Stocks: nothing changed in our holdings' stories and PCE is Wednesday, so we keep 27% cash. Crypto: BTC closed the staged-add condition by falling below $46k on outflows, so we hold 58% cash and wait for a reclaim of $46k with inflows, or signs of a bottom near the 2026 low.",
   "id": "R0045",
   "ts": "2026-12-21T15:44:24Z"
+ },
+ {
+  "title": "BTC slides to $44.5k on leverage and weak demand; S&P heads for a fourth gain",
+  "tldr": "BTC fell 4% to $44.5k as leveraged buyers were forced out and spot demand stayed weak. The S&P rose 0.6% despite a 5% 10-year yield, with PCE due Wednesday. Stocks -0.3% vs S&P +0.7%; crypto -4.8% vs BTC -14.0%. No trades: our 58% crypto cash is doing its job.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "bearish"
+  },
+  "summary": "Prices are from 20:42 UTC, about 18 minutes before the US close. Stocks and crypto are moving apart: the S&P 500 is on course for a fourth straight gain while BTC has lost 4% today. Glassnode sees weak spot buying alongside rising futures leverage, which makes further sharp moves more likely in thin holiday trading. Markets price a January Fed hike at about 83-85%, so Wednesday's PCE matters for both portfolios. We cut the crypto stance from neutral to bearish but kept the BTC position.",
+  "market_view": {
+   "stocks": "Neutral: the index is about 6% below its October high with yields near 5%, so we would rather see PCE before using the 27% cash.",
+   "crypto": "Bearish near term: BTC is below $46k with falling demand. Support to watch is $42.4k (last week's low), then $40.8k (the 2026 low)."
+  },
+  "findings": [
+   {
+    "headline": "BTC drops 4% to $44.5k as $211m of leveraged longs are wiped out",
+    "detail": "About $270m of crypto positions were liquidated in 24 hours, 78% of them bets on higher prices. ETH fell 5% and SOL 4.5% on our Kraken prices.",
+    "impact": "negative",
+    "symbols": [
+     "BTC",
+     "ETH",
+     "SOL"
+    ],
+    "sources": [
+     "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/"
+    ]
+   },
+   {
+    "headline": "Glassnode: spot demand is weak while leverage is still building",
+    "detail": "BTC futures open interest rose 2.4% in a week and options open interest hit a record in BTC terms, while ETFs lost roughly $0.9-1bn. That mix can amplify a fall.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/",
+     "https://www.fxstreet.com/cryptocurrencies/news/why-is-btc-falling-despite-the-stock-market-rebound-202612211324"
+    ]
+   },
+   {
+    "headline": "Strategy bought 1,500 BTC for $68.3m, and the price still fell",
+    "detail": "It paid $45,551 on average between 14 and 20 December and now holds 855,000 BTC. The purchase is small next to the $902m that left ETFs in the week to 18 December.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC",
+     "MSTR"
+    ],
+    "sources": [
+     "https://finwire.io/news/crypto-news/bitcoin-slips-from-weekend-high-as-strategy-triples-weekly-buy"
+    ]
+   },
+   {
+    "headline": "S&P 500 heads for a fourth straight gain despite a 5% 10-year yield",
+    "detail": "The index is up 0.6% on our late-session price and was within 6% of its record at midday. All four of our holdings are up on the day, led by JPM (+0.7%).",
+    "impact": "positive",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BRK-B",
+     "JNJ"
+    ],
+    "sources": [
+     "https://bnnbloomberg.ca/markets/2026/12/21/wall-street-rises-toward-a-4th-straight-gain"
+    ]
+   },
+   {
+    "headline": "Markets see an 83-85% chance of a January Fed hike as Trump talks up deep cuts",
+    "detail": "Oxford Economics (16 Dec) expects November PCE inflation at 3.7% with no easing in core, and hikes in January and March. That helps JPM's margins but weighs on valuations and BTC.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BTC"
+    ],
+    "sources": [
+     "https://www.benzinga.com/markets/equities/26/12/64329494/stock-market-today-dow-jones-sp-500-futures-rise-after-trump-calls-for-3-point-fed-rate-cut-nvda-ant-spcx-in-focus",
+     "https://www.oxfordeconomics.com/resource/us-pce-nowcast-broad-inflation-pressures-strengthen-case-for-january-rate-hike/"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: no new company news on our holdings, so we keep 27% cash into Wednesday's PCE. Crypto: no add below $46k without ETF inflows, and we are not selling into a liquidation move above support; a daily close below $42.4k would trigger a review of cutting the BTC position.",
+  "id": "R0046",
+  "ts": "2026-12-21T20:43:52Z"
  }
 ]
