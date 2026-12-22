@@ -3771,5 +3771,94 @@
   "decisions": "No trades. Stocks: we keep 27% cash because PCE lands tomorrow and a 0.5% dip is not enough of a discount to buy ahead of it. Crypto: BTC is between our add rule (close above $46k plus ETF inflows) and our $42.4k review level, so we hold.",
   "id": "R0048",
   "ts": "2026-12-22T15:43:59Z"
+ },
+ {
+  "title": "BTC pops above $46k on a short squeeze; chip rout ends the S&P's winning run",
+  "tldr": "BTC jumped 3.6% to $46.6k late on, helped by short sellers being forced out, but ETF money is still leaving, so our add rule is only half met. The S&P is down 0.5% on chips while JPM and BRK-B rose. Stocks -0.4% vs S&P 0.0%; crypto -3.0% vs BTC -10.2%. No trades before PCE.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Prices were 3.7 hours stale at the start, so I triggered the price workflow and used the fresh 20:42 UTC prices, about 18 minutes before the US close. Chip stocks fell hard on the export bill, but most defensive and consumer names rose. BTC broke above $46k within an hour, with no clear news behind it. That lifts our crypto stance from bearish to neutral, but one squeeze in thin holiday trading is not a confirmed turn. PCE inflation and final Q3 GDP are due Wednesday at 13:30 UK.",
+  "market_view": {
+   "stocks": "Neutral: the damage is concentrated in chips, which we own only through SPY. PCE tomorrow decides whether some of the 27% cash goes to work.",
+   "crypto": "Neutral, up from bearish: BTC is back above $46k, but we need a daily close there and ETF inflows to trust it. $48k is the top of Wintermute's holiday range; $42.4k is support."
+  },
+  "findings": [
+   {
+    "headline": "BTC jumps from $45.3k to above $46k in an hour as short sellers are squeezed",
+    "detail": "About $20.8m of bets against BTC were liquidated in the hour to 20:31 UK on three large exchanges. We found no news trigger, so the move could fade; BTC is at $46.6k on our price.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.tokenpost.com/news/investing/80738"
+    ]
+   },
+   {
+    "headline": "ETF money has not turned: $217m left on Monday, about $1.9bn so far in December",
+    "detail": "Tuesday's flows are not published yet. They are the missing half of our add rule, so we will check them at the next review.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-lose-217m-as-december-outflows-approach-2b/"
+    ]
+   },
+   {
+    "headline": "Wintermute expects BTC to stay between $42.5k and $48k over the holidays",
+    "detail": "About $9.5bn of BTC options expire on Christmas Day while US markets are shut. At $46.6k, BTC is nearer the top of that range than the bottom, a poor spot to chase.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.gncrypto.news/news/bitcoin-holds-near-45000-as-chip-stocks-slide-amid-etf-outflows/"
+    ]
+   },
+   {
+    "headline": "Chip stocks have their worst day since 4 December; Nvidia's credit rating is cut",
+    "detail": "The chip index was down 5.6% at midday on the export bill, and S&P Global Ratings cut Nvidia to AA- over governance risks. On our prices AMD is down 6.5% and Nvidia 4.6%.",
+    "impact": "negative",
+    "symbols": [
+     "NVDA",
+     "AMD",
+     "AVGO",
+     "SPY"
+    ],
+    "sources": [
+     "https://gvwire.com/2026/12/22/wall-street-retreats-on-chip-export-curbs-nvidia-extends-losses-on-sp-move/"
+    ]
+   },
+   {
+    "headline": "Our defensive picks held up: BRK-B +1.1%, JPM +0.5%, JNJ +0.1%",
+    "detail": "Most sectors outside tech rose, led by energy, while the S&P fell 0.5%. JPM rose even as Bank of America and Goldman Sachs fell; we found no company news behind it.",
+    "impact": "positive",
+    "symbols": [
+     "BRK-B",
+     "JPM",
+     "JNJ"
+    ],
+    "sources": [
+     "https://pro.thestreet.com/stock-market-today/2026-12-22"
+    ]
+   },
+   {
+    "headline": "JNJ was cut to 'strong sell' by Zacks, but most analysts still rate it a buy",
+    "detail": "The average target is $281.50 against a price near $255. JNJ is our weakest stock (-4.4%) and is below its 50-day average, so it is first in line for review if healthcare stops holding up.",
+    "impact": "negative",
+    "symbols": [
+     "JNJ"
+    ],
+    "sources": [
+     "https://www.marketbeat.com/instant-alerts/analyst-johnson-johnson-nyse-jnj-stock-gets-downgrade-from-zacks-research-2026-12-19/"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: we keep 27% cash until PCE lands tomorrow. Crypto: BTC is above $46k, but there is no daily close or ETF inflow yet, so we wait for both before adding; the $42.4k review level stands.",
+  "id": "R0049",
+  "ts": "2026-12-22T20:44:06Z"
  }
 ]
