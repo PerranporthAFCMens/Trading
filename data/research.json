@@ -3588,5 +3588,94 @@
   "decisions": "No trades. Stocks: no new company news on our holdings, so we keep 27% cash into Wednesday's PCE. Crypto: no add below $46k without ETF inflows, and we are not selling into a liquidation move above support; a daily close below $42.4k would trigger a review of cutting the BTC position.",
   "id": "R0046",
   "ts": "2026-12-21T20:43:52Z"
+ },
+ {
+  "title": "Another $217m leaves BTC ETFs; S&P makes it four gains in a row before PCE",
+  "tldr": "Spot bitcoin ETFs lost another $217m on Monday and BTC is stuck near $44.9k, so our add rule is still not met. The S&P closed up 0.66% for a fourth gain, with PCE inflation due Wednesday. Stocks -0.2% vs S&P +0.9%; crypto -4.4% vs BTC -13.2%. No trades.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "bearish"
+  },
+  "summary": "Prices were 6 hours stale at the start, so I triggered the price workflow and used the fresh 07:42 UTC prices. Alphabet and other large tech stocks led Monday's gain even as the 10-year yield closed just above 5%. Bitcoin funds went back to outflows after one small inflow on Friday, while ether funds took in money for a third day. Consumer confidence is due today at 15:00 UK, then PCE and the final Q3 GDP estimate on Wednesday at 13:30 UK.",
+  "market_view": {
+   "stocks": "Neutral into PCE: momentum is good, but a 5% 10-year yield and an 85% chance of a January hike limit the upside. Our 27% cash is costing us while the index rises.",
+   "crypto": "Bearish near term: BTC is below $46k and ETF money is still leaving. Support is $42.4k, then the 2026 low near $40.8k."
+  },
+  "findings": [
+   {
+    "headline": "Spot BTC ETFs lost $216.6m on Monday, ending a one-day pause",
+    "detail": "BlackRock's IBIT (-$102m) and Fidelity's fund (-$101m) made up most of it. Bitcoin ETFs have shed about $1.36bn since 10 December (published 22 Dec).",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://crypto.news/bitcoin-etf-outflows-ethereum-inflows-december-21/"
+    ]
+   },
+   {
+    "headline": "Ether ETFs took in $26.6m, a third straight day of inflows",
+    "detail": "The three days total $118.8m, but ETH is still down about 2% on our latest price at $1,453, so buyers are not yet moving the price.",
+    "impact": "neutral",
+    "symbols": [
+     "ETH"
+    ],
+    "sources": [
+     "https://crypto.news/bitcoin-etf-outflows-ethereum-inflows-december-21/"
+    ]
+   },
+   {
+    "headline": "S&P 500 closes up 0.66% at 7,349, its fourth gain in a row",
+    "detail": "The Dow rose 0.45% and the Nasdaq 0.52%. Early on Tuesday, Dow futures were slightly higher and Nasdaq 100 futures about 0.4% lower.",
+    "impact": "positive",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://www.atfxcapital.com/en/analysis/market-news/20261222-daily-market-highlight",
+     "https://www.goodreturns.in/news/dow-jones-futures-rise-nasdaq-futures-slip-sp-500-despite-us-stock-market-rally-wall-street-outlook-1555733.html"
+    ]
+   },
+   {
+    "headline": "Yields closed above 5% with an 85% chance of a January hike priced in",
+    "detail": "The 10-year ended at 5.01% and the 2-year at 4.85%. Higher rates can help JPM's margins and Berkshire's cash income, but weigh on share valuations and BTC.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "BTC",
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://www.atfxcapital.com/en/analysis/market-news/20261222-daily-market-highlight"
+    ]
+   },
+   {
+    "headline": "Wednesday's PCE is the week's main test: core seen near 3.3%, headline 3.7%",
+    "detail": "Q3 GDP growth is forecast at about 4.3%. Strong growth with sticky inflation would support the case for a January hike.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "BTC"
+    ],
+    "sources": [
+     "https://blog.e8markets.com/article/three-us-data-releases-that-could-move-markets-before-christmas"
+    ]
+   },
+   {
+    "headline": "Berkshire spent $308m more on Delta, taking its stake to about 10.6%",
+    "detail": "It bought 3.8m shares on 16-18 December. The sum is small for Berkshire and does not change our reason for holding it. We found no thesis-changing news for JPM or JNJ.",
+    "impact": "neutral",
+    "symbols": [
+     "BRK-B"
+    ],
+    "sources": [
+     "https://stockanalysis.com/news/berkshire-delta-stake-above-10-percent/"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: US markets are closed and PCE is a day away, so we keep 27% cash and will decide whether to put some into SPY after the data. Crypto: the add rule (close above $46k plus ETF inflows) is not met, and BTC is still above the $42.4k level that would trigger a review of cutting.",
+  "id": "R0047",
+  "ts": "2026-12-22T07:42:50Z"
  }
 ]
