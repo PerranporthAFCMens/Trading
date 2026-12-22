@@ -3677,5 +3677,99 @@
   "decisions": "No trades. Stocks: US markets are closed and PCE is a day away, so we keep 27% cash and will decide whether to put some into SPY after the data. Crypto: the add rule (close above $46k plus ETF inflows) is not met, and BTC is still above the $42.4k level that would trigger a review of cutting.",
   "id": "R0047",
   "ts": "2026-12-22T07:42:50Z"
+ },
+ {
+  "title": "Chip rout and weak confidence end the S&P's run; our defensives rise",
+  "tldr": "A chip export bill sank Nvidia and AMD, and US consumer confidence missed badly, so the S&P is down 0.5%. Our JPM, BRK-B and JNJ are all up. BTC is $45.6k, still under our $46k line. Stocks -0.5% vs S&P -0.1%; crypto -4.0% vs BTC -12.3%. No trades before Wednesday's PCE.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "bearish"
+  },
+  "summary": "Prices were 6.5 hours stale at the start, so I triggered the price workflow and used the fresh 15:42 UTC prices, about an hour into US trading. Selling is concentrated in chips: the Nasdaq 100 fund is down 1.5%, while healthcare, staples and energy are up. Weaker confidence and higher oil pull the Fed in opposite directions, which raises the stakes for PCE inflation and Q3 GDP on Wednesday at 13:30 UK. Bitcoin has steadied, but the latest ETF data still shows money leaving.",
+  "market_view": {
+   "stocks": "Neutral: the fall is mostly about chips, which we only own through SPY. Cash and defensives have narrowed our gap to the index to about 0.4 points.",
+   "crypto": "Bearish near term: BTC needs a close above $46k and ETF inflows to change our view. Support is $42.4k, then about $40.8k."
+  },
+  "findings": [
+   {
+    "headline": "Chip stocks sink as Congress passes a tighter AI export bill",
+    "detail": "The House passed it 331-0 and it now goes to President Trump. On our prices AMD is down 7.2%, Broadcom 4.2% and Nvidia 4.0%; we hold none directly, but SPY is down 0.5%.",
+    "impact": "negative",
+    "symbols": [
+     "NVDA",
+     "AMD",
+     "AVGO",
+     "SPY"
+    ],
+    "sources": [
+     "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+     "https://aroundprague.cz/en/news/us/stock-market-today-dow-slips-66-points-s-p-500-falls-0-8-and-nasdaq-drops-1-4"
+    ]
+   },
+   {
+    "headline": "US consumer confidence drops to 92.2, far below the 102 expected",
+    "detail": "November was revised down to 102.4. The Conference Board cited perceptions of weakening employment growth, a warning sign for growth and for bank lending (JPM).",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM"
+    ],
+    "sources": [
+     "https://www.investing.com/news/economic-indicators/us-consumer-confidence-falls-in-december-amid-stock-market-selloff-5100579"
+    ]
+   },
+   {
+    "headline": "Oil jumps about 3% to $93 Brent on Middle East attacks",
+    "detail": "The Houthis said they hit Saudi energy sites and Iran's Guards reported four tankers on fire in the Strait of Hormuz. Dearer oil would add to inflation just as the Fed weighs another hike.",
+    "impact": "negative",
+    "symbols": [
+     "XOM",
+     "CVX",
+     "XLE",
+     "SPY"
+    ],
+    "sources": [
+     "https://www.investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-5099288"
+    ]
+   },
+   {
+    "headline": "JNJ's cancer therapy Carvykti gets a rival as the FDA approves Gilead's Zenddmya",
+    "detail": "Carvykti partner Legend Biotech fell sharply, but JNJ is up 0.4%, which suggests investors see it as small for a company of its size. We will watch Carvykti sales, not sell on this.",
+    "impact": "negative",
+    "symbols": [
+     "JNJ"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/healthcare/articles/legend-biotech-plunges-fda-approves-142724507.html",
+     "https://www.investorideas.com/news/2026/biotech/12221-gilead-nasdaq-gild-climbs-on-fda-approval-of-zenddmya.asp"
+    ]
+   },
+   {
+    "headline": "BTC steadies at $45.6k, but fear is extreme and ETFs are still losing money",
+    "detail": "BTC is up 1.3% on our price. Fear & Greed is 12, and December ETF outflows are about $1.8-1.9bn. Trackers disagree on Monday's outflow ($115m or $217m), but both show money leaving.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://financefeeds.com/bitcoin-price-44771-tuesday-etf-outflows-return-fear-index-12-bull-51000-bear-40800/",
+     "https://www.cryptotimes.io/2026/12/22/bitcoin-price-today-btc-holds-45k-ahead-of-9-9b-christmas-options-expiry/"
+    ]
+   },
+   {
+    "headline": "About $9.9bn of crypto options expire around Christmas Day",
+    "detail": "Thin holiday trading could exaggerate moves either way, so we want a confirmed signal rather than a brief spike above $46k.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.cryptotimes.io/2026/12/22/bitcoin-price-today-btc-holds-45k-ahead-of-9-9b-christmas-options-expiry/"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: we keep 27% cash because PCE lands tomorrow and a 0.5% dip is not enough of a discount to buy ahead of it. Crypto: BTC is between our add rule (close above $46k plus ETF inflows) and our $42.4k review level, so we hold.",
+  "id": "R0048",
+  "ts": "2026-12-22T15:43:59Z"
  }
 ]
