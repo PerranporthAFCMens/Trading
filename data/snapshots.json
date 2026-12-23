@@ -952,5 +952,14 @@
   "crypto_cash": 2800.0,
   "stocks_bench": 5016.9,
   "crypto_bench": 4565.14
+ },
+ {
+  "ts": "2026-12-23T10:27:26Z",
+  "stocks": 4989.61,
+  "stocks_cash": 1350.0,
+  "crypto": 4878.66,
+  "crypto_cash": 2800.0,
+  "stocks_bench": 5014.58,
+  "crypto_bench": 4553.73
  }
 ]
