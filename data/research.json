@@ -3958,5 +3958,99 @@
   "decisions": "No trades. Stocks: US markets are closed and PCE is hours away, so the afternoon review decides whether some of the 27% cash goes into SPY. Crypto: we hold BTC and wait for a day of ETF inflows before adding; the $42.4k review level stands.",
   "id": "R0050",
   "ts": "2026-12-23T07:43:23Z"
+ },
+ {
+  "title": "Core inflation hits a three-year high, but the S&P holds steady; BTC gives back its spike",
+  "tldr": "Core PCE rose to 3.4% as expected but headline was a touch hot at 3.8%, so a January Fed hike is about 85% priced. The S&P is up 0.1% since Tuesday's close; BTC slid to $46.3k. Stocks +0.1% vs S&P +0.7%; crypto -3.1% vs BTC -10.4%. No trades: neither buy rule is met.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Prices were 5 hours stale at the start, so I triggered the price workflow and used the fresh 15:42 UTC prices, about an hour into US trading. Data caveat: today's stock 'day change' figures in the price feed compare with Monday's close, not Tuesday's, so they show the S&P down 0.3% when it is up 0.1% since Tuesday. Prices and portfolio values are not affected. Moves quoted here are measured from Tuesday's close in our own price file. US markets close early on Thursday and stay shut on Friday.",
+  "market_view": {
+   "stocks": "Neutral: growth is solid and shares absorbed the inflation data, but 10-year yields above 5% and a likely January hike limit the upside. The chip bill is a live risk in both directions.",
+   "crypto": "Neutral: BTC is only just above $46k and Tuesday's spike has mostly faded. We need ETF inflows, not another squeeze, before adding."
+  },
+  "findings": [
+   {
+    "headline": "Core PCE inflation rises to 3.4%, the highest since November 2023",
+    "detail": "That matched most forecasts, while headline PCE at 3.8% beat the 3.7% expected. It is not the soft reading that would have supported buying SPY today.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "BTC"
+    ],
+    "sources": [
+     "https://www.socialnews.xyz/2026/12/23/us-inflation-eases-to-3-8-in-november-as-core-pce-hits-highest-since-2023-economy-grew-4-3-in-q3"
+    ]
+   },
+   {
+    "headline": "Traders see about an 85% chance of a January Fed hike; 10-year yield tops 5%",
+    "detail": "The odds were 82.7% before the data, and a March hike is now better than even. Higher rates can help JPM's lending income and Berkshire's cash, but they weigh on share valuations.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://www.investing.com/news/economy-news/traders-bet-on-further-fed-rate-hikes-in-2027-5102429",
+     "https://unbiasedheadlines.com/article/10-year-treasury-yield-rises-above-502-after-november-pce-inflation-comes"
+    ]
+   },
+   {
+    "headline": "The US economy grew 4.3% in Q3 and shoppers kept spending in November",
+    "detail": "Growth was unrevised, and spending rose 0.4%, slightly above forecast. That eases some of the worry from Tuesday's weak confidence survey.",
+    "impact": "positive",
+    "symbols": [
+     "SPY",
+     "JPM"
+    ],
+    "sources": [
+     "https://www.socialnews.xyz/2026/12/23/us-inflation-eases-to-3-8-in-november-as-core-pce-hits-highest-since-2023-economy-grew-4-3-in-q3"
+    ]
+   },
+   {
+    "headline": "Trump casts doubt on the chip export bill as China weighs a rare earth ban",
+    "detail": "He has 10 days to sign or veto, and wants only Nvidia's top chips protected. Nvidia is up 0.5% since Tuesday's close, while TSMC is down 1.1% and Arm 1.4%.",
+    "impact": "neutral",
+    "symbols": [
+     "NVDA",
+     "TSM",
+     "ARM",
+     "SPY"
+    ],
+    "sources": [
+     "https://thenextweb.com/news/trump-chip-bill-blackwell-trade-war-china-rare-earths",
+     "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
+    ]
+   },
+   {
+    "headline": "BTC falls to $46.3k as Tuesday's spike fades and spot sellers take over",
+    "detail": "It is down 3.5% on the day on our price. ETFs lost $77m on Tuesday after $217m on Monday, and about $9.2bn of options expire on Christmas Day.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://thecurrencyanalytics.com/bitcoin/bitcoin-spot-sellers-overshadow-short-squeeze-december-316161",
+     "https://www.bitkub.com/en/blog/bitcoin-touches-496k-before-pulling-back-below-47k-j9vjvTo7JX6fdaZ1e4B4NJ"
+    ]
+   },
+   {
+    "headline": "Stifel trims its JNJ target to $252, just below today's price",
+    "detail": "It kept a hold rating, and the average target is still about $281. JNJ is up 0.5% since Tuesday's close but remains our weakest stock at -3.6%.",
+    "impact": "neutral",
+    "symbols": [
+     "JNJ"
+    ],
+    "sources": [
+     "https://www.marketbeat.com/instant-alerts/analyst-johnson-johnson-nyse-jnj-given-new-25200-price-target-at-stifel-nicolaus-2026-12-22/"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: PCE was not soft and holiday trading is thin, so we keep 27% cash and hold BRK-B, JPM and JNJ. Crypto: BTC has no ETF inflow day yet, so we hold; the $42.4k review level stands.",
+  "id": "R0051",
+  "ts": "2026-12-23T15:44:27Z"
  }
 ]
