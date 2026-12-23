@@ -4052,5 +4052,97 @@
   "decisions": "No trades. Stocks: PCE was not soft and holiday trading is thin, so we keep 27% cash and hold BRK-B, JPM and JNJ. Crypto: BTC has no ETF inflow day yet, so we hold; the $42.4k review level stands.",
   "id": "R0051",
   "ts": "2026-12-23T15:44:27Z"
+ },
+ {
+  "title": "Chips rebound lifts the S&P, but a growth tracker drops to 0.8%; BTC steadies near $47k",
+  "tldr": "Nvidia led a rebound, putting the S&P up 0.6% on the day, but the Atlanta Fed's growth estimate for this quarter fell to 0.8% while rate hikes loom. BTC is back at $47.2k. Stocks +0.3% vs S&P +1.1%; crypto -2.3% vs BTC -8.7%. No trades: neither buy rule is met.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Prices were 2.7 hours old at the start, so I triggered the price workflow and used the fresh 20:42 UTC prices, about 18 minutes before the US close. The price feed's stock 'day change' still compares with Monday's close, so moves quoted here are measured from Tuesday's close in our own price file; prices and portfolio values are not affected. Slowing growth with 3.4% core inflation is an awkward mix for shares. US markets close at 18:00 UK on Thursday and reopen on Monday.",
+  "market_view": {
+   "stocks": "Neutral: chips are recovering, but weaker growth, a likely January hike and a 10-year yield of 5.03% argue against chasing. Our 27% cash is costing us while the index rises.",
+   "crypto": "Neutral: BTC held up after the inflation data and is above $46k, but no ETF inflow day has been reported since 18 December and a large options expiry lands on Christmas Day."
+  },
+  "findings": [
+   {
+    "headline": "Atlanta Fed's growth estimate for this quarter falls to 0.8%, from over 3% a month ago",
+    "detail": "A weak November jobs report, a wider trade deficit and a housing slump drove it down. This is the main new risk since the last review, because the Fed is still expected to raise rates.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM"
+    ],
+    "sources": [
+     "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
+    ]
+   },
+   {
+    "headline": "Chips rebound: Nvidia is up 3.5% and the S&P 500 ETF 0.6% since Tuesday's close",
+    "detail": "Trump's doubts about the export bill helped, as did a reported plan by SpaceX to buy about $250bn of Nvidia chips next year. We own Nvidia only through SPY.",
+    "impact": "positive",
+    "symbols": [
+     "NVDA",
+     "SPY"
+    ],
+    "sources": [
+     "https://invezz.com/news/2026/12/23/why-nvidia-shares-are-rebounding-on-wednesday/",
+     "https://www.whec.com/ap-top-news/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week/"
+    ]
+   },
+   {
+    "headline": "Trump has until 1 January to act on the chip bill, which could become law without him",
+    "detail": "If he does nothing it is likely to become law. Congress passed it unanimously, but a veto override would need lawmakers back before the session ends on 3 January.",
+    "impact": "neutral",
+    "symbols": [
+     "NVDA",
+     "AMD",
+     "AVGO",
+     "SPY"
+    ],
+    "sources": [
+     "https://www.investing.com/news/stock-market-news/explainerafter-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-5102711"
+    ]
+   },
+   {
+    "headline": "New home sales drop 11% in November, far below forecasts",
+    "detail": "They ran at a 562,000 annual pace against 652,000 expected. Banks remain in a bear market, so slower growth tests our JPM case that higher rates help its profits; JPM is up 0.6% today and 2.2% below cost.",
+    "impact": "negative",
+    "symbols": [
+     "JPM"
+    ],
+    "sources": [
+     "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+     "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+    ]
+   },
+   {
+    "headline": "BTC recovers to $47.2k, but ETF money is still leaving on the latest figures",
+    "detail": "ETFs lost $77m on Tuesday and $217m on Monday; Wednesday's flows are not published yet. About $9.6bn of options, some 43% of open contracts, expire on 25 December.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://btc-pulse.com/bitcoin/bitcoin-etf-flows-december-2026/",
+     "https://finance.yahoo.com/markets/crypto/articles/bitcoin-faces-9-6-billion-143300205.html"
+    ]
+   },
+   {
+    "headline": "JNJ edges up 0.5% on a Texas court win and a new cancer drug deal",
+    "detail": "An appeals court dismissed some Tylenol-related claims, though others against Kenvue remain. JNJ is still our weakest stock at -3.6%.",
+    "impact": "positive",
+    "symbols": [
+     "JNJ"
+    ],
+    "sources": [
+     "https://kalkine.com/news/healthcare/johnson-johnson-nysejnj-stock-trading-slightly-higher-today-as-a-texas-court-ruling-and-a-cancer-drug-deal-draw-focus"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: we will not chase a chip bounce into thin holiday trading as growth estimates fall; JPM goes on watch, since its case weakens if the slowdown spreads to loans. Crypto: we wait for a day of ETF inflows before adding; the $42.4k review level stands.",
+  "id": "R0052",
+  "ts": "2026-12-23T20:43:05Z"
  }
 ]
