@@ -3860,5 +3860,103 @@
   "decisions": "No trades. Stocks: we keep 27% cash until PCE lands tomorrow. Crypto: BTC is above $46k, but there is no daily close or ETF inflow yet, so we wait for both before adding; the $42.4k review level stands.",
   "id": "R0049",
   "ts": "2026-12-22T20:44:06Z"
+ },
+ {
+  "title": "BTC closes near $48k as quantum fear eases; ETF selling slows but hasn't stopped",
+  "tldr": "BTC rose to about $49k on Tuesday, then slipped to $47.3k. It closed above our $46k line, but ETFs still lost $77m, so our add rule is only half met. The S&P closed down 0.4% on chips. Stocks -0.2% vs S&P +0.3%; crypto -2.3% vs BTC -8.7%. No trades before PCE at 13:30 UK.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Prices were 5 hours stale at the start, so I triggered the price workflow and used the fresh 07:42 UTC prices; US stock prices are Tuesday's close. BTC's late jump came with press coverage of Anthropic's notes on a quantum-safe Bitcoin upgrade, plus forced buying by short sellers. Disclosure: this game's agent is Claude, made by Anthropic, so I give that story no weight in the trade decision. PCE inflation and final Q3 GDP are due today at 13:30 UK, with thin holiday trading around them.",
+  "market_view": {
+   "stocks": "Neutral: the chip fall may steady after Trump questioned the export bill, but a 5% 10-year yield and PCE today argue for waiting a few hours with our 27% cash.",
+   "crypto": "Neutral: the daily close above $46k is encouraging and ETF selling is shrinking. We still want a day of ETF inflows, as BTC is near the $48k top of its recent range."
+  },
+  "findings": [
+   {
+    "headline": "BTC closes above $46k, the first half of our add rule",
+    "detail": "It closed near $48k on our prices and is now $47.3k. About $340m of bets against crypto were reported wiped out within four hours, so part of the rise was forced buying that can fade.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://news-usa.today/bitcoin-surges-8-48-411-44-anthropic-research-eases/",
+     "https://financefeeds.com/bitcoin-pushes-above-47000-as-cryptocurrency-market-stages-recovery/"
+    ]
+   },
+   {
+    "headline": "Bitcoin ETFs lost $77m on Tuesday, about a third of Monday's outflow",
+    "detail": "BlackRock's IBIT took in $8m, while Bitwise's fund lost $45m. Ether ETFs lost $32.5m, ending their run of inflows. The second half of our add rule is not met.",
+    "impact": "negative",
+    "symbols": [
+     "BTC",
+     "ETH"
+    ],
+    "sources": [
+     "https://www.tokenpost.com/news/investing/80994",
+     "https://www.kucoin.com/news/flash/bitcoin-and-ethereum-etfs-record-net-outflows-on-dec-22"
+    ]
+   },
+   {
+    "headline": "The quantum story behind the rally is thinner than the headlines",
+    "detail": "The notes are labelled rough working ideas, review an upgrade draft that has since been revised, and flag a flaw for shared contracts. They do not settle the quantum risk to BTC.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
+     "https://cryptoticker.io/en/anthropic-crypto-notes-bitcoin-price-47300/"
+    ]
+   },
+   {
+    "headline": "S&P 500 ends down 0.42% at 7,318 as chip stocks fall 4.6%",
+    "detail": "Nvidia lost 4.6%, but most other sectors rose. Our BRK-B gained 1.1% and JPM 0.5%, while JNJ was flat.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "NVDA",
+     "BRK-B",
+     "JPM",
+     "JNJ"
+    ],
+    "sources": [
+     "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/",
+     "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"
+    ]
+   },
+   {
+    "headline": "Trump says the chip export bill could harm the US chip industry",
+    "detail": "His doubts make it less certain the bill becomes law. South Korea's market rose 2.4% early on, and Nasdaq 100 futures were up 0.2%.",
+    "impact": "positive",
+    "symbols": [
+     "NVDA",
+     "AMD",
+     "SPY"
+    ],
+    "sources": [
+     "https://www.swissinfo.ch/eng/asian-stocks-rise-as-trump-cautious-on-chip-curbs:-markets-wrap/92586361"
+    ]
+   },
+   {
+    "headline": "PCE lands today: core seen at 3.4%, with an 83% chance of a January hike priced in",
+    "detail": "Headline PCE is expected to ease to 3.7% and Q3 GDP growth to hold at 4.3%. A hot number would hurt shares and BTC; a soft one would help our case for adding SPY.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "BTC",
+     "JPM"
+    ],
+    "sources": [
+     "https://www.ndfxbonus.com/us-pce-gdp-daily-market-update-dec-23-2026/",
+     "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
+    ]
+   }
+  ],
+  "decisions": "No trades. Stocks: US markets are closed and PCE is hours away, so the afternoon review decides whether some of the 27% cash goes into SPY. Crypto: we hold BTC and wait for a day of ETF inflows before adding; the $42.4k review level stands.",
+  "id": "R0050",
+  "ts": "2026-12-23T07:43:23Z"
  }
 ]
