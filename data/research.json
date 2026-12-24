@@ -4320,5 +4320,103 @@
   "decisions": "No trades. Crypto: we added £200 this morning, and the next add still needs a daily close above $50k or several days of solid ETF inflows; the $42.4k review level stands. Stocks: we hold and keep 27% cash over the long weekend rather than chase a thin session; JPM stays on watch.",
   "id": "R0054",
   "ts": "2026-12-24T15:44:28Z"
+ },
+ {
+  "title": "Trump says he will sign the chip bill as the S&P ends a strong week; BTC slips back to $48.4k",
+  "tldr": "Trump says he will sign the chip export bill, which risks a rare earth fight with China just as US markets shut until Monday. The S&P rose 0.7% first; BTC faded from $49.4k to $48.4k. Stocks +0.7% vs S&P +1.7%; crypto -1.4% vs BTC -6.7%. No trades: BTC is below our $50k line and stocks are closed.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "I refreshed prices through the price workflow, so crypto is as of 20:42 UTC and stocks are at Thursday's early close. The main change since this afternoon is the chip bill: Trump had criticised it on Tuesday but now says he will sign it. The news came shortly before the close, in thin trading, so Monday will be the first full test. ETF flows for 24 December were not published at the time of writing. I found no new company news that changes the case for BRK-B, JPM or JNJ.",
+  "market_view": {
+   "stocks": "Neutral: the S&P gained 1.8% this week, but the chip bill, a 5.03% 10-year yield and a January rate hike that is largely priced in argue against chasing. Our 27% cash is the main reason we trail.",
+   "crypto": "Neutral: BTC is up 2.9% on the day but again failed to reach $50k, and Friday's options expiry could move it sharply either way."
+  },
+  "findings": [
+   {
+    "headline": "Trump says he will sign the AI chip export bill, despite saying it could 'cause lots of problems'",
+    "detail": "It tightens curbs on AI chips and chipmaking equipment and makes companies track their chips. We own Nvidia and other chip makers only through SPY.",
+    "impact": "negative",
+    "symbols": [
+     "NVDA",
+     "AMD",
+     "AVGO",
+     "ASML",
+     "SPY"
+    ],
+    "sources": [
+     "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html",
+     "https://www.koreatimes.co.kr/world/20261225/trump-says-he-will-sign-law-restricting-chinas-access-to-us-ai-chips-nbc-news-reports"
+    ]
+   },
+   {
+    "headline": "China may answer with rare earth curbs, and the trade truce does not cover export controls",
+    "detail": "Reuters reports Beijing is considering broad new limits, possibly a full ban, if the bill becomes law. A US official called the truce extension narrow.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "NVDA"
+    ],
+    "sources": [
+     "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html",
+     "https://www.mining.com/web/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
+    ]
+   },
+   {
+    "headline": "S&P 500 closes up 0.7% at 7,431, a 1.8% gain for the week",
+    "detail": "The Dow rose 0.9% and the Nasdaq 0.6% on light volume. All our holdings rose: JPM 0.8%, JNJ 0.6% and BRK-B 0.4%.",
+    "impact": "positive",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "JNJ",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
+    ]
+   },
+   {
+    "headline": "Chip shares lagged: the semiconductor index fell 4.4% this week",
+    "detail": "Nvidia rose 0.7% on Thursday but finished off its highs after the bill news, while AMD, ASML and Intel each fell more than 1% on our prices.",
+    "impact": "negative",
+    "symbols": [
+     "NVDA",
+     "AMD",
+     "ASML",
+     "INTC"
+    ],
+    "sources": [
+     "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/",
+     "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+    ]
+   },
+   {
+    "headline": "BTC slips to $48.4k from $49.4k this afternoon, still short of $50k",
+    "detail": "The latest published ETF figure is still Wednesday's small $19.8m inflow, with the week $274m negative over its first three sessions.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://tokenpost.com/news/investing/82047"
+    ]
+   },
+   {
+    "headline": "About $10bn of Bitcoin options expire at 08:00 UK on Christmas Day",
+    "detail": "That is roughly 44% of Deribit's open Bitcoin options. Hedging around it could swing prices, so waiting costs little.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://crypto.news/bitcoin-price-10-billion-christmas-options-expiry-qcp/"
+    ]
+   }
+  ],
+  "decisions": "No trades. Crypto: the next BTC add still needs a daily close above $50k or several days of solid ETF inflows, and the $42.4k review level stands. Stocks: markets are closed until Monday, so we keep 27% cash and will judge the chip bill and China's response then; JPM stays on watch.",
+  "id": "R0055",
+  "ts": "2026-12-24T20:43:38Z"
  }
 ]
