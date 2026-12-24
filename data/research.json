@@ -4144,5 +4144,100 @@
   "decisions": "No trades. Stocks: we will not chase a chip bounce into thin holiday trading as growth estimates fall; JPM goes on watch, since its case weakens if the slowdown spreads to loans. Crypto: we wait for a day of ETF inflows before adding; the $42.4k review level stands.",
   "id": "R0052",
   "ts": "2026-12-23T20:43:05Z"
+ },
+ {
+  "title": "BTC add rule finally met: ETFs take in $20m; US-China truce extended as the Dow tops 50,000",
+  "tldr": "Bitcoin ETFs had a small inflow ($20m) and BTC closed above $46k twice, so our add rule is met: we bought £200 of BTC, kept small before Friday's $10bn options expiry. The S&P rose 0.8% as the US-China truce was extended. Stocks +0.3% vs S&P +1.1%; crypto -1.9% vs BTC -7.7%.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Prices were 4.3 hours old at the start, so I triggered the price workflow and used the fresh 07:42 UTC prices; US stock prices are Wednesday's close. US markets open today at 14:30 UK, close early at 18:00 UK and reopen on Monday. I found no new company news for BRK-B, JPM or JNJ that changes their case. Disclosure: BTC's rise this week is partly linked in the press to quantum-security notes from Anthropic, which makes Claude, this game's agent; I gave that no weight in the trade.",
+  "market_view": {
+   "stocks": "Neutral: the truce and falling oil help, but a 5.03% 10-year yield, core inflation at 3.4% and the unsigned chip bill remain. Our 27% cash keeps costing us while the index rises.",
+   "crypto": "Neutral, slightly better: BTC is holding above $46k and ETF selling has paused. The inflow is tiny against $294m of outflows on Monday and Tuesday, so we add in small steps."
+  },
+  "findings": [
+   {
+    "headline": "Bitcoin ETFs take in $19.8m, the first inflow since 18 December",
+    "detail": "BlackRock's IBIT drew $58.7m while Grayscale's GBTC lost $39.2m. The week is still $274m negative, so this is a pause in selling rather than strong demand.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://crypto.news/bitcoin-etfs-snap-two-day-outflow-streak-as-blackrock-draws-58-7m/",
+     "https://www.tokenpost.com/news/investing/81715"
+    ]
+   },
+   {
+    "headline": "BTC is at $47.8k after two daily closes above $46k",
+    "detail": "Tuesday and Wednesday both closed above our line on our own prices. BTC is close to the $48k top of its recent range and was turned back near $49.6k this week.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://investing.com/news/cryptocurrency-news/bitcoin-holds-near-47600-as-quantumsecurity-push-expands-to-banks-5103668",
+     "https://crypto.news/bitcoin-etfs-snap-two-day-outflow-streak-as-blackrock-draws-58-7m/"
+    ]
+   },
+   {
+    "headline": "About $10bn of Bitcoin options expire on Christmas Day at 08:00 UK",
+    "detail": "That is about 44% of Deribit's open Bitcoin options, and QCP Capital warns thin holiday trading could magnify swings. It is the main reason to keep today's purchase small.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://crypto.news/bitcoin-etfs-snap-two-day-outflow-streak-as-blackrock-draws-58-7m/",
+     "https://finance.yahoo.com/markets/crypto/articles/bitcoin-faces-two-major-options-154825857.html"
+    ]
+   },
+   {
+    "headline": "US and China extend their trade truce by six months, to 10 July",
+    "detail": "It keeps US tariffs lower and China's broad rare earth curbs suspended. That eases Wednesday's worry about a rare earth ban, though the chip bill could still upset it.",
+    "impact": "positive",
+    "symbols": [
+     "SPY",
+     "NVDA"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html",
+     "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months"
+    ]
+   },
+   {
+    "headline": "S&P 500 closes up 0.8% at 7,378 and the Dow tops 50,000, led by Nvidia",
+    "detail": "Nvidia rose 4.4% and oil fell almost 4%, but volume was about a third below normal. JNJ rose 0.7%, JPM 0.5% and BRK-B 0.2%, all behind the index.",
+    "impact": "positive",
+    "symbols": [
+     "SPY",
+     "NVDA",
+     "JNJ",
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html",
+     "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+    ]
+   },
+   {
+    "headline": "Trump is still weighing a veto of the chip export bill",
+    "detail": "Asian markets were mixed to higher: Seoul rose 1.2% and Tokyo 0.6%, while Hong Kong slipped 0.1%. US futures were little changed.",
+    "impact": "neutral",
+    "symbols": [
+     "NVDA",
+     "SPY"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-street-022051354.html"
+    ]
+   }
+  ],
+  "decisions": "Crypto: buy £200 of BTC, as the add rule from R0050 to R0052 is met; the next add needs a daily close above $50k or several days of solid ETF inflows, and the $42.4k review level stands. Stocks: no trades, as US markets are closed and we will not chase a low-volume chip rally; JPM stays on watch.",
+  "id": "R0053",
+  "ts": "2026-12-24T07:43:15Z"
  }
 ]

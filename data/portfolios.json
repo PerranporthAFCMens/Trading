@@ -27,15 +27,15 @@
   "fees_paid": 5.475
  },
  "crypto": {
-  "cash": 2800.0,
+  "cash": 2600.0,
   "holdings": {
    "BTC": {
-    "qty": 0.056259874122683295,
-    "cost_gbp": 2200.0,
+    "qty": 0.061580889520172356,
+    "cost_gbp": 2400.0,
     "opened": "2026-12-04T00:20:08Z"
    }
   },
   "realised_pnl": 0.0,
-  "fees_paid": 8.799999999999999
+  "fees_paid": 9.6
  }
 }
