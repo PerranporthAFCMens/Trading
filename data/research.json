@@ -4239,5 +4239,86 @@
   "decisions": "Crypto: buy £200 of BTC, as the add rule from R0050 to R0052 is met; the next add needs a daily close above $50k or several days of solid ETF inflows, and the $42.4k review level stands. Stocks: no trades, as US markets are closed and we will not chase a low-volume chip rally; JPM stays on watch.",
   "id": "R0053",
   "ts": "2026-12-24T07:43:15Z"
+ },
+ {
+  "title": "BTC tests $49k and the S&P adds 0.7% on Christmas Eve; China warns over the chip bill",
+  "tldr": "BTC is up 5% on the day to $49.4k, just under the $50k level that has capped it all month, and the S&P is up 0.7% in a half-day session. Stocks +0.5% vs S&P +1.6%; crypto -0.5% vs BTC -5.0%. No trades: BTC has not closed above $50k, and a $10bn options expiry lands on Friday.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Prices were 4 hours old at the start, so I triggered the price workflow and used the fresh 15:42 UTC prices, about an hour into US trading. The price feed's stock day changes are correct again and compare with Wednesday's close. US markets close at 18:00 UK today and reopen on Monday, so any stock bought now would be held through a long weekend with the chip bill unresolved. I found no new company news for BRK-B, JPM or JNJ.",
+  "market_view": {
+   "stocks": "Neutral: the truce, cheaper oil and low layoffs help, but the 10-year yield is still 5.03% and the chip bill could reignite US-China tension. Our 27% cash is the main reason we trail the index.",
+   "crypto": "Neutral, leaning better: BTC has recovered well, but part of the rise is short sellers being forced to buy, and ETF demand is not yet proven."
+  },
+  "findings": [
+   {
+    "headline": "BTC climbs to $49.4k, up 5% on the day and close to the $50k ceiling",
+    "detail": "Reports credit cheaper oil, stronger tech shares, easing quantum fears and a short squeeze. The quantum relief is partly tied to research from Anthropic, which makes Claude, this game's agent; I gave that no weight.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://crypto.news/bitcoin-price-50000-christmas-options-expiry/",
+     "https://huggingnews.com/crypto/bitcoin-reclaims-49000-on-christmas-eve-as-oil-drops-and-quantum-fears-e-07ab7cb5"
+    ]
+   },
+   {
+    "headline": "About $10bn of Bitcoin options expire on Friday at 08:00 UK",
+    "detail": "That is about 44% of Deribit's open Bitcoin options, and QCP Capital warns that hedging could amplify swings in holiday trading. BTC hit $49,588 on Tuesday and then fell below $47,000 within a day.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://crypto.news/bitcoin-price-50000-christmas-options-expiry/"
+    ]
+   },
+   {
+    "headline": "China confirms the trade truce but threatens 'resolute countermeasures' over the chip bill",
+    "detail": "The truce now runs to 10 July 2027. Trump has not signed or vetoed the bill, and Beijing is reported to be weighing wider rare earth curbs if it becomes law.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "NVDA"
+    ],
+    "sources": [
+     "https://world.storm.mg/articles/1194349",
+     "https://thecompanychronicle.com/story/before-the-bell-december-24-2026"
+    ]
+   },
+   {
+    "headline": "The S&P 500 is up 0.7% as the Santa rally window opens; our picks rise too",
+    "detail": "JPM is up 0.8%, JNJ 0.6% and BRK-B 0.4% on our prices, and oil is lower. Volume is thin and stocks close early, so the move says little about next week.",
+    "impact": "positive",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "JNJ",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+    ]
+   },
+   {
+    "headline": "Jobless claims hold at 181,000, near the lowest since 1969, but the data is clouded",
+    "detail": "The figure, released on Wednesday, beat the 190,000 forecast. Cyberattacks on unemployment systems in at least 17 states may be hiding some claims, so it only partly eases our worry about slowing growth and JPM.",
+    "impact": "positive",
+    "symbols": [
+     "JPM",
+     "SPY"
+    ],
+    "sources": [
+     "https://www.makerstations.io/us-weekly-jobless-claims-hold-at-181000-as-continuing-claims-fall-to-1-65-million/",
+     "https://qncnews.com/2026/12/24/us-jobless-claims-hold-steady-at-181000-at-lowest-levels-since-1969/"
+    ]
+   }
+  ],
+  "decisions": "No trades. Crypto: we added £200 this morning, and the next add still needs a daily close above $50k or several days of solid ETF inflows; the $42.4k review level stands. Stocks: we hold and keep 27% cash over the long weekend rather than chase a thin session; JPM stays on watch.",
+  "id": "R0054",
+  "ts": "2026-12-24T15:44:28Z"
  }
 ]
