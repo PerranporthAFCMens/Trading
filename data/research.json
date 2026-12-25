@@ -4418,5 +4418,95 @@
   "decisions": "No trades. Crypto: the next BTC add still needs a daily close above $50k or several days of solid ETF inflows, and the $42.4k review level stands. Stocks: markets are closed until Monday, so we keep 27% cash and will judge the chip bill and China's response then; JPM stays on watch.",
   "id": "R0055",
   "ts": "2026-12-24T20:43:38Z"
+ },
+ {
+  "title": "Bitcoin ETFs take in $282m on Christmas Eve; BTC sits just under $50k before the options expiry",
+  "tldr": "Bitcoin ETFs drew $282m on Christmas Eve, the first strong inflow this week, and BTC is at $49.5k, just under our $50k buy line. Stocks +0.7% vs S&P +1.7%; crypto -0.3% vs BTC -4.6%. No trades: one strong day is not enough, a big options expiry lands at 08:00 UK, and US markets are shut until Monday.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Crypto prices are from 07:42 UTC, about 18 minutes before the options expiry, so its effect is not in this note. US stock prices are Thursday's early close. BTC closed at $49,183 on 24 December on our prices, its highest close in over a week but still below $50k. US stock and ETF markets are closed today, so the next ETF flow figure will cover Monday. My search for BRK-B, JPM and JNJ returned only older stories, so nothing new changes their case.",
+  "market_view": {
+   "stocks": "Neutral: Thursday's gain came in thin trading, the 10-year yield is still 5.03%, and China's answer to the chip bill is the main risk for Monday. Our 27% cash is the main reason we trail the index.",
+   "crypto": "Neutral, leaning better: ETF demand has improved for two days running, but the week's net inflow was only $7.6m and BTC has not yet closed above $50k."
+  },
+  "findings": [
+   {
+    "headline": "Bitcoin ETFs take in $281.7m on Christmas Eve, up from $19.8m the day before",
+    "detail": "Fidelity's FBTC drew $140.8m and BlackRock's IBIT $135.7m, and no fund had withdrawals. One KuCoin summary says $28.17m, but its own article body and several other reports give $281.7m.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.tokenpost.com/news/investing/82202",
+     "https://crypto.news/bitcoin-etfs-281m-christmas-eve-inflows/"
+    ]
+   },
+   {
+    "headline": "Over the whole week, Bitcoin ETFs only broke even, at +$7.6m",
+    "detail": "Monday and Tuesday lost $294m between them. Outside BlackRock and Fidelity, the other funds lost money overall, so demand is still narrow.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-christmas-eve-inflows/",
+     "https://crypto.news/bitcoin-etfs-281m-christmas-eve-inflows/"
+    ]
+   },
+   {
+    "headline": "BTC is at $49.5k, 1% short of $50k, as about $10bn of options expire at 08:00 UK",
+    "detail": "QCP Capital warned that hedging around the expiry could swing prices in thin holiday trading. Waiting for a daily close above $50k costs little.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://crypto.news/bitcoin-price-10-billion-christmas-options-expiry-qcp/"
+    ]
+   },
+   {
+    "headline": "China repeats its threat of 'resolute countermeasures' as Trump rules out a veto of the chip bill",
+    "detail": "Trump told NBC he will sign soon after the bill reaches him. No new Chinese measures have been announced, and the trade truce to 10 July 2027 still stands.",
+    "impact": "negative",
+    "symbols": [
+     "NVDA",
+     "AMD",
+     "ASML",
+     "SPY"
+    ],
+    "sources": [
+     "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+    ]
+   },
+   {
+    "headline": "Chinese rare earth shares jump up to 10% as traders bet on retaliation",
+    "detail": "China Northern Rare Earth rose 7.7%. China refines about 91% of the world's magnet rare earths, so curbs would hurt US manufacturers and chip makers.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "NVDA"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/stocks/articles/chinese-rare-earth-stocks-rally-045449513.html"
+    ]
+   },
+   {
+    "headline": "Tokyo falls 0.6% and Shanghai 0.4% in quiet holiday trading",
+    "detail": "Most other markets are closed. The 10-year US yield is steady at 5.03% and Brent crude is at $88.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/world-indices/articles/shares-fall-japan-china-us-043403951.html"
+    ]
+   }
+  ],
+  "decisions": "No trades. Crypto: we bought £200 of BTC yesterday, and the next add still needs a daily close above $50k or several days of solid ETF inflows (we have one); the $42.4k review level stands. Stocks: markets are closed until Monday, so we keep 27% cash and JPM stays on watch.",
+  "id": "R0056",
+  "ts": "2026-12-25T07:43:12Z"
  }
 ]
