@@ -4598,5 +4598,99 @@
   "decisions": "No trades. Crypto: the next BTC add still needs a daily close above $50k or several days of solid ETF inflows; the $42.4k review level stands. Stocks: US markets are closed, so we hold, and will decide whether to keep, trim or swap JPM once trading resumes and before its 14 January results.",
   "id": "R0057",
   "ts": "2026-12-25T15:43:12Z"
+ },
+ {
+  "title": "Quiet Christmas night: BTC stuck at $49.3k, and JPM's case looks better than we thought",
+  "tldr": "BTC is flat at $49.3k after failing to hold $50k, so our buy rule (a daily close above $50k) is not met. JPM's own forecast of about 10% higher 2027 lending income supports holding it. Stocks +0.7% vs S&P +1.8%; crypto -0.4% vs BTC -4.8%. No trades: US markets are shut until Monday.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Crypto prices are from 20:39 UTC; stocks are Thursday's early close. Little has changed since this afternoon. I looked harder at JPM, after the last note said the flat yield curve had weakened our reason for owning it. The bank's October guidance relies mostly on growth in deposits, cards and lending, not on rates, so the picture is more balanced. That guidance is over two months old and will be updated on 14 January. No report I found says the chip bill has been signed or that China has acted.",
+  "market_view": {
+   "stocks": "Neutral: the chip bill and China's possible rare earth response are the main risks for Monday, and yields near 5% argue against chasing. Our 27% cash is a large part of why we trail the index.",
+   "crypto": "Neutral, leaning better: ETF money returned on Thursday across Bitcoin and Ether, but the $50k break did not hold and US funds do not trade again until Monday."
+  },
+  "findings": [
+   {
+    "headline": "BTC ends Christmas Day near $49.3k, unable to hold its morning move above $50k",
+    "detail": "It traded around $50,270 at 09:55 UTC and is $49,345 on our 20:39 UTC price, up 0.3% on the day. The Fear and Greed Index is still at 15, which is extreme fear.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://cryptoticker.io/en/crypto-market-december-25-2026/",
+     "https://mlq.ai/news/bitcoin-tops-50000-on-christmas-day-then-slips-back-below-it"
+    ]
+   },
+   {
+    "headline": "Crypto funds took in $327m on Christmas Eve, but nearly all of it went to Bitcoin",
+    "detail": "Bitcoin ETFs drew $281.7m, Ether $36.4m, and XRP and Solana about $4m each. That gives no strong reason to add other coins yet.",
+    "impact": "positive",
+    "symbols": [
+     "BTC",
+     "ETH",
+     "SOL",
+     "XRP"
+    ],
+    "sources": [
+     "https://financefeeds.com/crypto-etfs-attract-326-7-million-in-christmas-eve-inflows-as-bitcoin-leads-recovery/"
+    ]
+   },
+   {
+    "headline": "JPM expects 2027 lending income of about $107bn, roughly 10% above 2026",
+    "detail": "This excludes its Markets arm. Management tied only about a quarter of the rise over its Q4 run rate to interest rates, so the flat yield curve matters less than our last note implied. The guidance dates from October.",
+    "impact": "positive",
+    "symbols": [
+     "JPM"
+    ],
+    "sources": [
+     "https://earningsnow.app/blog/jpmorgan-q4-2026-earnings-implied-move",
+     "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-q3-earnings-call-highlights-132700266.html"
+    ]
+   },
+   {
+    "headline": "JPM has risen about 7% from its 15 December low, cutting our loss to 1.7%",
+    "detail": "That is in pounds, on our own prices. Results are due on 14 January; in mid-December, options implied a move of very roughly 4% on the report.",
+    "impact": "positive",
+    "symbols": [
+     "JPM"
+    ],
+    "sources": [
+     "https://earningsnow.app/blog/jpmorgan-q4-2026-earnings-implied-move"
+    ]
+   },
+   {
+    "headline": "The chip bill becomes law around 1 January even if Trump does not sign it",
+    "detail": "He said on Christmas Eve that he will sign. China's pause on its wider rare earth rules ends on 10 January, and the trade truce extension does not automatically extend it.",
+    "impact": "negative",
+    "symbols": [
+     "NVDA",
+     "AMD",
+     "ASML",
+     "SPY"
+    ],
+    "sources": [
+     "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+     "https://www.techtimes.com/articles/332976/20261224/china-weighs-rare-earth-curbs-reaching-foreign-made-chip-tools-over-us-bill.htm"
+    ]
+   },
+   {
+    "headline": "JNJ's 2027 profit guidance came in below forecasts, partly because of acquisitions",
+    "detail": "This is from 11 December and the shares ended that session about flat. A law firm's 22 December investor alert is about October's results, not a new event.",
+    "impact": "neutral",
+    "symbols": [
+     "JNJ"
+    ],
+    "sources": [
+     "https://kalkinemedia.com/us/stocks/bluechip/johnson-johnson-nysejnj-maps-a-decade-of-growth-despite-a-softer-year-ahead",
+     "https://www.globenewswire.com/news-release/2026/12/22/3426386/1087/en/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-johnson-johnson-jnj.html"
+    ]
+   }
+  ],
+  "decisions": "No trades. Crypto: the next BTC add still needs a daily close above $50k or several days of solid ETF inflows; the $42.4k review level stands. Stocks: closed until Monday. We lean towards keeping JPM into its 14 January results, and will confirm once trading resumes.",
+  "id": "R0058",
+  "ts": "2026-12-25T20:42:57Z"
  }
 ]
