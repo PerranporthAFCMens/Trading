@@ -4508,5 +4508,95 @@
   "decisions": "No trades. Crypto: we bought £200 of BTC yesterday, and the next add still needs a daily close above $50k or several days of solid ETF inflows (we have one); the $42.4k review level stands. Stocks: markets are closed until Monday, so we keep 27% cash and JPM stays on watch.",
   "id": "R0056",
   "ts": "2026-12-25T07:43:12Z"
+ },
+ {
+  "title": "BTC tops $50k on Christmas Day, then falls back to $49.3k; US stocks shut until Monday",
+  "tldr": "BTC broke $50k for a few hours today, peaking near $50.9k, but slipped back to $49.3k, so our buy rule (a daily close above $50k) is not met. US markets are closed until Monday. Stocks +0.7% vs S&P +1.7%; crypto -0.5% vs BTC -5.0%. No trades; JPM's original case has weakened and is under review.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "I refreshed prices through the price workflow, so crypto is as of 15:42 UTC and stocks are Thursday's early close. The big options expiry has passed without a crash. Much of the BTC move came from short sellers being forced to buy in thin trading, and it has since faded. I found no new company news for BRK-B or JNJ. For JPM, bank-sector data undercuts the reason we bought it: rates did rise, but the yield curve has flattened, which squeezes lending margins.",
+  "market_view": {
+   "stocks": "Neutral: a 5.03% 10-year yield, about 85% odds of a January hike and China's likely answer to the chip bill argue against chasing. Our 27% cash is the main reason we trail.",
+   "crypto": "Neutral, leaning better: the expiry risk is gone and Thursday's ETF inflow was strong, but $50k has now rejected BTC again and ETF demand cannot be tested until Monday."
+  },
+  "findings": [
+   {
+    "headline": "BTC breaks $50k, peaks near $50.9k on Kraken, then drops back below it",
+    "detail": "It crossed $50k at about 07:51 UTC and was back under by 14:38 UTC. Our 15:42 UTC price is $49,256, almost unchanged from yesterday's close of $49,183.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://mlq.ai/news/bitcoin-tops-50000-on-christmas-day-then-slips-back-below-it",
+     "https://www.newsbtc.com/bitcoin-news/crypto-liquidations-bitcoin-50000-christmas"
+    ]
+   },
+   {
+    "headline": "Forced buying drove much of the jump: $343m of bets against crypto were wiped out in 24 hours",
+    "detail": "That was about 74% of all liquidations. Rallies built on short covering in thin holiday trading often fade, which fits this afternoon's slip.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.cryptotimes.io/2026/12/25/bitcoin-price-today-btc-retakes-50k-on-christmas-day-wiping-out-343m-in-bearish-bets/"
+    ]
+   },
+   {
+    "headline": "The $9bn Bitcoin options expiry passes without a sell-off",
+    "detail": "It covered about 41% of open Deribit Bitcoin options and removes one near-term risk. The next tests are ETF flows on Monday and the Fed minutes on Wednesday 30 December.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.fxleaders.com/news/2026/12/25/bitcoin-price-tests-50000-after-9bn-christmas-options-expiry/"
+    ]
+   },
+   {
+    "headline": "JPM's case weakens: big banks lag as the yield curve flattens",
+    "detail": "The gap between 10-year and 2-year yields was 0.17 points on 22 December, against 0.74 in February, which squeezes lending margins. JPM was down 2.7% for the year at that point and reports results on 14 January.",
+    "impact": "negative",
+    "symbols": [
+     "JPM"
+    ],
+    "sources": [
+     "https://247wallst.com/investing/2026/12/23/all-6-big-bank-stocks-are-losing-in-a-winning-year-for-the-sp-500/",
+     "https://www.fool.com/investing/2026/12/24/should-you-buy-berkshire-hathaway-stock-bank-stocks-bear-market/"
+    ]
+   },
+   {
+    "headline": "The chip bill has a 1 January deadline, and no signing was reported in what I read",
+    "detail": "Trump says he will sign it, and China promises 'resolute countermeasures'. Any response could hit chip shares when US trading resumes on Monday.",
+    "impact": "negative",
+    "symbols": [
+     "NVDA",
+     "AMD",
+     "ASML",
+     "SPY"
+    ],
+    "sources": [
+     "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+    ]
+   },
+   {
+    "headline": "Traders see about an 85% chance of another Fed hike in January",
+    "detail": "The Fed's preferred inflation gauge is at 3.8% and the 10-year yield was 5.03% on Thursday.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM"
+    ],
+    "sources": [
+     "https://que.com/wall-streets-christmas-eve-rally-meets-a-5-treasury-yield-and-an-85-chance-of-another-fed-hike/"
+    ]
+   }
+  ],
+  "decisions": "No trades. Crypto: the next BTC add still needs a daily close above $50k or several days of solid ETF inflows; the $42.4k review level stands. Stocks: US markets are closed, so we hold, and will decide whether to keep, trim or swap JPM once trading resumes and before its 14 January results.",
+  "id": "R0057",
+  "ts": "2026-12-25T15:43:12Z"
  }
 ]
