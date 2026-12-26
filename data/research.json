@@ -4773,5 +4773,98 @@
   "decisions": "No trades. Crypto: the next BTC add still needs a daily close above $50k or several days of solid ETF inflows, and the $42.4k review level stands. Stocks: closed until Monday; we hold everything and will confirm the JPM decision once trading resumes.",
   "id": "R0059",
   "ts": "2026-12-26T07:42:49Z"
+ },
+ {
+  "title": "BTC steady at $49.3k; Christmas ETF inflow only just cancelled out the week's outflows",
+  "tldr": "BTC is $49.3k, below the $50k daily close we need to buy more. Thursday's big Bitcoin ETF inflow only offset earlier selling: the week netted just $7.6m, so that trigger is not met either. US markets reopen Monday. Stocks +0.7% vs S&P +1.7%; crypto -0.5% vs BTC -5.0%. No trades.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Crypto prices are from 14:59 UTC; stocks are Thursday's early close. BTC has recovered a little from its overnight low, in quiet weekend trading. The main new item is a Coinbase software bug that let an attacker take company money; Coinbase says customers were not affected. It could weigh on COIN shares on Monday, but we do not own them. No report I found says the US chip bill has been signed. I found no new company news today for BRK-B, JPM or JNJ.",
+  "market_view": {
+   "stocks": "Neutral: shares had a strong run into Christmas, but the chip bill, China's response and Wednesday's Fed minutes all fall in a thin week. Our 27% cash is a large part of why we trail the index.",
+   "crypto": "Neutral: selling pressure has eased, but one strong ETF day is not yet a trend and BTC keeps failing at $50k."
+  },
+  "findings": [
+   {
+    "headline": "Bitcoin ETFs took in just $7.6m net last week, despite $281.7m on Christmas Eve",
+    "detail": "Thursday's inflow barely covered the outflows earlier in the week. December is still about $1.7bn negative, though that is well below November's $6.2bn of outflows.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.techi.com/bitcoin-below-50000-ether-leads-crypto-recovery/",
+     "https://newstodayworld.org/entertainment-news/2026/12/26/daily-crypto-news-december-26-2026-2/"
+    ]
+   },
+   {
+    "headline": "BTC holds around $49.3k after dipping to about $48.7k overnight",
+    "detail": "It is down 1.2% from Christmas Day's $49,865 close on our 14:59 UTC price. The Fear and Greed Index is still 15, extreme fear.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://newstodayworld.org/entertainment-news/2026/12/26/daily-crypto-news-december-26-2026-2/",
+     "https://en.cryptonomist.ch/2026/12/26/bitcoin-price-s-monthly-drop-leaves-recovery-december-26-2026/"
+    ]
+   },
+   {
+    "headline": "Coinbase bug let an attacker take company cash; it says customer funds were not touched",
+    "detail": "Coinbase calls the loss small and says the bug is fixed. Blockchain analysts estimate $80m to $86m, which Coinbase has not confirmed. COIN shares have not traded since.",
+    "impact": "negative",
+    "symbols": [
+     "COIN"
+    ],
+    "sources": [
+     "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+     "https://shattered.io/coinbase-deposit-bug-christmas-corporate-cash-80-86m-unconfirmed-dec-26/"
+    ]
+   },
+   {
+    "headline": "Ether has won back 80% of its December fall, against 46% for Bitcoin",
+    "detail": "Ether also fell less to begin with, and since 21 December Bitcoin has risen faster (9.1% against 5.4%). That is not enough to add a second coin yet.",
+    "impact": "neutral",
+    "symbols": [
+     "ETH",
+     "BTC"
+    ],
+    "sources": [
+     "https://www.techi.com/bitcoin-below-50000-ether-leads-crypto-recovery/"
+    ]
+   },
+   {
+    "headline": "Berkshire bought back $14.4bn of its own shares in nine months, and the pace was rising",
+    "detail": "About $9.6bn of that came in the third quarter. The average price was about $497 a share against $588 now, so buying may slow at today's level. It supports holding, not adding.",
+    "impact": "positive",
+    "symbols": [
+     "BRK-B"
+    ],
+    "sources": [
+     "https://www.fool.com/investing/2026/12/23/3-underappreciated-reasons-i-m-betting-on-greg-abel-and-berkshire-hathaway/"
+    ]
+   },
+   {
+    "headline": "Chip bill still not reported as signed; the deadline is around New Year's Day",
+    "detail": "Trump said on Thursday he would sign. China promises 'resolute countermeasures' and is reported to be weighing rare earth export limits.",
+    "impact": "negative",
+    "symbols": [
+     "NVDA",
+     "AMD",
+     "ASML",
+     "AVGO",
+     "SPY"
+    ],
+    "sources": [
+     "https://www.hngn.com/articles/274234/20261226/trump-weighs-chip-bill-veto-warns-china-trade-war.htm",
+     "https://chipdispatch.com/articles/trump-to-sign-chip-export-bill-as-beijing-threatens-countermeasures"
+    ]
+   }
+  ],
+  "decisions": "No trades. Crypto: the next BTC add still needs a daily close above $50k or several days of solid ETF inflows, and the $42.4k review level stands. Stocks: closed until Monday; we hold everything and will confirm the JPM decision once trading resumes.",
+  "id": "R0060",
+  "ts": "2026-12-26T15:43:12Z"
  }
 ]
