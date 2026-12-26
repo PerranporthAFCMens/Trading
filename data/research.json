@@ -4692,5 +4692,86 @@
   "decisions": "No trades. Crypto: the next BTC add still needs a daily close above $50k or several days of solid ETF inflows; the $42.4k review level stands. Stocks: closed until Monday. We lean towards keeping JPM into its 14 January results, and will confirm once trading resumes.",
   "id": "R0058",
   "ts": "2026-12-25T20:42:57Z"
+ },
+ {
+  "title": "BTC closes Christmas Day $135 short of our buy line, then slips to $49.0k",
+  "tldr": "BTC closed Christmas Day at $49,865, just under the $50k daily close we need to buy more, and has since slipped to $49.0k. US markets and ETFs are shut until Monday, so there is little new to trade on. Stocks +0.7% vs S&P +1.8%; crypto -0.8% vs BTC -5.5%. No trades.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Crypto prices are from 07:26 UTC; stock prices are Thursday's early close. BTC briefly went back above $50k overnight, then fell below $49k. No report I found says the US chip bill has been signed or that China has acted. I found no new company news for BRK-B or JNJ. For JPM I found an older but useful results preview from 16 December. Monday brings the first real test of both US shares and Bitcoin ETF demand since Christmas Eve.",
+  "market_view": {
+   "stocks": "Neutral: the chip bill, possible Chinese rare earth curbs and Wednesday's Fed minutes all land in a thin week. Our 27% cash is a large part of why we trail the index.",
+   "crypto": "Neutral: BTC is up on the week, but repeated failures around $50k and a market still in extreme fear argue for waiting for Monday's ETF flows."
+  },
+  "findings": [
+   {
+    "headline": "BTC closes Christmas Day at $49,865, so our $50k buy rule is missed by about $135",
+    "detail": "It rose 1.4% on the day but could not hold above $50k. A near miss is still a miss, and the slip since then shows why we wait for the close.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://thecryptobasic.com/2026/12/26/crypto-price-analysis-btc-xrp-tao-pump-and-hype-dec-26-bitcoin-ends-christmas-day-at-49865-as-xrp-holds-0-80/"
+    ]
+   },
+   {
+    "headline": "BTC touches $50.1k overnight, then drops to a $48.7k low",
+    "detail": "It is $48,988 on our 07:26 UTC price. It is still up about 4% from last Saturday's close, and the Fear and Greed Index is at 15, which is extreme fear.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/",
+     "https://thecryptobasic.com/2026/12/26/average-binance-trade-jumps-74-as-bitcoin-falls-below-49000/"
+    ]
+   },
+   {
+    "headline": "China weighs a possible outright ban on rare earth exports if the chip bill becomes law",
+    "detail": "Reuters says Beijing is considering sweeping curbs. Trump has said he will sign, but no signing was reported in what I read, and the extended trade truce does not cover export controls.",
+    "impact": "negative",
+    "symbols": [
+     "NVDA",
+     "AMD",
+     "ASML",
+     "SPY"
+    ],
+    "sources": [
+     "https://www.onmanorama.com/news/world/2026/12/26/us-export-controls-microchip-legislation.html",
+     "https://www.taipeitimes.com/News/biz/archives/2026/12/26/2003870095"
+    ]
+   },
+   {
+    "headline": "Fed minutes on Wednesday are the week's main US event",
+    "detail": "They cover the 8-9 December meeting, when the Fed raised rates and signalled more to come. Markets price at least two more rises in 2027, including one in late January.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://www.devdiscourse.com/article/international/4025613-wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year",
+     "https://tradingeconomics.com/articles/12242026175241.htm"
+    ]
+   },
+   {
+    "headline": "JPM has guided to low-teens growth in investment banking fees before its 14 January results",
+    "detail": "From a 16 December preview: analysts expect earnings of about $5.80 a share on $51.2bn of revenue. The bank missed on profit last quarter, so this is support for holding, not a reason to add.",
+    "impact": "positive",
+    "symbols": [
+     "JPM"
+    ],
+    "sources": [
+     "https://www.ig.com/uk/news/jpmorgan-earnings-preview-and-how-to-trade-the-deal-rush-261216"
+    ]
+   }
+  ],
+  "decisions": "No trades. Crypto: the next BTC add still needs a daily close above $50k or several days of solid ETF inflows, and the $42.4k review level stands. Stocks: closed until Monday; we hold everything and will confirm the JPM decision once trading resumes.",
+  "id": "R0059",
+  "ts": "2026-12-26T07:42:49Z"
  }
 ]
