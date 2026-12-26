@@ -4866,5 +4866,93 @@
   "decisions": "No trades. Crypto: the next BTC add still needs a daily close above $50k or several days of solid ETF inflows, and the $42.4k review level stands. Stocks: closed until Monday; we hold everything and will confirm the JPM decision once trading resumes.",
   "id": "R0060",
   "ts": "2026-12-26T15:43:12Z"
+ },
+ {
+  "title": "Quiet Boxing Day: BTC holds $49.4k, and Buffett's children take charge of his Berkshire votes",
+  "tldr": "BTC is steady at $49.4k, still under the $50k daily close we need to buy more. Buffett's three children now control 29.6% of Berkshire's votes, which keeps things stable, so we hold BRK-B. US markets reopen Monday. Stocks +0.7% vs S&P +1.7%; crypto -0.4% vs BTC -4.7%. No trades.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Crypto prices are from 20:42 UTC; stocks are Thursday's early close. BTC has recovered from its overnight low in thin weekend trading. The new items today are the handover of Buffett's voting stake, a security breach at a company that runs Ether staking for Lido, and data showing heavy bets against both Nvidia and the largest Bitcoin ETF in mid-December. None of them changes our plan. No report I found says the US chip bill has been signed.",
+  "market_view": {
+   "stocks": "Neutral: the chip bill, China's response and Wednesday's Fed minutes all fall in a thin week. Our 27% cash is a large part of why we trail the index.",
+   "crypto": "Neutral: BTC is up on the week but keeps failing near $50k, and ETF buyers cannot return until Monday."
+  },
+  "findings": [
+   {
+    "headline": "BTC recovers to $49.4k after an overnight dip to about $48.7k",
+    "detail": "It is down 0.9% on the day on our 20:42 UTC price. The Fear and Greed Index is 15, extreme fear, though up from 10 on 23 December.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.bbntimes.com/financial/bitcoin-price-today-btc-slips-back-to-49-000-as-extreme-fear-outlasts-the-christmas-rally"
+    ]
+   },
+   {
+    "headline": "Buffett's three children now control 29.6% of Berkshire's votes",
+    "detail": "They were appointed on 14 December to run his estate, and he hoped the shares would be given away by the end of 2034. That means gradual selling over years, not a sudden sale, and Greg Abel stays in charge of the business.",
+    "impact": "neutral",
+    "symbols": [
+     "BRK-B"
+    ],
+    "sources": [
+     "https://stockanalysis.com/news/buffett-children-take-control-berkshire-stake/"
+    ]
+   },
+   {
+    "headline": "Bets against BlackRock's Bitcoin ETF hit a record in mid-December",
+    "detail": "Short interest was 79.4m shares on 15 December, up about 55% in two weeks. A rise above $50k could force some of those traders to buy back, but part of this is hedging and the data predates the rebound.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit"
+    ]
+   },
+   {
+    "headline": "Breach at a Lido operator takes about $290m of staked Ether offline; the cost looks small",
+    "detail": "The stake is not lost, and the projected cost is about 0.2% of it at most. Lido says it has no sign that keys were accessed. It is one more reason not to rush into Ether.",
+    "impact": "negative",
+    "symbols": [
+     "ETH"
+    ],
+    "sources": [
+     "https://99bitcoins.com/news/launchnodes-lido-validator-exit-security-breach/"
+    ]
+   },
+   {
+    "headline": "Nvidia short bets reached their highest since March 2023, just before a 19% rebound",
+    "detail": "About 368m shares were sold short on 15 December, the day the stock closed at a 19-month low of $119.22. It closed at $141.83 on Thursday. We own it only through SPY.",
+    "impact": "neutral",
+    "symbols": [
+     "NVDA",
+     "SPY"
+    ],
+    "sources": [
+     "https://www.techi.com/nvidia-short-interest-368-million-shares/"
+    ]
+   },
+   {
+    "headline": "Micron fell 5.7% last week as the chip bill moved closer to becoming law",
+    "detail": "Friday 1 January is Trump's deadline to act on the bill, and no signature had been reported as of Saturday. This supports staying out of individual chip stocks for now.",
+    "impact": "negative",
+    "symbols": [
+     "MU",
+     "NVDA",
+     "AMD",
+     "SPY"
+    ],
+    "sources": [
+     "https://financefeeds.com/micron-mu-stock-760-saturday-week-ahead-four-day-slide-before-ex-dividend-bull-806-bear-748/"
+    ]
+   }
+  ],
+  "decisions": "No trades. Crypto: the next BTC add still needs a daily close above $50k or several days of solid ETF inflows, and the $42.4k review level stands. Stocks: closed until Monday; I found no new JPM or JNJ news that changes the case, so we hold everything.",
+  "id": "R0061",
+  "ts": "2026-12-26T20:43:08Z"
  }
 ]
