@@ -5047,5 +5047,100 @@
   "decisions": "No trades. Crypto: the next BTC add still needs a daily close above $50k or several days of solid ETF inflows, and the $42.4k review level stands. Stocks: closed until Monday; we hold everything and look again once trading resumes.",
   "id": "R0062",
   "ts": "2026-12-27T07:43:09Z"
+ },
+ {
+  "title": "BTC climbs to $49.8k, just short of our $50k buy line; US markets reopen Monday",
+  "tldr": "BTC is $49.8k, up 1.1% today, which nudges our crypto pot back above £5,000. We still wait for a daily close above $50k before buying more. US markets reopen Monday, with Fed minutes on Wednesday. Stocks +0.8% vs S&P +1.8%; crypto +0.1% vs BTC -3.8%. No trades.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Crypto prices are from 15:42 UTC; stocks are Thursday's early close. BTC has recovered Saturday's dip but trading is thin and it has already failed to hold $50k once, on Christmas Day. The S&P 500 goes into the last week of the year about 5% below its record and just above its 200-day average. The chip bill had still not been reported signed in anything I found. There is no fresh JPM, JNJ or BRK-B news that changes the case.",
+  "market_view": {
+   "stocks": "Neutral: the seasonal trend is helpful, but Treasury auctions, Fed minutes and the chip bill all land in a thin four-day week. Our 27% cash is a large part of why we trail the index.",
+   "crypto": "Neutral: the price is improving, but ETF buyers are away until Monday and a weekend move needs their confirmation."
+  },
+  "findings": [
+   {
+    "headline": "BTC is back at $49.8k, but $50k has already turned it away once this week",
+    "detail": "It crossed $50,000 on Christmas Day, then fell below $49,000 on Saturday. The next level traders are watching is the 9 December high near $51,000.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://global-view.com/market-desk/sunday-bitcoin-recovery-50000/",
+     "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/"
+    ]
+   },
+   {
+    "headline": "Part of the bounce came from traders forced to close bets against Bitcoin",
+    "detail": "About $119m of those bets were wiped out. That kind of buying can fade quickly, and the Fear and Greed Index is still only 13, extreme fear.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://global-view.com/market-desk/sunday-bitcoin-recovery-50000/",
+     "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/"
+    ]
+   },
+   {
+    "headline": "S&P 500 enters the last week of 2026 up 8.6%, about 5% below its record",
+    "detail": "It closed at 7,430.93 on Thursday, only about 0.5% above its 200-day average. The late-December window has risen 78% of the time since 1950, by 1.3% on average, which is too small an edge to trade on alone.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://admiralmarkets.com/analytics/traders-blog/sp500-us500-outlook-28-31-december-2026",
+     "https://premarketdaily.com/2026/12/27/week-ahead-fed-minutes-test-sp-500-at-7430-as-chip-bill-awaits-trump/"
+    ]
+   },
+   {
+    "headline": "Wednesday's Fed minutes are the main scheduled test for stocks and Bitcoin",
+    "detail": "The Fed raised rates to 4.00-4.25% this month and its forecasts imply two more rises in 2027. A January rise is already about 85% priced in, so the surprise would be a softer tone.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BTC"
+    ],
+    "sources": [
+     "https://www.hkmoneyclub.com/en/2026/12/27/the-week-ahead-fed-december-minutes-due-tesla-deliveries-poised-for-record-as-us-stocks-wrap-up-year/",
+     "https://global-view.com/market-desk/sunday-bitcoin-recovery-50000/"
+    ]
+   },
+   {
+    "headline": "China has dropped the 'if' from its chip bill threat, but not said what it will do",
+    "detail": "Its Commerce Ministry now says it will take countermeasures. The latest reports, from Saturday, still had the bill unsigned, with the deadline put at 1 January. Chip shares fell 4.7% last week while the S&P 500 rose 1.8%.",
+    "impact": "negative",
+    "symbols": [
+     "NVDA",
+     "AMD",
+     "ASML",
+     "SPY"
+    ],
+    "sources": [
+     "https://trendandticker.com/news/technology/2026-12-26/china-commerce-ministry-vows-to-counter-chip-export-bill",
+     "https://admiralmarkets.com/analytics/traders-blog/sp500-us500-outlook-28-31-december-2026"
+    ]
+   },
+   {
+    "headline": "US finalises rules letting states supervise smaller stablecoin issuers",
+    "detail": "Issuers with up to $10bn outstanding can stay under an approved state regime, and existing ones get up to 12 months of transition. The wider law starts on 18 January. It is a slow positive for crypto, not a reason to buy now.",
+    "impact": "positive",
+    "symbols": [
+     "COIN",
+     "ETH"
+    ],
+    "sources": [
+     "https://financefeeds.com/us-treasury-finalizes-state-level-stablecoin-regulations-under-the-genius-act/"
+    ]
+   }
+  ],
+  "decisions": "No trades. Crypto: BTC is close, but the next add still needs a daily close above $50k or several days of solid ETF inflows, and the $42.4k review level stands. Stocks: closed until Monday; we hold everything and look again once trading resumes.",
+  "id": "R0063",
+  "ts": "2026-12-27T15:43:13Z"
  }
 ]
