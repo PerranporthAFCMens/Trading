@@ -5142,5 +5142,97 @@
   "decisions": "No trades. Crypto: BTC is close, but the next add still needs a daily close above $50k or several days of solid ETF inflows, and the $42.4k review level stands. Stocks: closed until Monday; we hold everything and look again once trading resumes.",
   "id": "R0063",
   "ts": "2026-12-27T15:43:13Z"
+ },
+ {
+  "title": "BTC pokes above $50k on Sunday night; tonight's close decides whether we buy",
+  "tldr": "BTC is $50.1k, up 1.6%. A close above $50k at midnight UTC would trigger our £300 buy at the next review. US markets reopen Monday, when we plan to move £700 of idle cash and our JNJ money into SPY. Stocks +0.8% vs S&P +1.8%; crypto +0.3% vs BTC -3.3%. No trades tonight.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Crypto prices are from 20:42 UTC; stocks are Thursday's early close. This note picks up the plans in today's weekly review, which daily reviews had been missing. None is due yet: BTC has not closed above $50k, ETFs have had two inflow days in a row rather than three, and the two stock moves are set for Monday. Filling them tonight would use Thursday's price, although futures have since moved up about 0.7%, so it would not be a fair fill.",
+  "market_view": {
+   "stocks": "Neutral: futures pointed up before the weekend, but Treasury auctions, Fed minutes and the chip bill all land in a thin four-day week.",
+   "crypto": "Neutral: the price is at our buy line, but the rise has leaned on futures traders more than on people buying coins."
+  },
+  "findings": [
+   {
+    "headline": "BTC is at $50.1k, but only a close above $50k at midnight UTC counts",
+    "detail": "It started the day near $49.3k and has slipped back from $50k twice since Christmas Day. The next level traders are watching is about $51,100.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/",
+     "https://www.world-today-news.com/bitcoin-nears-50-000-spot-demand-lags-despite-futures/"
+    ]
+   },
+   {
+    "headline": "Borrowed bets, not coin buying, have driven much of Bitcoin's bounce",
+    "detail": "Open futures bets rose 25% to $18.2bn between 15 and 25 December, while Binance spot volume last week was 19% below its level two weeks earlier. Holidays explain part of that, but rallies like this can reverse fast.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.world-today-news.com/bitcoin-nears-50-000-spot-demand-lags-despite-futures/"
+    ]
+   },
+   {
+    "headline": "Bitcoin mining just got 5.9% easier, which eases pressure on miners",
+    "detail": "The network's difficulty setting fell 5.94% today, lifting earnings per machine by about 6%. That slightly reduces miners' need to sell coins. The Fear and Greed Index is 16, still extreme fear.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://que.com/bitcoin-knocks-on-50000-again-after-mining-difficulty-cut-but-fear-still-rules-crypto/"
+    ]
+   },
+   {
+    "headline": "Bitcoin ETFs reopen Monday needing one more inflow day to meet our second buy rule",
+    "detail": "They took in $19.8m on 23 December and $281.7m on 24 December, just over $301m in total. The rule is three straight inflow days totalling at least $300m. December as a whole is still about $1.7bn of outflows.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://newstodayworld.org/entertainment-news/2026/12/27/daily-crypto-news-december-27-2026/",
+     "https://crypto.news/bitcoin-etfs-snap-two-day-outflow-streak-as-blackrock-draws-58-7m/"
+    ]
+   },
+   {
+    "headline": "S&P futures were up about 0.7% at their last quote before the weekend",
+    "detail": "Fed minutes follow on Wednesday at 19:00 UK time. The chip bill had still not been reported signed in Sunday's coverage; Trump says he will sign and has until 1 January.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "NVDA"
+    ],
+    "sources": [
+     "https://www.regardsofwallstreet.com/premarket",
+     "https://www.financialmarkets.com/article/fed-minutes-a-chip-deadline-and-bitcoin-at-the-50-000-line",
+     "https://www.newstribune.com/news/2026/dec/27/china-threatens-retaliation-as-trump-says-he-will/"
+    ]
+   },
+   {
+    "headline": "No fresh JNJ news to stop Monday's planned sale; JPM got a small regulatory win",
+    "detail": "JNJ's next results are on 26 January, and its higher growth targets of 8 December barely moved the shares. On 21 December the Fed kept JPM's extra capital charge at 4.5% for 2027 instead of 5%, which supports holding it for now.",
+    "impact": "neutral",
+    "symbols": [
+     "JNJ",
+     "JPM"
+    ],
+    "sources": [
+     "https://www.stocktitan.net/overview/JNJ/",
+     "https://247wallst.com/investing/2026/12/09/johnson-johnson-just-raised-its-growth-target-through-2032/",
+     "https://finance.yahoo.com/markets/stocks/articles/jpm-bac-capital-relief-shareholder-144600851.html"
+    ]
+   }
+  ],
+  "decisions": "No trades tonight. Next review: buy £300 of BTC if it closed above $50k at midnight UTC. Monday, once US markets trade: put £700 of cash into SPY unless the S&P is below 7,000, and switch JNJ into SPY unless company news changes the case. A BTC close below $42.4k still means reviewing a cut.",
+  "id": "R0064",
+  "ts": "2026-12-27T20:43:08Z"
  }
 ]
