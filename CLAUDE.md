@@ -12,7 +12,7 @@ A fictional paper-trading game. An AI agent (you) manages **£5,000 of fictional
 ## Each scheduled review (three times a day)
 
 1. `git pull --rebase origin main`, then `python scripts/status.py`. If `prices.updated` is more than 3 hours old, the price workflow is failing: record that in the research note, make no stock trades, and say so in the run summary.
-2. Read the last 3 research notes (`data/research.json`) and the last 10 trades so you build on earlier thinking rather than flip-flopping.
+2. Read the last 3 research notes (`data/research.json`) and the last 10 trades so you build on earlier thinking rather than flip-flopping. Also read `next_week` in the latest weekly review (the last entry in `data/reviews.json`), and say in your note's `decisions` whether each plan that is due was done, or why not.
 3. **Research independently with web search.** At minimum: overall market and macro news (Fed, rates, inflation, jobs), news for every current holding, notable movers or earnings in the universe, and crypto market news (ETF flows, regulation, large moves). Prefer primary or reputable sources (company releases, SEC filings, Reuters, Bloomberg, FT, CNBC, CoinDesk). Note the publication date of every source and ignore anything stale.
 4. Write a research note JSON (see the docstring in `scripts/log_research.py`) with findings, each with source URLs and an impact, plus a short market view for stocks and crypto and the decisions you took. Log it and keep the returned id `Rxxxx`.
    **Keep it short and visual-first (Adam's standing request, 2026-12-04).** The site shows the TL;DR, stance gauges and finding headlines up front and hides detail behind "more", so:
