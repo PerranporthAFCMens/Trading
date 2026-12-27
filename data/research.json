@@ -4954,5 +4954,98 @@
   "decisions": "No trades. Crypto: the next BTC add still needs a daily close above $50k or several days of solid ETF inflows, and the $42.4k review level stands. Stocks: closed until Monday; I found no new JPM or JNJ news that changes the case, so we hold everything.",
   "id": "R0061",
   "ts": "2026-12-26T20:43:08Z"
+ },
+ {
+  "title": "BTC edges up to $49.6k on a quiet Sunday; still under our $50k buy line",
+  "tldr": "BTC is $49.6k, up slightly, but it closed Saturday near $49.3k, so the $50k daily close we need to buy more has not happened. US markets reopen Monday with no major events and the chip bill still not reported signed. Stocks +0.7% vs S&P +1.7%; crypto -0.2% vs BTC -4.4%. No trades.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Crypto prices are from 07:42 UTC; stocks are Thursday's early close. Little has changed since last night. Options traders expiring on New Year's Day lean towards protection against a fall, and sentiment is still extreme fear. On the stock side, 10-year Treasury yields are back above 5% while the VIX, a gauge of expected swings, is low at 14.8, so shares have little cushion if the chip bill or Fed minutes disappoint. I found no new JPM or JNJ news that changes the case.",
+  "market_view": {
+   "stocks": "Neutral: a calm market with yields above 5% leaves room for a bad surprise, but the trend into Christmas was up. Our 27% cash is a large part of why we trail the index.",
+   "crypto": "Neutral: BTC is up about 6% in a week but keeps stalling below $50k, and ETF buyers cannot return until Monday."
+  },
+  "findings": [
+   {
+    "headline": "BTC inches up to $49.6k, but Saturday's close near $49.3k misses our $50k rule",
+    "detail": "It ranged between about $48.7k and $49.7k over 24 hours. It is up about 6% in a week and still down about 20% in 30 days. The Fear and Greed Index is 16, extreme fear.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://cryptoticker.io/en/new-year-options-put-skew-bitcoin-price-49300"
+    ]
+   },
+   {
+    "headline": "Options expiring on New Year's Day lean towards protection against a BTC fall",
+    "detail": "There are 1.33 puts for every call in the 1 January expiry, worth about $860m, with the largest put position at $46k. It is a small expiry, and later ones lean the other way, so this is caution rather than panic.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://cryptoticker.io/en/new-year-options-put-skew-bitcoin-price-49300"
+    ]
+   },
+   {
+    "headline": "January rate rise bets keep the dollar firm and weigh on Bitcoin",
+    "detail": "Futures imply roughly 80-85% odds of a Fed rise on 26-27 January. More than $100m of Bitcoin futures bets were wiped out in 24 hours, about three quarters of them bets on a rise.",
+    "impact": "negative",
+    "symbols": [
+     "BTC",
+     "SPY"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-near-49-000-041215645.html",
+     "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
+    ]
+   },
+   {
+    "headline": "Stocks reopen Monday looking calm, though 10-year yields are back above 5%",
+    "detail": "The VIX closed at 14.8. The US sells $183bn of Treasury notes on Monday and Tuesday, then Fed minutes follow on Wednesday. Weak demand at the auctions could push yields higher and hurt shares.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes",
+     "https://johnmarketsleuth.substack.com/p/the-december-28-daily-market-roadmap"
+    ]
+   },
+   {
+    "headline": "Chip bill still not reported signed, with about five days left",
+    "detail": "Trump has until around 1 January and says he will sign. China has promised countermeasures but named none; Reuters says rare earth export limits are being discussed.",
+    "impact": "negative",
+    "symbols": [
+     "NVDA",
+     "AMD",
+     "ASML",
+     "SPY"
+    ],
+    "sources": [
+     "https://corp-intl.com/news/trump-chip-export-bill-china-countermeasures",
+     "https://marketspeaker.com/china-warns-supply-chain-chaos-us-chip-export-bill/"
+    ]
+   },
+   {
+    "headline": "Berkshire's utilities project data-centre demand could more than triple by 2030",
+    "detail": "Peak load could reach 7,300 MW, from 2,200 MW in 2025. It is a slow extra, not a reason to add: Iowa, the hub of this growth, made only about 2% of Berkshire's operating earnings through September.",
+    "impact": "positive",
+    "symbols": [
+     "BRK-B"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/technology/ai/articles/data-center-load-could-grow-080044229.html"
+    ]
+   }
+  ],
+  "decisions": "No trades. Crypto: the next BTC add still needs a daily close above $50k or several days of solid ETF inflows, and the $42.4k review level stands. Stocks: closed until Monday; we hold everything and look again once trading resumes.",
+  "id": "R0062",
+  "ts": "2026-12-27T07:43:09Z"
  }
 ]
