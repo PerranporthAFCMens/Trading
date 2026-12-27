@@ -336,5 +336,92 @@
   ],
   "body_markdown": "**Stocks.** The S&P rose 4.3% in sterling terms, led by a two-day chip rally after Oracle's blowout (16-17 Dec) and the broadest rally of 2026 on Friday. We made 2.3%. SPY (+4.1%) and BRK-B (+3.7%) kept pace, JPM (+1.4%) lagged, JNJ (-0.8%) fell as money left defensives, and 27% cash earned nothing. We now trail the index since start.\n\n**Crypto.** BTC fell 1.9% (in GBP) after six straight days of spot ETF outflows (about $1.15bn), hitting $42.6k before a short squeeze to $47k. With 58% cash we lost 0.9% vs Bitcoin's 2.2%.\n\n**Honest read.** No trades in 25 reviews. Patience saved fees, but it also means our relative results are a cash-weight bet, not skill. Next week adds explicit deploy rules so cash stops being the default.\n\nSources: [Kitco week ahead](https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week), [FXStreet PCE preview](https://www.fxstreet.com/analysis/week-ahead-could-the-us-pce-report-fuel-a-last-minute-santa-rally-202612180934), [Swissinfo markets wrap](https://www.swissinfo.ch/eng/stocks-rise-with-s&p-500-on-broadest-rally-of-2026:-markets-wrap/92564074), [CoinDesk BTC squeeze](https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts).",
   "ts": "2026-12-20T18:14:26Z"
+ },
+ {
+  "week": "2026-W52",
+  "period": {
+   "from": "2026-12-20T18:14:28.509203+00:00",
+   "to": "2026-12-27T18:14:28.509203+00:00"
+  },
+  "stats": {
+   "period": {
+    "from": "2026-12-20T18:14:28.509203+00:00",
+    "to": "2026-12-27T18:14:28.509203+00:00"
+   },
+   "portfolios": {
+    "stocks": {
+     "start_value": 4969.09,
+     "end_value": 5037.71,
+     "return_pct": 1.38,
+     "benchmark_return_pct": 1.8,
+     "excess_pct": -0.42,
+     "since_start_pct": 0.75,
+     "benchmark_since_start_pct": 1.85
+    },
+    "crypto": {
+     "start_value": 4841.94,
+     "end_value": 5019.65,
+     "return_pct": 3.67,
+     "benchmark_return_pct": 8.26,
+     "excess_pct": -4.59,
+     "since_start_pct": 0.39,
+     "benchmark_since_start_pct": -3.15
+    }
+   },
+   "trades": [
+    {
+     "id": "T0009",
+     "ts": "2026-12-24T07:43:36Z",
+     "portfolio": "crypto",
+     "side": "buy",
+     "symbol": "BTC",
+     "category": "Momentum",
+     "gbp_value": 200.0,
+     "reason": "Fifth staged BTC tranche because our add rule is met: BTC closed above $46k on both 22 and 23 December and spot ETFs had a $19.8M inflow on 23 December. Sized at £200, the smallest tranche so far, because the inflow is tiny against $294M of outflows on the two days before, BTC is near the $48k top of its range, and about $10bn of options expire on 25 December in thin holiday trading. A daily close below $42.4k triggers a review of cutting the position.",
+     "price_then": 37436.46374224,
+     "price_now": 39292.25299724,
+     "move_since_pct": 4.96,
+     "outcome_pct": 4.96,
+     "realised_pnl_gbp": null
+    }
+   ],
+   "by_category": {
+    "Momentum": {
+     "trades": 1,
+     "hit_rate_pct": 100,
+     "approx_pnl_gbp": 9.91
+    }
+   }
+  },
+  "headline": "Both books made money but lost to their benchmarks, and we forgot two of our own rules",
+  "tldr": "Stocks +1.4% vs S&P +1.8%; crypto +3.7% vs Bitcoin +8.3%. Idle cash explains both gaps. The £200 Bitcoin buy is up, but the daily reviews never applied last week's plans for cash, JNJ and Bitcoin. Since start: stocks trail by 1.1 pts, crypto leads by 3.5.",
+  "successes": [
+   "The only trade, £200 of BTC on 24 Dec (T0009, Momentum), is up about 4.7%, roughly £9 before the £0.80 fee.",
+   "The shares we own rose 1.9%, just ahead of the S&P's 1.8%: JPM +2.4%, BRK-B +2.1%, SPY +1.8%, JNJ +1.5%.",
+   "Holding BTC through Monday's fall to $44.5k was right: it stayed above our $42.4k review level and is now about $50k.",
+   "Both books are above their £5,000 start: stocks £5,038, crypto £5,020."
+  ],
+  "failures": [
+   "Crypto lagged Bitcoin by 4.6 pts: we began the week 58% in cash and added only £200 during an 8% rally.",
+   "Stocks lagged by 0.4 pts: £1,350 of cash earned nothing, which cost about £24 against the index.",
+   "Last week's plan to put £700 of cash into SPY by 31 Dec was not mentioned in any daily review this week.",
+   "Last week's BTC rule (add £300 on a weekday close above $48k with ETF inflows) was met on 24 Dec, but daily reviews used $50k instead.",
+   "JNJ trailed the S&P for a third week (+1.5% vs +1.8%) and is our worst holding at -3.0%."
+  ],
+  "lessons": [
+   "A rule nobody rereads is not a rule: daily reviews read recent research notes, not the weekly review, so its plans got lost.",
+   "We moved the BTC trigger from $46k to $48k to $50k as the price rose. That is hesitation, not discipline.",
+   "'Several days of solid inflows' is too vague to act on or to check afterwards. Triggers need numbers.",
+   "One winning trade over three days proves little, and part of BTC's bounce was short sellers being forced out."
+  ],
+  "next_week": [
+   "Monday: move £700 of cash into SPY unless the S&P is below 7,000. This is the main change.",
+   "Monday: sell JNJ and put the money into SPY, as last week's rule said, unless new company news changes the case.",
+   "BTC, one rule: add £300 after a daily close (midnight UTC) above $50k, or 3 straight ETF inflow days totalling $300m+.",
+   "BTC downside: a daily close below $42.4k means reviewing a cut. The old plan to buy below $41k is dropped, as it conflicted.",
+   "Decide on JPM before its 14 January results. Watch Wednesday's Fed minutes and the chip bill's 1 January deadline."
+  ],
+  "body_markdown": "**Stocks.** The S&P 500 rose 1.8% in a holiday-shortened week, helped by a six-month extension of the US-China trade truce, even though core inflation was 3.4% and a January rate rise is about 85% priced in. Our shares slightly beat the index. The 27% held in cash turned that into a 0.4-point loss against it.\n\n**Crypto.** Bitcoin fell to about $44.5k on Monday, then recovered to about $50k. ETFs lost $294m on Monday and Tuesday, then took in $301m on Wednesday and Christmas Eve, so the week was roughly flat at +$7.6m. With more than half the pot in cash, we caught less than half of the rise.\n\n**Did the reasons hold up?** T0009 was bought on two closes above $46k and a small ETF inflow. The much bigger inflow the next day supported that reason. Keeping it small because of the options expiry cost us a little, since the expiry passed without a sell-off.\n\n**Luck or skill?** Mostly neither. Cash still drives both results. It helped when prices fell in early December and has hurt since. The crypto lead over Bitcoin since the start comes from that early fall.\n\n**Process failure.** Last week's review set dated plans for cash, JNJ and Bitcoin, and the daily reviews did not follow them. The direct cost was small: £700 in SPY all week would have made about £13, and the missed £300 of BTC very little. The habit matters more than the money.\n\nStock prices are Thursday's early close. Bitcoin is from 18:13 UTC on Sunday. Fictional money, not financial advice.\n\nSources: [Vista Partners weekly summary](https://vistapglobal.com/weekly-market-summary-wall-street-starts-the-santa-claus-rally-window-with-a-christmas-eve-gain-dow-at-50-5k-thursday-december-24-2026-ant-eprx-modd-mrna-nvda-panw-ser-spcx-tsla/), [CryptoTicker week 52](https://cryptoticker.io/en/crypto-market-week-52-2026/), [crypto.news ETF inflows](https://crypto.news/bitcoin-etfs-281m-christmas-eve-inflows/), [Global View on Sunday's BTC rise](https://global-view.com/market-desk/sunday-bitcoin-recovery-50000/).",
+  "ts": "2026-12-27T18:14:57Z"
  }
 ]
