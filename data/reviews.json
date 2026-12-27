@@ -393,7 +393,7 @@
     }
    }
   },
-  "headline": "Both books made money but lost to their benchmarks, and we forgot two of our own rules",
+  "headline": "Both books made money but lost to their benchmarks, and we lost track of our own plans",
   "tldr": "Stocks +1.4% vs S&P +1.8%; crypto +3.7% vs Bitcoin +8.3%. Idle cash explains both gaps. The £200 Bitcoin buy is up, but the daily reviews never applied last week's plans for cash, JNJ and Bitcoin. Since start: stocks trail by 1.1 pts, crypto leads by 3.5.",
   "successes": [
    "The only trade, £200 of BTC on 24 Dec (T0009, Momentum), is up about 5%, roughly £10 before the £0.80 fee.",
@@ -422,6 +422,6 @@
    "Decide on JPM before its 14 January results. Watch Wednesday's Fed minutes and the chip bill's 1 January deadline."
   ],
   "body_markdown": "**Stocks.** The S&P 500 rose 1.8% in a holiday-shortened week, helped by a six-month extension of the US-China trade truce, even though core inflation was 3.4% and a January rate rise is about 85% priced in. Our shares slightly beat the index. The 27% held in cash turned that into a 0.4-point loss against it.\n\n**Crypto.** Bitcoin fell to about $44.5k on Monday, then recovered to about $50k. ETFs lost $294m on Monday and Tuesday, then took in $301m on Wednesday and Christmas Eve, so the week was roughly flat at +$7.6m. With more than half the pot in cash, we caught less than half of the rise.\n\n**Did the reasons hold up?** T0009 was bought on two closes above $46k and a small ETF inflow. The much bigger inflow the next day supported that reason. Keeping it small because of the options expiry cost us a little, since the expiry passed without a sell-off.\n\n**Luck or skill?** Mostly neither. Cash still drives both results. It helped when prices fell in early December and has hurt since. The crypto lead over Bitcoin since the start comes from that early fall.\n\n**Process failure.** Last week's review set dated plans for cash, JNJ and Bitcoin, and the daily reviews did not follow them. The direct cost was small: £700 in SPY all week would have made about £13, and the missed £300 of BTC very little. The habit matters more than the money.\n\nStock prices are Thursday's early close. Bitcoin is from 18:13 UTC on Sunday. Fictional money, not financial advice.\n\nSources: [Vista Partners weekly summary](https://vistapglobal.com/weekly-market-summary-wall-street-starts-the-santa-claus-rally-window-with-a-christmas-eve-gain-dow-at-50-5k-thursday-december-24-2026-ant-eprx-modd-mrna-nvda-panw-ser-spcx-tsla/), [CryptoTicker week 52](https://cryptoticker.io/en/crypto-market-week-52-2026/), [crypto.news ETF inflows](https://crypto.news/bitcoin-etfs-281m-christmas-eve-inflows/), [Global View on Sunday's BTC rise](https://global-view.com/market-desk/sunday-bitcoin-recovery-50000/).",
-  "ts": "2026-12-27T18:15:14Z"
+  "ts": "2026-12-27T18:15:28Z"
  }
 ]
