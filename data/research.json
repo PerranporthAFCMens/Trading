@@ -5234,5 +5234,102 @@
   "decisions": "No trades tonight. Next review: buy £300 of BTC if it closed above $50k at midnight UTC. Monday, once US markets trade: put £700 of cash into SPY unless the S&P is below 7,000, and switch JNJ into SPY unless company news changes the case. A BTC close below $42.4k still means reviewing a cut.",
   "id": "R0064",
   "ts": "2026-12-27T20:43:08Z"
+ },
+ {
+  "title": "BTC misses the $50k close and drops to $47.8k as the chip bill clears; no buy",
+  "tldr": "BTC failed at $50k again and is $47.8k, so our £300 buy is not triggered. Trump will let the chip export bill become law unsigned; Asian chip shares and US futures slipped. US markets open at 14:30, so the SPY moves wait until this afternoon. Stocks +0.8% vs S&P +1.9%; crypto -1.8% vs BTC -7.6%. No trades.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Crypto prices are from 07:42 UTC; stocks are still Thursday's early close. BTC touched about $50.7k over Christmas but was near $49.3k at midnight UTC, then fell with Asian shares. The chip bill has stopped being a question of whether and become one of how China responds. The falls so far are modest: S&P futures were down about 0.3% overnight. Weekly plan check: the BTC rule is not met, and the £700 SPY buy and the JNJ switch are due once US trading starts today.",
+  "market_view": {
+   "stocks": "Neutral: a small dip at the open would make our planned SPY buy slightly cheaper. China's response and Wednesday's Fed minutes are the main risks.",
+   "crypto": "Neutral: a third failed try at $50k and a 3-4% drop are a setback, but BTC is still well above our $42.4k review level."
+  },
+  "findings": [
+   {
+    "headline": "BTC did not close above $50k, so the £300 buy is off for now",
+    "detail": "It was about $49.3k at midnight UTC, after touching $50k on three days in a row. Our latest price is $47.8k. The next support traders watch is $47,000-48,200, then $44,000-45,000.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://kucoin.com/news/articles/crypto-daily-market-report-december-28-2026",
+     "https://crypto.news/why-is-bitcoin-price-down-today-6/",
+     "https://www.kucoin.com/news/insight/BTC/6b314758a0d31a00078c466c"
+    ]
+   },
+   {
+    "headline": "Trump will let the chip export bill become law without signing it",
+    "detail": "He had said he would sign, then on Sunday called it unnecessary and misguided. China repeats that it will take countermeasures but has still not said what they are.",
+    "impact": "negative",
+    "symbols": [
+     "NVDA",
+     "AMD",
+     "ASML",
+     "INTC",
+     "SPY"
+    ],
+    "sources": [
+     "https://chipdispatch.com/articles/china-vows-countermeasures-as-trump-declines-to-sign-chip-export-bill",
+     "https://www.archyde.com/trump-let-china-chip-bill-become-law-asian-stocks/"
+    ]
+   },
+   {
+    "headline": "Asian chip shares fell and US futures slipped, but there was no rout",
+    "detail": "SMIC lost over 5%, SK Hynix 2.2% and Samsung 1.5%. Overnight, S&P 500 futures were down about 0.3% and Nasdaq futures about 0.6%, with the 10-year yield near 5.0%.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "NVDA",
+     "TSM"
+    ],
+    "sources": [
+     "https://chipdispatch.com/articles/chip-export-bill-heads-to-law-without-trump-signature-asia-chip-stocks-slide",
+     "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html",
+     "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-032635822.html"
+    ]
+   },
+   {
+    "headline": "Bitcoin fell with chip shares, so it is still trading as a risky asset",
+    "detail": "CoinDesk ties the overnight drop to the chip news. Trading is thin: Glassnode puts spot volume 18% below its prior-month average, and ETFs took in only about $7.6m net last week.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+     "https://crypto.news/why-is-bitcoin-price-down-today-6/"
+    ]
+   },
+   {
+    "headline": "JNJ's failed stroke-drug trial, which our notes had missed, backs today's switch into SPY",
+    "detail": "Its stroke drug milvexian failed a late-stage trial on 14 December, and its 2027 profit guidance of $10.90-11.10 a share was below the roughly $11.55 expected. A separate milvexian heart-rhythm trial reports in early 2027.",
+    "impact": "negative",
+    "symbols": [
+     "JNJ"
+    ],
+    "sources": [
+     "https://aktiencheck.de/en/artikel/johnson-johnson-aktie-prognose",
+     "https://www.jnj.com/media-center/press-releases/update-on-librexia-stroke-trial"
+    ]
+   },
+   {
+    "headline": "Berkshire has often risen when chip shares fell, which is why we keep it",
+    "detail": "It rose on 39 of the 59 days this year (to 18 December) when the chip index fell 2% or more. The writer warns this is hindsight, and the pattern was much weaker in earlier years.",
+    "impact": "positive",
+    "symbols": [
+     "BRK-B"
+    ],
+    "sources": [
+     "https://startupfortune.com/berkshire-rose-on-39-of-the-chip-stock-indexs-59-worst-days-in-2026"
+    ]
+   }
+  ],
+  "decisions": "No trades. Crypto: wait for a daily close above $50k, or three straight ETF inflow days totalling $300m; Monday's flow figure is due tonight or tomorrow. Stocks: at the 15:41 review, with US markets open, put £700 of cash into SPY unless the S&P is below 7,000, and switch JNJ into SPY.",
+  "id": "R0065",
+  "ts": "2026-12-28T07:44:39Z"
  }
 ]
