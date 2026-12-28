@@ -229,5 +229,59 @@
   "gbp_value": 200.0,
   "fee_gbp": 0.8,
   "cash_after": 2600.0
+ },
+ {
+  "id": "T0010",
+  "ts": "2026-12-28T15:43:29Z",
+  "portfolio": "stocks",
+  "side": "sell",
+  "symbol": "JNJ",
+  "name": "Johnson & Johnson",
+  "category": "Sector rotation",
+  "reason": "JNJ has not earned its place, so we are moving the money into the index at a small loss. Its stroke drug failed a late-stage trial on 14 December and its 2027 profit guidance came in below forecasts. The weekly review set this sale for today unless company news changed the case, and none has. The cost is losing a defensive holding on a day when markets are nervous.",
+  "sources": [
+   "https://www.jnj.com/media-center/press-releases/update-on-librexia-stroke-trial",
+   "https://aktiencheck.de/en/artikel/johnson-johnson-aktie-prognose"
+  ],
+  "research_id": "R0066",
+  "confidence": "medium",
+  "horizon": "months",
+  "price_gbp": 202.820186,
+  "price_native": 259.19,
+  "currency": "USD",
+  "price_time": "2026-12-28T15:42:05Z",
+  "fx_gbpusd": 1.27793,
+  "qty": 1.9224954572500934,
+  "gbp_value": 389.92,
+  "fee_gbp": 0.58,
+  "realised_pnl_gbp": -10.66,
+  "avg_cost_gbp": 208.0629103655483,
+  "cash_after": 1739.34
+ },
+ {
+  "id": "T0011",
+  "ts": "2026-12-28T15:43:42Z",
+  "portfolio": "stocks",
+  "side": "buy",
+  "symbol": "SPY",
+  "name": "SPDR S&P 500 ETF",
+  "category": "Index core",
+  "reason": "Idle cash is a large part of why we trail the S&P 500, so £700 of it plus the £389 from selling JNJ goes into the index. The weekly review planned this for today unless the S&P 500 was below 7,000, and it is at 7,398. The Cuba strike and chip law have cost it only about 0.4% today, and officials say no further strikes are planned. We keep about 13% in cash in case Fed minutes or China's response cause a bigger fall.",
+  "sources": [
+   "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+   "https://compound.ie/news/us-strike-cuba-markets-oil-dollar-gold/"
+  ],
+  "research_id": "R0066",
+  "confidence": "medium",
+  "horizon": "months",
+  "price_gbp": 576.393073,
+  "price_native": 736.59,
+  "currency": "USD",
+  "price_time": "2026-12-28T15:42:14Z",
+  "fx_gbpusd": 1.27793,
+  "qty": 1.887090669460561,
+  "gbp_value": 1089.34,
+  "fee_gbp": 1.63,
+  "cash_after": 650.0
  }
 ]

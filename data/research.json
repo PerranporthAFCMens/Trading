@@ -5331,5 +5331,98 @@
   "decisions": "No trades. Crypto: wait for a daily close above $50k, or three straight ETF inflow days totalling $300m; Monday's flow figure is due tonight or tomorrow. Stocks: at the 15:41 review, with US markets open, put £700 of cash into SPY unless the S&P is below 7,000, and switch JNJ into SPY.",
   "id": "R0065",
   "ts": "2026-12-28T07:44:39Z"
+ },
+ {
+  "title": "US strikes Cuba and chips slip, but the dip is small: idle cash and JNJ go into SPY",
+  "tldr": "The S&P 500 is down 0.4% after a US strike on Cuba and the China chip law, a mild reaction. We went ahead with our planned moves: £700 of cash and all of JNJ (about £390) into SPY. BTC is $48.7k, below our $50k buy line, so no crypto trade. Before trades: stocks +0.6% vs S&P +1.3%; crypto -1.1% vs BTC -6.1%.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Prices are live from 15:42 UTC, about an hour into US trading. The Cuba strike is new since this morning, so we checked whether it should stop the planned trades. It should not: officials say no more strikes are planned, oil is almost unchanged and the S&P 500 at 7,398 is well above our 7,000 cut-off. Weekly plan check: both stock moves are done today; the BTC rule is not met; the JPM decision is still due before 14 January.",
+  "market_view": {
+   "stocks": "Neutral: we are moving closer to the index because idle cash and JNJ were not earning their place, not because we expect a rally. Fed minutes on Wednesday and China's response are the next tests.",
+   "crypto": "Neutral: BTC has recovered from an overnight low near $47.7k but still trades like a risky asset and has not closed above $50k."
+  },
+  "findings": [
+   {
+    "headline": "The US struck a Havana shipyard overnight; markets dipped rather than panicked",
+    "detail": "US officials say no further strikes are planned, though Trump threatened a stronger attack if Cuba retaliates. Brent crude rose about $1, then fell back to roughly $91.",
+    "impact": "negative",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://compound.ie/news/us-strike-cuba-markets-oil-dollar-gold/",
+     "https://eurasiabusinessnews.com/2026/12/28/stock-market-today-december-28-2026-stocks-fall-and-the-dollar-strengthens-after-u-s-strikes-cuba/"
+    ]
+   },
+   {
+    "headline": "Chip shares lead the falls as the China export law heads into force on 1 January",
+    "detail": "In early trading Nvidia fell about 2% and Micron about 3%, while US rare earth miners rose on the idea that China may restrict supplies. I found no announced Chinese measure yet.",
+    "impact": "negative",
+    "symbols": [
+     "NVDA",
+     "AMD",
+     "INTC",
+     "SPY"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+     "https://foxbusiness.com/markets/stocks-12-28-2026"
+    ]
+   },
+   {
+    "headline": "Smaller US companies rose in early trading, so the selling is not across the board",
+    "detail": "The Russell 2000 was up about 0.5% while the Nasdaq was down about 0.75%. The VIX fear gauge rose to about 17, still well below its 10 December close of 26.",
+    "impact": "neutral",
+    "symbols": [
+     "IWM",
+     "SPY"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+     "https://247wallst.com/investing/2026/12/28/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-13/"
+    ]
+   },
+   {
+    "headline": "Berkshire is up again on a down day and close to its record high",
+    "detail": "It had gained 17% this year to 24 December against 8.6% for the S&P 500, and holds about $352bn in cash and Treasury bills. That is the cushion we bought it for.",
+    "impact": "positive",
+    "symbols": [
+     "BRK-B"
+    ],
+    "sources": [
+     "https://fool.com/investing/2026/12/28/berkshire-hathaway-is-closing-out-the-year-near-an-all-time-high-here-s-what-could-power-the-stock-in-2027"
+    ]
+   },
+   {
+    "headline": "No new JNJ news to stop the sale, although it is up 0.6% today",
+    "detail": "The case remains the failed stroke-drug trial of 14 December and 2027 profit guidance below forecasts. Selling gives up some protection if markets fall further.",
+    "impact": "neutral",
+    "symbols": [
+     "JNJ"
+    ],
+    "sources": [
+     "https://www.jnj.com/media-center/press-releases/update-on-librexia-stroke-trial",
+     "https://www.stocktitan.net/overview/JNJ/"
+    ]
+   },
+   {
+    "headline": "Bitcoin ETFs need inflows today to complete our second buy rule",
+    "detail": "They took in $19.8m and $281.7m on the last two trading days, just over $301m. Today's figure arrives tonight or tomorrow; any net inflow would make three days in a row.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://btc-pulse.com/bitcoin/bitcoin-etf-flows-december-2026/",
+     "https://dailycoin.com/bitcoin-drops-trump-cuba-strike-etf-flows-soft"
+    ]
+   }
+  ],
+  "decisions": "Sell all JNJ and buy SPY with the proceeds, plus £700 of idle cash into SPY; keep BRK-B and JPM. No crypto trade: add £300 only after a daily close above $50k or a third straight ETF inflow day, and review a cut below $42.4k.",
+  "id": "R0066",
+  "ts": "2026-12-28T15:43:29Z"
  }
 ]
