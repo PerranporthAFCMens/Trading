@@ -5424,5 +5424,97 @@
   "decisions": "Sell all JNJ and buy SPY with the proceeds, plus £700 of idle cash into SPY; keep BRK-B and JPM. No crypto trade: add £300 only after a daily close above $50k or a third straight ETF inflow day, and review a cut below $42.4k.",
   "id": "R0066",
   "ts": "2026-12-28T15:43:29Z"
+ },
+ {
+  "title": "Stocks recover most of the Cuba dip, Mt. Gox moves $1.66bn of Bitcoin; no trades",
+  "tldr": "The S&P 500 is down only 0.2% near the close, so this afternoon's SPY purchase is slightly ahead. BTC is $48.6k, below our $50k buy line, and today's ETF figure is not out yet. Weak US debt auctions and a big Mt. Gox coin transfer are reasons to wait. Stocks +0.8% vs S&P +1.7%; crypto -1.2% vs BTC -6.3%. No trades.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Prices are live from 20:42 UTC, about 18 minutes before the US close. The day's scares faded in shares: the S&P 500 went from 0.5% down in early trading to 0.2% down. Bonds and Bitcoin give less comfort. Weekly plan check: both stock moves were made this afternoon; neither BTC buy rule is confirmed; the JPM decision is still due before its 14 January results.",
+  "market_view": {
+   "stocks": "Neutral: the market absorbed the Cuba strike well, but weak demand for US debt and Wednesday's Fed minutes could push borrowing costs up in a thin week.",
+   "crypto": "Neutral: BTC is about $900 above its overnight low, but it has not recovered as well as shares and has a new worry in the Mt. Gox coins."
+  },
+  "findings": [
+   {
+    "headline": "The S&P 500 has won back more than half of its early fall and sits at 7,417",
+    "detail": "It was down about 0.5% at 7,393 in early trading. Trump said no more strikes on Cuba are planned unless it retaliates, and US crude oil fell more than 1%.",
+    "impact": "positive",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html",
+     "https://www.tradingnews.com/news/stock-market-today-sp-500-spx-eyes-7500-target-nasdaq-ixic-dow-dji-slip-mu-drops-kss-jumps",
+     "https://www.koreatimes.co.kr/world/20261229/wall-st-falls-as-china-chip-bill-cuba-strikes-rattle-markets"
+    ]
+   },
+   {
+    "headline": "Two US debt auctions drew weak demand, keeping pressure on borrowing costs",
+    "detail": "The two-year note sold at 4.864%, its highest since May 2024, with the weakest bidding since March. The five-year sold at 4.888%, slightly worse than traders expected for the 14th sale running.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "TLT"
+    ],
+    "sources": [
+     "https://econotimes.com/U-S-Two-Year-Treasury-Auction-Yield-Hits-Highest-Level-Since-2024-1790232",
+     "https://www.tokenpost.com/news/investing/83162"
+    ]
+   },
+   {
+    "headline": "Wednesday's Fed minutes are the next test, with a January rate rise about 85% priced in",
+    "detail": "That figure is from futures on 24 December, which also implied about a 61% chance of another rise in March. The minutes are due at 19:00 UK time.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://kalkine.com/news/general-news/how-will-markets-read-the-fed-minutes-on-december-30-with-january-hike-odds-near-85"
+    ]
+   },
+   {
+    "headline": "Mt. Gox wallets moved 34,358 BTC ($1.66bn), nearly everything they had left",
+    "detail": "The failed exchange's coins went to unlabelled addresses early today. No sale or creditor payout is confirmed, and the repayment deadline is October 2027, but it adds a risk of extra selling.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://en.cryptonomist.ch/2026/12/28/mt-gox-transfer/",
+     "https://piqmarkets.com/story/mt-gox-transfers-34-358-bitcoin-as-repayment-deadline-moves-to-2027"
+    ]
+   },
+   {
+    "headline": "BTC is $48.6k, and today's ETF flows will decide whether our second buy rule is met",
+    "detail": "The last two trading days brought in $19.8m and $281.7m. Any net inflow today makes three in a row totalling over $300m, but the figure is published after the US close.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.tftc.io/bitcoin-etf-flows/december-2026",
+     "https://tokenpost.com/news/investing/83116"
+    ]
+   },
+   {
+    "headline": "JPM is flat today; forecasts point to 25% higher profit per share on 14 January",
+    "detail": "Analysts expect $5.81 a share against $4.63 a year earlier, on revenue up about 11%. Expectations that high can disappoint, so we will decide whether to hold through results nearer the date.",
+    "impact": "neutral",
+    "symbols": [
+     "JPM"
+    ],
+    "sources": [
+     "https://businessupturn.com/usa/money/us-markets/jpmorgan-chase-earnings-forecast-points-to-25-profit-growth-as-january-14-results-approach/"
+    ]
+   }
+  ],
+  "decisions": "No trades: the planned stock moves were made five hours ago and nothing since changes them. Next review: add £300 of BTC if Monday's ETF flows were positive, or after a midnight UTC close above $50k; first check whether the Mt. Gox coins are being sold. A close below $42.4k still means reviewing a cut.",
+  "id": "R0067",
+  "ts": "2026-12-28T20:43:44Z"
  }
 ]
