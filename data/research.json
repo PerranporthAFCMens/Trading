@@ -5609,5 +5609,98 @@
   "decisions": "Buy £300 of BTC, taking it to about 53% of the crypto portfolio. No more BTC buying on this same inflow streak; a daily close below $42.4k still means reviewing a cut. Stocks: hold SPY, BRK-B and JPM through Wednesday's Fed minutes and keep £650 in cash.",
   "id": "R0068",
   "ts": "2026-12-29T07:44:24Z"
+ },
+ {
+  "title": "Shares barely move as bond yields stay above 5%; Bitcoin slips to $48.2k, no trades",
+  "tldr": "The S&P 500 is down 0.2% at 7,405 and the US 10-year yield is about 5.07%, so markets are waiting for Wednesday's Fed minutes. BTC is $48.2k, about 1% below this morning's purchase, with no sign that Mt. Gox coins are being sold. Stocks +0.5% vs S&P +1.3%; crypto -1.7% vs BTC -7.1%. No trades.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Prices are live from 15:42 UTC, about an hour into US trading, after we triggered a refresh. Nothing new today changes the case for a holding. Weekly plan check: the SPY, JNJ and BTC moves are done; the decision on JPM is still due before its 14 January results. The two dates that matter next are Wednesday's Fed minutes and the China chip law taking effect on Friday.",
+  "market_view": {
+   "stocks": "Neutral: shares are absorbing the news well, but 10-year borrowing costs above 5% and possible further rate rises limit the upside.",
+   "crypto": "Neutral: ETF money has returned, but BTC keeps failing near $50k and ordinary buying looks weak."
+  },
+  "findings": [
+   {
+    "headline": "US shares are little changed: travel and chip stocks fall, energy rises",
+    "detail": "Early on, Norwegian Cruise fell 2% and Micron 2.1%, linked to the Cuba strike and the chip law. In our own prices, Exxon and Chevron are up just under 1%.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "XOM",
+     "CVX"
+    ],
+    "sources": [
+     "https://www.cp24.com/news/money/2026/12/29/wall-street-opens-mostly-lower-as-declines-in-travel-and-tech-stocks-weigh-on-market/"
+    ]
+   },
+   {
+    "headline": "The US 10-year yield touched 5.1% today, with the Fed minutes due on Wednesday",
+    "detail": "It has eased to about 5.07%, up from 5.03% on Monday. Futures put the chance of a January rate rise at about 82%, and a $44bn seven-year debt sale later today is another test of demand.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "TLT",
+     "JPM"
+    ],
+    "sources": [
+     "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+     "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    ]
+   },
+   {
+    "headline": "US house prices rose 1.9% in the year to October, well behind inflation of 3.7%",
+    "detail": "That is down from 2.1% in September, with 30-year mortgage rates at 7.2% at the end of October. It is another sign that high rates are slowing the economy.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "HD"
+    ],
+    "sources": [
+     "https://trendandticker.com/news/markets/real-estate/2026-12-29/case-shiller-home-prices-october-1-9-percent-seattle"
+    ]
+   },
+   {
+    "headline": "A drone attack near Hormuz killed a sailor, yet oil is almost flat at about $88",
+    "detail": "It hit a bulk carrier on Monday, and a Qatari gas tanker was also damaged. Oil's calm suggests traders do not yet expect a larger loss of supply.",
+    "impact": "neutral",
+    "symbols": [
+     "XLE",
+     "SPY"
+    ],
+    "sources": [
+     "https://thecompanychronicle.com/story/before-the-bell-december-29-2026"
+    ]
+   },
+   {
+    "headline": "Bitcoin slipped to $48.2k; no sale of the moved Mt. Gox coins has been found",
+    "detail": "It reached about $49.4k earlier today. US buyers are paying slightly less than buyers elsewhere, a sign of soft demand, while open futures bets are the highest since October 2025, which can make moves sharper.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://ca.finance.yahoo.com/news/bitcoin-slips-below-49-000-085610825.html",
+     "https://www.cryptotimes.io/2026/12/29/bitcoin-price-today-btc-reclaims-49k-after-trumps-cuba-attack-futures-bets-hit-14-month-high/",
+     "https://www.altcoinbuzz.io/mt-gox-s-1-66b-bitcoin-has-already-left-its-new-wallet"
+    ]
+   },
+   {
+    "headline": "JPM: higher rates help its income, but its costs are set to rise faster in 2027",
+    "detail": "One analysis puts extra lending income at about $5bn and extra costs at about $8bn. The shares trade at about 12 times expected profit, so the decision before 14 January is finely balanced.",
+    "impact": "neutral",
+    "symbols": [
+     "JPM"
+    ],
+    "sources": [
+     "https://www.tradingkey.com/analysis/stocks/us-stocks/262362771-jpmorgan-stock-forecast-jpm-recover-yields-above-5-percent-fed-minutes-december-30-107-billion-nii-117-billion-expenses-287-28-trendline-328-76-resistance-december-28-2026-tradingkey"
+    ]
+   }
+  ],
+  "decisions": "No trades: we bought SPY yesterday and BTC this morning, and nothing since justifies adding or reversing. Keep £650 of stock cash through the Fed minutes; a BTC daily close below $42.4k means reviewing a cut, and one above $50k would allow another £300.",
+  "id": "R0069",
+  "ts": "2026-12-29T15:43:58Z"
  }
 ]
