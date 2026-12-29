@@ -5702,5 +5702,100 @@
   "decisions": "No trades: we bought SPY yesterday and BTC this morning, and nothing since justifies adding or reversing. Keep £650 of stock cash through the Fed minutes; a BTC daily close below $42.4k means reviewing a cut, and one above $50k would allow another £300.",
   "id": "R0069",
   "ts": "2026-12-29T15:43:58Z"
+ },
+ {
+  "title": "Worst seven-year US debt sale in years keeps yields above 5%; we wait for the Fed minutes",
+  "tldr": "The S&P 500 is down 0.3% at 7,394 after the weakest seven-year US debt sale since 2021. A weaker pound still lifted our stocks in GBP. BTC slipped to $47.9k, between our buy and review levels. Stocks +0.9% vs S&P +1.7%; crypto -1.7% vs BTC -7.2%. No trades before Wednesday's Fed minutes.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Prices are live from 20:42 UTC, about 18 minutes before the US close, after we triggered a refresh. The new facts are a third weak US debt sale in two days and a code theft at Alphabet, which we do not own directly. Neither breaks the case for a holding. Weekly plan check: the SPY, JNJ and BTC moves are done; the JPM decision is still due before its 14 January results.",
+  "market_view": {
+   "stocks": "Neutral: falls are small, but weak demand for US debt keeps borrowing costs high, and the Fed minutes at 19:00 UK time on Wednesday could move them again.",
+   "crypto": "Neutral with a cautious lean: BTC has again failed to hold $50k and Monday's ETF inflow was about half the previous one."
+  },
+  "findings": [
+   {
+    "headline": "The $44bn seven-year US debt sale drew the weakest bidding since December 2021",
+    "detail": "It sold at 4.985%, up from 4.708% last time, and missed the expected yield by the most since December 2023. Monday's two- and five-year sales were weak too, which points to borrowing costs staying high.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "TLT",
+     "JPM"
+    ],
+    "sources": [
+     "https://www.tokenpost.com/news/investing/83718",
+     "https://pro.thestreet.com/stock-market-today/2026-12-29"
+    ]
+   },
+   {
+    "headline": "Chip shares led a small fall; energy was the only sector up at midday",
+    "detail": "The main chip index was down 1.5% at midday with every member lower. In our own prices near the close, the Nasdaq 100 fund is down 0.6%, Nvidia 1.3%, and Exxon is up 1.0%.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "NVDA",
+     "XOM"
+    ],
+    "sources": [
+     "https://pro.thestreet.com/stock-market-today/2026-12-29"
+    ]
+   },
+   {
+    "headline": "Alphabet says an intruder copied code from two Gemini 4 models; shares are down 1.4%",
+    "detail": "The company says it found no access to customer, user or training data. We hold Alphabet only through SPY, so the effect on us is small.",
+    "impact": "negative",
+    "symbols": [
+     "GOOGL",
+     "SPY"
+    ],
+    "sources": [
+     "https://ca.investing.com/news/stock-market-news/google-discloses-cyberattack-targeting-gemini-model-testing-environment-5030894",
+     "https://thecompanychronicle.com/story/google-gemini-4-code-stolen-8-k-alphabet-december-29-2026"
+    ]
+   },
+   {
+    "headline": "China repeats its threat to retaliate over the chip law, with a 1 January signing deadline",
+    "detail": "Reports say Beijing is weighing limits on rare earth exports, but I found no measure announced. Rare earth miners such as USA Rare Earth rose again in early trading.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "NVDA"
+    ],
+    "sources": [
+     "https://en.coinotag.com/china-foreign-ministry-warns-retaliation-us-chip-bill-rare-earth-exposure",
+     "https://ceoeconomy.com/article/china-weighs-rare-earth-export-ban-as-trump-prepares-to-sign-ai-chip-e",
+     "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    ]
+   },
+   {
+    "headline": "Bitcoin slipped to $47.9k after again failing to hold $50k",
+    "detail": "Analysts see support near $47,300. Monday's $147.8m ETF inflow was about 48% smaller than the one before, and Tuesday's figure is not out yet. The latest reports still show no confirmed sale of the Mt. Gox coins.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://crypto.news/bitcoin-price-47k-support-christmas-rally",
+     "https://thecryptobasic.com/2026/12/29/tcb-daily-edition-what-happened-in-crypto-on-december-29-2026"
+    ]
+   },
+   {
+    "headline": "JPM is flat, but options traders are leaning cautious before its 14 January results",
+    "detail": "Bets on a fall outnumber bets on a rise by 2.2 to 1, against a usual 1.2 to 1. Options suggest roughly even odds of a move larger than 4.3% around the results.",
+    "impact": "neutral",
+    "symbols": [
+     "JPM"
+    ],
+    "sources": [
+     "https://www.gurufocus.com/news/9274543/jpm-stock-dips-as-put-buying-jumps-before-earnings"
+    ]
+   }
+  ],
+  "decisions": "No trades: nothing today breaks the case for a holding, and buying hours before the Fed minutes would be a guess. Keep £650 of stock cash. A BTC daily close below $42.4k means reviewing a cut; one above $50k would allow another £300.",
+  "id": "R0070",
+  "ts": "2026-12-29T20:44:08Z"
  }
 ]
