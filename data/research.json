@@ -5516,5 +5516,98 @@
   "decisions": "No trades: the planned stock moves were made five hours ago and nothing since changes them. Next review: add £300 of BTC if Monday's ETF flows were positive, or after a midnight UTC close above $50k; first check whether the Mt. Gox coins are being sold. A close below $42.4k still means reviewing a cut.",
   "id": "R0067",
   "ts": "2026-12-28T20:43:44Z"
+ },
+ {
+  "title": "Third day of Bitcoin ETF inflows completes our buy rule: £300 more BTC",
+  "tldr": "Bitcoin ETFs took in $147.8m on Monday, a third inflow day in a row ($449m in total). That meets our buy rule, so we added £300 of BTC at $48.6k. US shares closed only 0.2% down and are shut until 14:30, so no stock trades. Before the trade: stocks +0.7% vs S&P +1.6%; crypto -1.1% vs BTC -6.2%.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Crypto prices are from 07:42 UTC; stock prices are Monday's close. The weekly plan asked for £300 of BTC after three ETF inflow days totalling at least $300m, and Monday's figure settles it. The other check, whether the Mt. Gox coins are being sold, turned up no evidence of a sale, though nobody has explained the move. Weekly plan check: SPY, JNJ and now BTC are done; the JPM decision is still due before 14 January.",
+  "market_view": {
+   "stocks": "Neutral: shares recovered from both the Cuba strike and the chip law news, and Asia rose today. A 10-year yield near 5.06% and Wednesday's Fed minutes are the main risks.",
+   "crypto": "Neutral: ETF demand has improved, but BTC has not closed above $50k and little is happening on the network. This is a rule-based addition, not a strong call."
+  },
+  "findings": [
+   {
+    "headline": "Bitcoin ETFs took in $147.8m on Monday, the third inflow day in a row",
+    "detail": "The three days add up to $449.3m, above our $300m threshold, and no fund had withdrawals on Monday. Almost all the money went into two funds, and December as a whole is still heavily negative.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.bitbase.com/news/bitcoin-etfs-draw-449-3m-in-three-days-as-fidelity-recovers-10b-milestone",
+     "https://www.tokenpost.com/news/investing/83332"
+    ]
+   },
+   {
+    "headline": "No sign so far that the $1.66bn of Mt. Gox coins is being sold",
+    "detail": "Reports on Monday had nearly all of it sitting in six new, unlabelled addresses with no traced exchange deposits. The estate has not explained the move, so a later sale or creditor payout is still possible.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://airdropalert.com/blogs/mt-gox-wallets/",
+     "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity"
+    ]
+   },
+   {
+    "headline": "BTC is $48.6k: still under $50k, with the network unusually quiet",
+    "detail": "It was about $49.0k at midnight UTC. Glassnode reports active addresses at their lowest since its records began in 2020, which argues for keeping the purchase small.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026",
+     "https://en.coin-turk.com/bitcoin-etf-inflows-reach-147-8-million-network-activity-hits-new-low/"
+    ]
+   },
+   {
+    "headline": "The S&P 500 closed just 0.2% down at 7,419 and chip shares finished higher",
+    "detail": "The main chip index fell as much as 1.8% early on but ended up 0.8%. Asian markets followed on Tuesday, with Japan, South Korea and Taiwan all rising, while US futures were flat.",
+    "impact": "positive",
+    "symbols": [
+     "SPY",
+     "NVDA",
+     "ASML"
+    ],
+    "sources": [
+     "https://pro.thestreet.com/market-commentary/stocks-shake-off-most-of-a-cuba-driven-drop-as-semiconductors-reverse-higher",
+     "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rebound-investors-shrug-040339896.html"
+    ]
+   },
+   {
+    "headline": "Iran says three tankers hit mines in the Strait of Hormuz; oil rose about 1%",
+    "detail": "The claim comes from Iran's Revolutionary Guard and is not independently verified. Brent was near $89, and the US 10-year yield rose to about 5.06%.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "XLE"
+    ],
+    "sources": [
+     "https://www.iranintl.com/en/202612299619",
+     "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/"
+    ]
+   },
+   {
+    "headline": "Berkshire rose again on a down day, while JPM was flat",
+    "detail": "BRK-B gained 0.2% on Monday and trades near its 52-week high. I found no new company news that changes the case for either holding.",
+    "impact": "neutral",
+    "symbols": [
+     "BRK-B",
+     "JPM"
+    ],
+    "sources": [
+     "https://www.zacks.com/stock/news/3051394/brkb-stock-trades-near-52-week-high-more-upside-potential-left"
+    ]
+   }
+  ],
+  "decisions": "Buy £300 of BTC, taking it to about 53% of the crypto portfolio. No more BTC buying on this same inflow streak; a daily close below $42.4k still means reviewing a cut. Stocks: hold SPY, BRK-B and JPM through Wednesday's Fed minutes and keep £650 in cash.",
+  "id": "R0068",
+  "ts": "2026-12-29T07:44:24Z"
  }
 ]

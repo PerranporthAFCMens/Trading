@@ -283,5 +283,31 @@
   "gbp_value": 1089.34,
   "fee_gbp": 1.63,
   "cash_after": 650.0
+ },
+ {
+  "id": "T0012",
+  "ts": "2026-12-29T07:44:37Z",
+  "portfolio": "crypto",
+  "side": "buy",
+  "symbol": "BTC",
+  "name": "Bitcoin",
+  "category": "Momentum",
+  "reason": "Our weekly buy rule is met: spot Bitcoin ETFs had a third straight inflow day on 28 December, $449.3M in total against a $300M threshold. There is no evidence so far that the $1.66bn of Mt. Gox coins is being sold. Sized at the planned £300 because BTC is still below $50k and network activity is at a multi-year low. A daily close below $42.4k triggers a review of cutting the position.",
+  "sources": [
+   "https://www.bitbase.com/news/bitcoin-etfs-draw-449-3m-in-three-days-as-fidelity-recovers-10b-milestone",
+   "https://airdropalert.com/blogs/mt-gox-wallets/"
+  ],
+  "research_id": "R0068",
+  "confidence": "low",
+  "horizon": "weeks",
+  "price_gbp": 38044.30354976,
+  "price_native": 48603.5,
+  "currency": "USD",
+  "price_time": "2026-12-29T07:42:14Z",
+  "fx_gbpusd": 1.27755,
+  "qty": 0.007854001049307814,
+  "gbp_value": 300.0,
+  "fee_gbp": 1.2,
+  "cash_after": 2300.0
  }
 ]
