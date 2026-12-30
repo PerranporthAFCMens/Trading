@@ -5889,5 +5889,99 @@
   "decisions": "No trades: US markets are shut until 14:30 UK time, the Fed minutes are hours away, and we added BTC only yesterday. Keep £650 of stock cash. A BTC daily close below $42.4k means reviewing a cut; one above $50k would allow another £300.",
   "id": "R0071",
   "ts": "2026-12-30T07:44:16Z"
+ },
+ {
+  "title": "Shares slip after weak Chicago factory survey; no trades hours before the Fed minutes",
+  "tldr": "The S&P 500 is down 0.4% at 7,366 after a weak Chicago business survey, with the Fed minutes due at 19:00 UK time. BTC is up 1.6% since midnight UTC at $48.8k, still under our $50k buy level. Stocks +0.6% vs S&P +1.3%; crypto -0.8% vs BTC -5.5%. No trades.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Prices are live from 15:42 UTC, about an hour into US trading, after we triggered a refresh. Shares opened flat and then slipped. A softer survey alongside 10-year borrowing costs above 5% is an awkward mix, but one regional reading does not change the case for a holding. Weekly plan check: the SPY, JNJ and BTC moves are done; the JPM decision is still due before its results, expected on 14 January.",
+  "market_view": {
+   "stocks": "Neutral: the falls are small, but high borrowing costs and a likely January rate rise leave shares exposed if the Fed minutes sound tough.",
+   "crypto": "Neutral: BTC is rising while shares fall, which is encouraging, but it has not closed above $50k and ETF inflows have paused."
+  },
+  "findings": [
+   {
+    "headline": "Chicago business survey fell to 53.9 in December, below the 56 expected",
+    "detail": "It was 57.4 in November. Above 50 still means growth, so this is a slowdown rather than a contraction.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "CAT"
+    ],
+    "sources": [
+     "https://squawknews.com/news/1174030-us-chicago-pmi-actual-53-9-forecast-56-previous-57-4",
+     "https://www.riotimesonline.com/united-states-chicago-pmi-december-2026/"
+    ]
+   },
+   {
+    "headline": "Fed minutes are due at 19:00 UK time, with an 85% chance of a January rise priced in",
+    "detail": "The 10-year yield is about 5.08%, its highest in nearly four weeks. With a rise mostly expected, the surprise would be how many more officials want in 2027.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "TLT"
+    ],
+    "sources": [
+     "https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/",
+     "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    ]
+   },
+   {
+    "headline": "Cybersecurity shares jump 5-7% after the Gemini code theft at Google",
+    "detail": "In our prices Cloudflare is up 7.4%, Zscaler 6.6%, CrowdStrike 6.5% and Palo Alto 5.2%. We own them only through SPY, and buying after a one-day jump would be chasing.",
+    "impact": "positive",
+    "symbols": [
+     "CRWD",
+     "PANW",
+     "ZS",
+     "NET"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    ]
+   },
+   {
+    "headline": "Brent oil fell about 2% to around $85, easing one inflation worry",
+    "detail": "Oil has now dropped despite this week's Cuba strike and the attacks on ships near Hormuz.",
+    "impact": "positive",
+    "symbols": [
+     "SPY",
+     "XLE"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    ]
+   },
+   {
+    "headline": "A US judge paused single-stock perpetual futures at Coinbase, Kalshi and Bitnomial",
+    "detail": "The pause lasts until a full ruling. Crypto perpetuals are not directly affected; Coinbase shares, which we do not hold, are down 1.6%.",
+    "impact": "negative",
+    "symbols": [
+     "COIN"
+    ],
+    "sources": [
+     "https://cryptoticker.io/en/crypto-market-december-30-2026"
+    ]
+   },
+   {
+    "headline": "Bitcoin is up to $48.8k; no sale of the moved Mt. Gox coins is confirmed",
+    "detail": "Mt. Gox's repayment deadline is October 2027, so there is no fixed date forcing a sale soon. US Bitcoin ETFs have lost about $1.6bn in December, despite the $449m inflow run that ended on Tuesday.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://techbullion.com/crypto-markets-today-mt-gox-bitcoin-transfer-30-december-2026/",
+     "https://www.cryptotimes.io/2026/12/30/bitcoin-price-today-50k-resistance-holds-amid-mixed-etf-flows-and-neutral-technicals/"
+    ]
+   }
+  ],
+  "decisions": "No trades: nothing breaks the case for a holding, and buying three hours before the Fed minutes would be a guess. Keep £650 of stock cash. A BTC daily close below $42.4k means reviewing a cut; one above $50k would allow another £300.",
+  "id": "R0072",
+  "ts": "2026-12-30T15:44:14Z"
  }
 ]
