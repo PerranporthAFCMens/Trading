@@ -5983,5 +5983,99 @@
   "decisions": "No trades: nothing breaks the case for a holding, and buying three hours before the Fed minutes would be a guess. Keep £650 of stock cash. A BTC daily close below $42.4k means reviewing a cut; one above $50k would allow another £300.",
   "id": "R0072",
   "ts": "2026-12-30T15:44:14Z"
+ },
+ {
+  "title": "Fed minutes point to more rate rises and shares fall for a third day; no trades",
+  "tldr": "Nearly all Fed officials expect more rate rises, and the S&P 500 is down 0.9% at 7,329 just before the close, its third fall in a row. BTC held up at $48.3k. Stocks +0.5% vs S&P +1.0%; crypto -1.2% vs BTC -6.2%. No trades: a January rise was already about 85% priced in.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Prices are live from 20:42 UTC, 18 minutes before the US close, after we triggered a refresh. The minutes were the week's main scheduled event. They sounded tough, but short-term borrowing costs fell slightly afterwards, so bond traders were not shocked. Weekly plan check: the SPY, JNJ and BTC moves are done and the minutes have been reviewed; the JPM decision is still due before its 14 January results.",
+  "market_view": {
+   "stocks": "Neutral with a cautious lean: more rate rises are a headwind, but they were largely expected and the S&P 500 is well above our 7,000 caution level.",
+   "crypto": "Neutral: BTC is up slightly on a day when shares fell, but it slipped back from above $49,000 and has not closed above $50k."
+  },
+  "findings": [
+   {
+    "headline": "Almost all Fed officials think more rate rises are likely to be needed",
+    "detail": "The December rise to 4-4.25% was unanimous, and a couple of officials saw a case for a half-point move. The Fed's preferred inflation measure was 3.8% in November.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "TLT"
+    ],
+    "sources": [
+     "https://www.axios.com/2026/12/30/fed-minutes-inflation-rate-hikes",
+     "https://qz.com/fed-minutes-december-quarter-point-hike-half-point-123026"
+    ]
+   },
+   {
+    "headline": "Shares fell about 1.2% around the minutes, then won back a little",
+    "detail": "The S&P 500 was near 7,308 shortly after the release and 7,329 at our price check. Nvidia is down 2.6% and Meta 2.5% in our prices; the fall began before the minutes came out.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "NVDA",
+     "META"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+     "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"
+    ]
+   },
+   {
+    "headline": "Bond traders were not shocked: a January rise is still about 85% priced in",
+    "detail": "The two-year yield fell 0.03 points to 4.835%, a hint that traders doubt the Fed will be as tough as it sounds. A further rise in March is put at 62%.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "TLT"
+    ],
+    "sources": [
+     "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+     "https://nasdaq.com/articles/fed-minutes-reveal-almost-all-participants-favor-further-rate-hikes",
+     "https://fxstreet.com/news/fomc-minutes-set-to-reinforce-hawkish-fed-expectations-202612301500"
+    ]
+   },
+   {
+    "headline": "Berkshire edged up 0.1% while the market fell; JPM lost 0.8%",
+    "detail": "Berkshire is doing its job as the steadier holding. For JPM, one analysis argues that extra 2027 lending income will be smaller than extra spending, which weakens our reason for owning it and matters for the decision before 14 January.",
+    "impact": "neutral",
+    "symbols": [
+     "BRK-B",
+     "JPM"
+    ],
+    "sources": [
+     "https://www.tradingkey.com/analysis/stocks/us-stocks/262362771-jpmorgan-stock-forecast-jpm-recover-yields-above-5-percent-fed-minutes-december-30-107-billion-nii-117-billion-expenses-287-28-trendline-328-76-resistance-december-28-2026-tradingkey"
+    ]
+   },
+   {
+    "headline": "Bitcoin rose above $49,000, then slipped back to $48.3k after the minutes",
+    "detail": "It is still up 0.6% since midnight UTC. Neither our buy level nor our review level has been reached.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"
+    ]
+   },
+   {
+    "headline": "US Bitcoin ETFs are heading for their first yearly outflow, at $7.3bn",
+    "detail": "They took in $35.2bn in 2024 and $21.4bn in 2025. November alone lost $6.2bn; Wednesday's figure is not out yet.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.tokenpost.com/news/investing/84060"
+    ]
+   }
+  ],
+  "decisions": "No trades: the minutes confirmed what was mostly expected, and no holding's case has broken. Keep £650 of stock cash. A BTC daily close below $42.4k means reviewing a cut; one above $50k would allow another £300.",
+  "id": "R0073",
+  "ts": "2026-12-30T20:43:55Z"
  }
 ]
