@@ -6166,5 +6166,96 @@
   "decisions": "No trades: BTC missed the $50k daily close our rule needs, and bending it in the middle of a squeeze would be chasing. If tonight's midnight UTC close is above $50k, the next morning review can add £300. Keep £650 of stock cash while the Iran risk is open.",
   "id": "R0074",
   "ts": "2026-12-31T07:43:41Z"
+ },
+ {
+  "title": "Shares fall for a fourth day as oil jumps on Iran fears; Bitcoin slips back to $50,000; no trades",
+  "tldr": "The S&P 500 is down 0.9% at 7,265 as oil and borrowing costs jump on reports of possible new US strikes on Iran. BTC has slipped from $51.2k this morning to $50.0k. Stocks -0.3% vs S&P +0.2%; crypto +0.7% vs BTC -2.9%. No trades: neither buy rule for BTC is met.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Prices are live from 15:42 UTC, about an hour into the last US session of 2026, after we triggered a refresh. Oil is the main worry: dearer energy adds to inflation while the Fed is already raising rates. US markets shut tomorrow and reopen on Monday, so any weekend Iran news would hit shares all at once. Weekly plan check: the SPY, JNJ and BTC moves are done, the Fed minutes are reviewed, and the chip law takes effect tomorrow; the JPM decision is due before its 14 January results.",
+  "market_view": {
+   "stocks": "Neutral with a cautious lean: oil, borrowing costs and Iran are all moving the wrong way, but the S&P 500 is still about 3.6% above our 7,000 caution level.",
+   "crypto": "Neutral: BTC is sitting right on $50k, having given back most of its overnight jump, so tonight's midnight UTC close matters."
+  },
+  "findings": [
+   {
+    "headline": "The S&P 500 is falling for a fourth day, with about 90% of its shares lower",
+    "detail": "It is still up nearly 7% for 2026. AP says it is also heading for a fourth monthly loss in a row, which would be the longest such run since 2011.",
+    "impact": "negative",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://cp24.com/news/money/2026/12/31/the-sp-500-is-on-track-for-its-longest-losing-streak-since-2011",
+     "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    ]
+   },
+   {
+    "headline": "Brent oil jumped about 6% to $89 on reports that Trump is weighing strikes on Iran",
+    "detail": "It was up about 3% this morning. Our prices show energy shares slightly higher and the gold fund up 1.6% while most other shares fall.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "XLE",
+     "GLD"
+    ],
+    "sources": [
+     "https://cp24.com/news/money/2026/12/31/the-sp-500-is-on-track-for-its-longest-losing-streak-since-2011"
+    ]
+   },
+   {
+    "headline": "The US 10-year borrowing cost rose to about 5.14%, from 5.06% on Wednesday",
+    "detail": "Higher yields make shares look dearer. They can help bank lending income, but JPM is down 0.9% with the market today.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "TLT"
+    ],
+    "sources": [
+     "https://cp24.com/news/money/2026/12/31/the-sp-500-is-on-track-for-its-longest-losing-streak-since-2011"
+    ]
+   },
+   {
+    "headline": "New US jobless claims were 188,000, still very low, but cyberattacks blur the figure",
+    "detail": "Economists expected 190,000. About 15 states have stopped or limited processing new claims, so the number may rise later; December's jobs report is due on 8 January.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "JPM"
+    ],
+    "sources": [
+     "https://kelo.com/2026/12/31/us-weekly-jobless-claims-edged-up-last-week/"
+    ]
+   },
+   {
+    "headline": "JPM is expected to report 25% higher profit per share on 14 January",
+    "detail": "Forecasts are $5.81 a share on revenue of about $51bn. That is a high bar, and several analysts have cut their price targets, so we still need to decide whether to hold through the results.",
+    "impact": "neutral",
+    "symbols": [
+     "JPM"
+    ],
+    "sources": [
+     "https://businessupturn.com/usa/money/us-markets/jpmorgan-chase-earnings-forecast-points-to-25-profit-growth-as-january-14-results-approach/"
+    ]
+   },
+   {
+    "headline": "Bitcoin hit about $51,700 overnight but has fallen back to $50,000",
+    "detail": "Traders closing bets against it drove much of the jump. ETFs took in $53m on Wednesday, one day towards the three-day, $300m rule; they have still lost about $7.3bn in 2026.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.fxleaders.com/news/2026/12/31/short-squeeze-pushes-bitcoin-above-51000-on-new-years-eve/",
+     "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026"
+    ]
+   }
+  ],
+  "decisions": "No trades: no holding's case has broken, and adding shares before a long weekend with Iran unresolved is poor timing. If BTC closes above $50k at midnight UTC tonight, the next morning review can add £300; a daily close below $42.4k means reviewing a cut. Keep £650 of stock cash.",
+  "id": "R0075",
+  "ts": "2026-12-31T15:43:08Z"
  }
 ]
