@@ -6257,5 +6257,96 @@
   "decisions": "No trades: no holding's case has broken, and adding shares before a long weekend with Iran unresolved is poor timing. If BTC closes above $50k at midnight UTC tonight, the next morning review can add £300; a daily close below $42.4k means reviewing a cut. Keep £650 of stock cash.",
   "id": "R0075",
   "ts": "2026-12-31T15:43:08Z"
+ },
+ {
+  "title": "Shares end 2026 on a fourth fall in a row and Bitcoin drops back below $50,000; no trades",
+  "tldr": "The S&P 500 is down 1.0% at 7,260 just before the year's last close, as oil and borrowing costs jump on Iran fears. BTC has lost its overnight gains and is at $49.2k. Stocks -0.2% vs S&P +0.2%; crypto -0.1% vs BTC -4.3%. No trades: BTC is below our $50k buy level.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Prices are live from 20:42 UTC, 18 minutes before the US close, after we triggered a refresh. US markets are shut on Friday and reopen on Monday, so three days of Iran news could hit shares at once. Weekly plan check: the SPY, JNJ and BTC moves are done and the Fed minutes are reviewed; the JPM decision is still due before its 14 January results.",
+  "market_view": {
+   "stocks": "Neutral with a cautious lean: oil, borrowing costs and Iran are all headwinds, but the S&P 500 is still about 3.7% above our 7,000 caution level.",
+   "crypto": "Neutral: the jump above $51,000 did not last, which supports waiting for a daily close above $50k before buying more."
+  },
+  "findings": [
+   {
+    "headline": "The S&P 500 is heading for a fourth daily fall in a row, but is still up about 6% for 2026",
+    "detail": "All 11 sectors were lower at midday, with technology among the weakest. The index has recovered slightly from about 7,245 at midday to 7,260 in our prices.",
+    "impact": "negative",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026",
+     "https://fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain"
+    ]
+   },
+   {
+    "headline": "The US 10-year borrowing cost jumped 0.10 points to about 5.18%",
+    "detail": "The two-year rose by a similar amount to about 4.95%. Dearer oil adds to inflation worries a day after Fed minutes pointed to more rate rises; the long-dated bond fund TLT is down 1.6% in our prices.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "TLT"
+    ],
+    "sources": [
+     "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-fall-on-new-years-eve-as-iran-strike-fears-lift-oil/",
+     "https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026"
+    ]
+   },
+   {
+    "headline": "Brent oil rose about 6% to near $90 as Trump reportedly weighs new strikes on Iran",
+    "detail": "No final decision has been reported. Airlines fell 3-6% while oil producers edged up.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "XLE"
+    ],
+    "sources": [
+     "https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026",
+     "https://fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain"
+    ]
+   },
+   {
+    "headline": "A new 15% US tariff on refined copper sent New York copper up about 10%",
+    "detail": "It starts on Friday and rises to 30% in 2028. Copper miners jumped, but it is another cost for US manufacturers; we hold no miners.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026"
+    ]
+   },
+   {
+    "headline": "Baird calls the bank sell-off the best buying chance since 2023, but prefers Bank of America to JPM",
+    "detail": "It rates JPM neutral with a $312 target, against $305 now. The same article puts JPM's downside at about $270 if its valuation returns to its long-run average, so the case for holding through results is not strong.",
+    "impact": "neutral",
+    "symbols": [
+     "JPM",
+     "BAC"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/stocks/articles/bank-stocks-selloff-best-buying-113724094.html"
+    ]
+   },
+   {
+    "headline": "Bitcoin fell back below $50,000 after peaking near $51,650 overnight",
+    "detail": "It is at $49,214 in our prices, down 1.5% since midnight UTC. The overnight jump followed news of a revised quantum-security proposal, though a direct link is not proven.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.tokenpost.com/news/investing/84845",
+     "https://cryptoslate.com/bitcoin-erases-74-of-its-new-years-eve-rally-with-50000-barely-holding/"
+    ]
+   }
+  ],
+  "decisions": "No trades: no holding's case has broken, and buying shares just before a three-day break with Iran unresolved is poor timing. Add £300 of BTC only after a midnight UTC close above $50k or three ETF inflow days totalling $300m; a close below $42.4k means reviewing a cut. Settle JPM in Sunday's weekly review.",
+  "id": "R0076",
+  "ts": "2026-12-31T20:44:07Z"
  }
 ]
