@@ -6077,5 +6077,94 @@
   "decisions": "No trades: the minutes confirmed what was mostly expected, and no holding's case has broken. Keep £650 of stock cash. A BTC daily close below $42.4k means reviewing a cut; one above $50k would allow another £300.",
   "id": "R0073",
   "ts": "2026-12-30T20:43:55Z"
+ },
+ {
+  "title": "Bitcoin jumps above $51,000 but just misses our buy rule; oil rises on Iran report; no trades",
+  "tldr": "BTC is at $51.2k after a short squeeze, but ended Wednesday at about $49,950, just under the $50k daily close we need to buy more. The S&P 500 fell 0.8% to 7,331, its third fall in a row. Stocks +0.5% vs S&P +1.1%; crypto +2.0% vs BTC -0.6%. No trades.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Crypto prices are from 07:42 UTC, after we triggered a refresh; stock prices are Wednesday's close. Bitcoin's midnight UTC level in our data was $49,947.50, about $53 short of our rule. The next test is tonight's midnight close. US markets trade today, then shut on Friday for New Year's Day. Weekly plan check: the SPY, JNJ and BTC moves are done; the JPM decision is still due before its results, expected on 14 January.",
+  "market_view": {
+   "stocks": "Neutral with a cautious lean: more rate rises and a possible new Iran conflict are headwinds, but the S&P 500 is still well above our 7,000 caution level.",
+   "crypto": "Neutral, leaning better: BTC is above $50k and ETF money returned, but forced buying drove much of the jump and it may fade."
+  },
+  "findings": [
+   {
+    "headline": "Bitcoin rose to about $51,000 as traders betting against it were forced to buy",
+    "detail": "About $343m of bets against BTC were closed out in 24 hours. Many sell orders reportedly sit between $50,000 and $52,000, so the move still has to prove itself.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/"
+    ]
+   },
+   {
+    "headline": "Bitcoin developers moved closer on a quantum-security upgrade, easing a key worry",
+    "detail": "A revised version of the Waystone proposal was announced on 30 December. It has no activation date, so the risk is smaller but not gone.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/"
+    ]
+   },
+   {
+    "headline": "Bitcoin ETFs took in $53.2m on Wednesday, reversing Tuesday's small outflow",
+    "detail": "Fidelity's fund gained $56.7m while BlackRock's lost $8.8m. This is day one of the three inflow days, totalling $300m or more, that our other buy rule needs.",
+    "impact": "positive",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.tokenpost.com/news/investing/84592"
+    ]
+   },
+   {
+    "headline": "The S&P 500 closed 0.8% down at 7,331, its third fall in a row",
+    "detail": "The Dow and Nasdaq also lost 0.8-1.0% after Fed minutes pointed to more rate rises. A January rise is about 85% priced in, and chip shares fell ahead of a US law limiting China's access to advanced chips.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM",
+     "NVDA"
+    ],
+    "sources": [
+     "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+    ]
+   },
+   {
+    "headline": "Brent oil jumped over 3% to about $87 on a report that Trump is weighing new Iran strikes",
+    "detail": "The New York Times says no final decision has been made. Dearer oil would add to inflation just as the Fed is raising rates; S&P 500 futures were down 0.2% early today.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "XLE"
+    ],
+    "sources": [
+     "https://www.swissinfo.ch/eng/oil-gains-on-iran-report,-copper-surges-on-tariff:-markets-wrap/92616744",
+     "https://www.arabnews.com/business/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes-3018372"
+    ]
+   },
+   {
+    "headline": "Berkshire edged up 0.1% on a down day; its $308m Delta purchase is tiny next to its cash",
+    "detail": "It held about $352bn in cash and Treasury bills at the end of September and now owns 10.6% of Delta. We found no fresh company news for JPM, which fell 1.0%.",
+    "impact": "neutral",
+    "symbols": [
+     "BRK-B",
+     "JPM"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-buys-308-million-112636477.html"
+    ]
+   }
+  ],
+  "decisions": "No trades: BTC missed the $50k daily close our rule needs, and bending it in the middle of a squeeze would be chasing. If tonight's midnight UTC close is above $50k, the next morning review can add £300. Keep £650 of stock cash while the Iran risk is open.",
+  "id": "R0074",
+  "ts": "2026-12-31T07:43:41Z"
  }
 ]
