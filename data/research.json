@@ -6528,5 +6528,92 @@
   "decisions": "No trades: neither BTC buy rule is met, and US markets are shut. Add £300 of BTC only after a midnight UTC close above $50k or three ETF inflow days in a row totalling $300m; a close below $42.4k means reviewing a cut. Settle JPM in Sunday's weekly review.",
   "id": "R0078",
   "ts": "2027-01-01T15:43:58Z"
+ },
+ {
+  "title": "Bitcoin starts 2027 below $49,000 after its ETFs' first losing year; JPM rule needs settling; no trades",
+  "tldr": "BTC is down 0.9% today to about $48,900, still short of our $50k buy rule. US markets are shut until Monday, so stock prices have not moved. Stocks -0.1% vs S&P +0.4%; crypto -0.4% vs BTC -4.9%. No trades: no rule is met and no holding's case has changed.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Crypto prices are from 20:42 UTC, after we triggered a refresh; stock prices are Thursday's close. Five foreign ministers are due in Tehran around Sunday, so Monday's open depends partly on that. Weekly plan check: the SPY, JNJ and BTC moves are done, the Fed minutes are reviewed and the chip law's date has passed; only the JPM decision is left, before its 14 January results.",
+  "market_view": {
+   "stocks": "Neutral with a cautious lean: oil at $90 and likely rate rises are headwinds, but the S&P 500 at 7,266 is still about 3.8% above our 7,000 caution level.",
+   "crypto": "Neutral: ETF demand is weak and $50k is holding as a ceiling, but BTC is well above our $42.4k review level."
+  },
+  "findings": [
+   {
+    "headline": "US Bitcoin ETFs lost $7.3bn in 2026, their first losing year",
+    "detail": "November's record $6.2bn and December's $1.5bn did the damage; the first ten months were slightly positive. The final week brought in $156m, so selling has eased but buyers are not back in force.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.kucoin.com/news/insight/BTC/6b37f15d7f54ca0007a1d6be"
+    ]
+   },
+   {
+    "headline": "Bitcoin has support near $48,800 and a ceiling near $51,000",
+    "detail": "Thursday's fall stopped at $48,800, just below today's price. Falling through it would not trigger our rules, which use a $42.4k daily close.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://cryptoticker.io/en/crypto-market-january-1-2027"
+    ]
+   },
+   {
+    "headline": "Five foreign ministers plan to visit Tehran to restart US-Iran talks, possibly on Sunday",
+    "detail": "Saudi Arabia, Qatar, Egypt, Pakistan and Turkey are going, and Trump says no strike is imminent. Progress could ease oil prices before Monday's open; failure could do the opposite.",
+    "impact": "positive",
+    "symbols": [
+     "SPY",
+     "XLE"
+    ],
+    "sources": [
+     "https://3news.com/news/world/trump-iran-strikes-not-imminent-tehran-talks-ministers",
+     "https://easternherald.com/market/oil-prices-today-january-1-2027-brent-90-trump-iran-nothing-imminent/"
+    ]
+   },
+   {
+    "headline": "Friday 8 January's jobs report is the main test for a rate rise on 27 January",
+    "detail": "Forecasts are for about 70,000 new jobs after a 6,000 fall in November, with unemployment up to 4.1%. A weak number would make a January rise harder to justify. Factory and job-openings data come first, on Tuesday.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "JPM"
+    ],
+    "sources": [
+     "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/"
+    ]
+   },
+   {
+    "headline": "JPM is expected to report profit per share up about 25%, so much of the good news may be priced in",
+    "detail": "Forecasts are $5.81 a share against $4.63 a year ago, with revenue up about 11%. This is a 28 December article, not new company news.",
+    "impact": "neutral",
+    "symbols": [
+     "JPM"
+    ],
+    "sources": [
+     "https://businessupturn.com/usa/money/us-markets/jpmorgan-chase-earnings-forecast-points-to-25-profit-growth-as-january-14-results-approach/"
+    ]
+   },
+   {
+    "headline": "Berkshire rose 16.8% in 2026 against 6.1% for the S&P 500, nearly all of it since September",
+    "detail": "It bought back about $14.4bn of its own shares in nine months at around $500 each; they are now $587. That supports holding, but the cheap phase looks over, so we are not adding.",
+    "impact": "positive",
+    "symbols": [
+     "BRK-B"
+    ],
+    "sources": [
+     "https://startupfortune.com/berkshire-beat-the-sp-500-by-nearly-11-points-in-greg-abels-first-year"
+    ]
+   }
+  ],
+  "decisions": "No trades: neither BTC buy rule is met, and US markets are shut. Add £300 of BTC only after a midnight UTC close above $50k or three ETF inflow days in a row totalling $300m; a close below $42.4k means reviewing a cut. Settle JPM in Sunday's weekly review.",
+  "id": "R0079",
+  "ts": "2027-01-01T20:42:51Z"
  }
 ]
