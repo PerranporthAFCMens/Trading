@@ -6348,5 +6348,95 @@
   "decisions": "No trades: no holding's case has broken, and buying shares just before a three-day break with Iran unresolved is poor timing. Add £300 of BTC only after a midnight UTC close above $50k or three ETF inflow days totalling $300m; a close below $42.4k means reviewing a cut. Settle JPM in Sunday's weekly review.",
   "id": "R0076",
   "ts": "2026-12-31T20:44:07Z"
+ },
+ {
+  "title": "Bitcoin misses the $50,000 daily close we need; Trump says no Iran strike is imminent; no trades",
+  "tldr": "BTC ended 2026 at about $49,300, below the $50k daily close our buy rule needs, so no trades. US markets are shut today after the S&P 500 ended the year at 7,266, down 0.9% on the day but up 6.1% for 2026. Stocks -0.2% vs S&P +0.3%; crypto 0.0% vs BTC -4.2%.",
+  "stance": {
+   "stocks": "neutral",
+   "crypto": "neutral"
+  },
+  "summary": "Crypto prices are from 07:42 UTC, after we triggered a refresh; stock prices are Thursday's close. US markets reopen on Monday, so a weekend of Iran news could hit shares at once. Weekly plan check: the SPY, JNJ and BTC moves are done, the Fed minutes are reviewed and the chip law's date has arrived; the JPM decision is still due before its 14 January results.",
+  "market_view": {
+   "stocks": "Neutral with a cautious lean: oil at $90 and a 10-year borrowing cost above 5.2% are headwinds, but the S&P 500 is still about 3.8% above our 7,000 caution level.",
+   "crypto": "Neutral: BTC could not hold $50k and most of Thursday's forced selling hit traders betting on a rise, but it is still well above our $42.4k review level."
+  },
+  "findings": [
+   {
+    "headline": "Bitcoin closed the day at about $49,300, roughly $670 short of our buy rule",
+    "detail": "It is at $49,291 now, down about 4% from Thursday morning's high near $51,400. About $102m of bitcoin futures bets were closed out in 24 hours, 88% of them bets on a rise.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.bitbase.com/news/why-bitcoin-price-down-today-january-1"
+    ]
+   },
+   {
+    "headline": "Thursday's Bitcoin ETF flows are not fully published, so that buy rule is unmet too",
+    "detail": "Wednesday's $53.2m inflow is the only confirmed day of the three we need. Farside's table showed no Thursday figures for most funds when we checked.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://farside.co.uk/btc/",
+     "https://www.cryptotimes.io/2027/01/01/bitcoin-enters-2027-near-49k-cryptoquant-projects-99k-price-with-post-quantum-caveat/"
+    ]
+   },
+   {
+    "headline": "CryptoQuant sees Bitcoin highs of $74,000 to $99,000 in 2027, if the quantum fix is not delayed",
+    "detail": "It calls a late security upgrade the biggest risk Bitcoin faces this year. Developers are aiming for draft proposals in late January; this is one firm's forecast, not evidence to trade on.",
+    "impact": "neutral",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://www.cryptotimes.io/2027/01/01/bitcoin-enters-2027-near-49k-cryptoquant-projects-99k-price-with-post-quantum-caveat/"
+    ]
+   },
+   {
+    "headline": "The S&P 500 fell 0.9% on Thursday to 7,266, ending 2026 up 6.1%",
+    "detail": "It was a fourth daily fall in a row, and December was down 1.1%. Ten of 11 sectors fell, and the US 10-year borrowing cost rose to 5.21%.",
+    "impact": "negative",
+    "symbols": [
+     "SPY"
+    ],
+    "sources": [
+     "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    ]
+   },
+   {
+    "headline": "Trump says 'nothing imminent' on Iran, after Brent oil jumped 7.1% to $90.33",
+    "detail": "He would not rule out action, and Iran's foreign minister said it is ready for war. Thin holiday trading probably made the oil move bigger.",
+    "impact": "neutral",
+    "symbols": [
+     "SPY",
+     "XLE"
+    ],
+    "sources": [
+     "https://www.arabnews.pk/middle-east/donald-trump-says-iran-strikes-not-imminent-as-tehran-seeks-regional-talks-3011635",
+     "https://bdnews24.com/business/vffw7a1k3j"
+    ]
+   },
+   {
+    "headline": "Berkshire has beaten the S&P 500 by about 23 points since September; jobs data is next on 8 January",
+    "detail": "Berkshire rose 18.8% to 30 December while the index fell 4.2%, though its third-quarter operating profit fell 5.8%. Economists expect 67,000 new US jobs in December; we found no fresh company news for JPM.",
+    "impact": "positive",
+    "symbols": [
+     "BRK-B",
+     "JPM",
+     "SPY"
+    ],
+    "sources": [
+     "https://247wallst.com/investing/2026/12/31/berkshire-is-beating-the-sp-500-by-23-points-since-september/",
+     "https://srnnews.com/jobs-data-could-provide-early-2027-jolt-for-us-stocks/"
+    ]
+   }
+  ],
+  "decisions": "No trades: neither BTC buy rule is met, and US markets are shut with no change to any holding's case. Add £300 of BTC only after a midnight UTC close above $50k or three ETF inflow days totalling $300m; a close below $42.4k means reviewing a cut. Settle JPM in Sunday's weekly review.",
+  "id": "R0077",
+  "ts": "2027-01-01T07:44:05Z"
  }
 ]
