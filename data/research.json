@@ -6615,5 +6615,98 @@
   "decisions": "No trades: neither BTC buy rule is met, and US markets are shut. Add £300 of BTC only after a midnight UTC close above $50k or three ETF inflow days in a row totalling $300m; a close below $42.4k means reviewing a cut. Settle JPM in Sunday's weekly review.",
   "id": "R0079",
   "ts": "2027-01-01T20:42:51Z"
+ },
+ {
+  "title": "US and Israel strike Iran; Bitcoin drops to about $46,800 with stock markets shut; no trades",
+  "tldr": "The US and Israel launched new strikes on Iran late on Friday. BTC fell about 5% and is now $46,790; US shares can't react until Monday, when oil is expected to jump. Stocks -0.1% vs S&P +0.4%; crypto -2.7% vs BTC -8.9%. No trades: BTC is above our $42.4k review level.",
+  "stance": {
+   "stocks": "bearish",
+   "crypto": "bearish"
+  },
+  "summary": "Crypto prices are from 07:42 UTC, after we triggered a refresh; stock prices are still Thursday's close, before the strikes, so our stock values probably look better than they really are. We chose not to buy oil shares or sell SPY at those old prices, because no real investor could. Weekly plan check: the SPY, JNJ and BTC moves are done; only the JPM decision is left, before its 14 January results.",
+  "market_view": {
+   "stocks": "Bearish for the days ahead: higher oil adds to inflation when a January rate rise is already about 80% priced in. The S&P 500 closed at 7,266, and our caution level of 7,000 is about 3.7% below that.",
+   "crypto": "Bearish in the short term: BTC is trading as a risky asset, and ETF investors cannot react until Monday. It would have to fall about 9% more to reach our $42.4k review level."
+  },
+  "findings": [
+   {
+    "headline": "The US and Israel launched new strikes on Iran, and Trump says they could 'go on a long time'",
+    "detail": "Iran has fired missiles at Israel, and the UAE, Jordan and Kuwait reported missile threats. This overturns Friday's 'nothing imminent' message and puts Sunday's planned ministers' visit to Tehran in doubt (our inference).",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "BTC",
+     "XLE"
+    ],
+    "sources": [
+     "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+     "https://www.usnews.com/news/world/articles/2027-01-01/iran-renews-threats-to-hit-global-economy-if-us-strikes-again"
+    ]
+   },
+   {
+    "headline": "Bitcoin fell 5% in under four hours to a low of $46,346, then steadied",
+    "detail": "It is at $46,790 in our prices. About $305m of crypto bets were closed out, $265m of them bets on a rise. Ether is at $1,522 and Solana at $57.",
+    "impact": "negative",
+    "symbols": [
+     "BTC",
+     "ETH",
+     "SOL"
+    ],
+    "sources": [
+     "https://cryptoticker.io/en/us-israel-strike-iran-crypto-news-bitcoin-47000/",
+     "https://bitcoinfoundation.org/news/bitcoin/us-israeli-strikes-push-bitcoin-below-47k-erasing-new-year-gains/"
+    ]
+   },
+   {
+    "headline": "Oil is expected to jump on Monday, with one analyst seeing Brent near $95",
+    "detail": "It settled at $90.33 on Thursday, before the strikes. Whether it stays above $100 depends mostly on Iran's response; shipments through the Strait of Hormuz were already about a third below pre-war levels.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "XLE"
+    ],
+    "sources": [
+     "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+    ]
+   },
+   {
+    "headline": "Shares were already weak: four falls in a row and a 10-year borrowing cost of 5.20%",
+    "detail": "Futures price in about an 80% chance of a rate rise on 27 January. The December jobs report on Friday 8 January is the next big test, with 67,000 new jobs expected.",
+    "impact": "negative",
+    "symbols": [
+     "SPY",
+     "JPM"
+    ],
+    "sources": [
+     "https://www.finflashapp.com/trending/stock-market-week-ahead-jobs-report-january-2027"
+    ]
+   },
+   {
+    "headline": "Bitcoin ETFs ended 2026 with a $32m outflow, so neither of our buy rules is close",
+    "detail": "There is no new ETF data until Monday's session. BTC would need to rise about 7% to close above $50k.",
+    "impact": "negative",
+    "symbols": [
+     "BTC"
+    ],
+    "sources": [
+     "https://thecryptobasic.com/2027/01/01/bitcoin-etfs-end-2026-with-32-4-million-in-outflows-as-fidelity-leads-withdrawals/"
+    ]
+   },
+   {
+    "headline": "No new company news for JPM or Berkshire; JPM is about 15% below its August high",
+    "detail": "A 30 December article calls JPM a hold, with its 2027 costs guided higher. Berkshire is our steadier holding if Monday is rough, but it is not immune.",
+    "impact": "neutral",
+    "symbols": [
+     "JPM",
+     "BRK-B"
+    ],
+    "sources": [
+     "https://finance.yahoo.com/markets/stocks/articles/bank-stocks-selloff-best-buying-113724094.html"
+    ]
+   }
+  ],
+  "decisions": "No trades. Hold BTC and review a cut only after a midnight UTC close below $42.4k; add £300 only after a close above $50k or three ETF inflow days in a row totalling $300m. Recheck stocks once Monday's live prices are in, and settle JPM in Sunday's weekly review.",
+  "id": "R0080",
+  "ts": "2027-01-02T07:44:09Z"
  }
 ]
